@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'DN_VERSION', '1.0.2' );
+define( 'DN_VERSION', '1.0.4' );
 define( 'DN_DIR', get_template_directory() );
 define( 'DN_URI', get_template_directory_uri() );
 
