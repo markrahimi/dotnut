@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retail — Dot Nut | Pistachio Spreads &amp; Slivered Pistachios</title>
+  <meta name="description" content="Everyday Dot Nut favourites for home: 100% pistachio spread, sweetened pistachio spread, slivered pistachios and almond &amp; coconut spread.">
+  <meta name="theme-color" content="#74931e">
+  <link rel="icon" href="images/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="inner-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="page-header" id="pageHeader">
+    <div class="ph-bar">
+      <a href="index.html" class="ph-logo" aria-label="Dot Nut — home">
+          <svg class="ph-logo-svg" viewBox="230 190 1440 610" aria-hidden="true">
+            <circle cx="316.64" cy="445.02" r="78.64"/>
+            <rect x="483.47" y="207.54" width="161.45" height="320.35"/>
+            <rect x="729.6" y="170.19" width="20.73" height="275.4" transform="translate(10.68 640.28) rotate(-47.09)"/>
+            <rect x="818.3" y="207.54" width="161.45" height="320.35"/>
+            <path d="M1205.69,207.55v162.99h-34.87v-162.99h-156.74l-.36,165.56s4.15,155.26,174.36,154.79c178.27-.26,174.36-154.79,174.36-154.79l.36-165.56h-157.11Z"/>
+            <rect x="1395.15" y="206.5" width="265.42" height="20.73"/>
+            <rect x="1447.13" y="207.54" width="161.45" height="320.35"/>
+            <text x="483.47" y="739.09">DOT NUT</text>
+            <path class="ph-logo-swoosh" d="M478,782 C600,770 760,768 1010,774"/>
+          </svg>
+      </a>
+      <nav class="ph-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="wholesale.html">Wholesale</a>
+          <a href="retail.html" aria-current="page">Retail</a>
+          <a href="index.html#story">Our Story</a>
+          <a class="is-soon" aria-disabled="true" title="Coming soon">Recipes<span class="ph-soon">Soon</span></a>
+          <a href="contact.html">Contact</a>
+      </nav>
+      <div class="ph-actions">
+        <a class="ph-account" href="account.html" aria-label="My account"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.2-4 4.4-6 8-6s6.8 2 8 6"/></svg></a>
+        <button class="ph-cart" id="cartToggle" type="button" aria-controls="cartDrawer" aria-expanded="false" aria-label="Your order, 0 items">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 12.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9" cy="21" r="1.3"/><circle cx="18" cy="21" r="1.3"/></svg>
+          <span class="ph-cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle ph-burger" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteMenu" aria-label="Open menu">
+          <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="site-menu" id="siteMenu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+    <div class="menu-inner">
+      <div class="menu-top">
+        <a href="index.html" class="menu-logo" data-menu-close aria-label="Dot Nut — home">
+          <img src="images/logo-mark.svg" alt="" width="140" height="38">
+        </a>
+        <button class="menu-close" type="button" data-menu-close aria-label="Close menu">
+          <span>Close</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <div class="menu-body">
+        <nav class="menu-nav" aria-label="Primary">
+          <ol>
+            <li><a href="index.html" data-menu-close><span class="mn-num">01</span><span class="mn-label">Home</span></a></li>
+            <li><a href="about.html" data-menu-close><span class="mn-num">02</span><span class="mn-label">About Us</span></a></li>
+            <li><a href="wholesale.html" data-menu-close><span class="mn-num">03</span><span class="mn-label">Wholesale</span></a></li>
+            <li><a href="retail.html" data-menu-close><span class="mn-num">04</span><span class="mn-label">Retail</span></a></li>
+            <li><a href="index.html#story" data-menu-close><span class="mn-num">05</span><span class="mn-label">Our Story</span></a></li>
+            <li><a class="is-soon" aria-disabled="true" title="Coming soon"><span class="mn-num">06</span><span class="mn-label">Recipes</span><span class="mn-soon">Coming soon</span></a></li>
+            <li><a href="contact.html" data-menu-close><span class="mn-num">07</span><span class="mn-label">Contact</span></a></li>
+          </ol>
+        </nav>
+
+        <aside class="menu-aside">
+          <div class="menu-friends" aria-hidden="true">
+            <img class="mf mf--almond" src="images/friends/almond.webp" alt="" width="502" height="900" loading="lazy">
+            <img class="mf mf--pistachio" src="images/friends/cta-pistachio.webp" alt="" width="485" height="666" loading="lazy">
+            <img class="mf mf--fig" src="images/friends/fig.webp" alt="" width="542" height="626" loading="lazy">
+          </div>
+          <div class="menu-contact">
+            <p class="menu-label">Say hello</p>
+            <a href="mailto:info@dotnut.com.au">info@dotnut.com.au</a>
+            <a href="tel:+61478841767"><span class="mc-tag">AU</span> +61 478 841 767</a>
+            <a href="tel:+971000000000" data-todo="dubai-number"><span class="mc-tag">Dubai</span> +971 XX XXX XXXX</a>
+            <a href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" data-todo="instagram"><span class="mc-tag">IG</span> @dotnut.au</a>
+            <p>21 Wentworth Ave, Kingston ACT 2604</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <div class="container crumbs-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Retail</span></nav>
+    </div>
+
+    <!-- HERO -->
+    <section class="container">
+      <div class="phero phero--retail">
+        <span class="phero-ghost" aria-hidden="true">NUT</span>
+        <svg class="phero-swoosh" viewBox="0 0 800 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0,160 C260,150 520,120 800,10 L800,160 Z"/><path class="phero-swoosh-line" d="M60,146 C320,132 560,100 790,22"/></svg>
+        <div class="phero-copy">
+          <span class="range-chip">For home</span>
+          <h1 class="phero-title">Retail</h1>
+          <p class="phero-sub phero-sub--green">Everyday favourites for home.<br>Real nuts. Nothing fake.</p>
+          <div class="phero-actions">
+            <a href="#range" class="btn btn--light">Shop the range <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+            <a href="index.html#story" class="btn btn--lime">Our story</a>
+          </div>
+        </div>
+        <div class="phero-art phero-art--jars" aria-hidden="true">
+          <img class="pa pa--back" src="images/cutouts/jar-slivered.webp" alt="" width="1051" height="1038">
+          <img class="pa pa--left" src="images/cutouts/jar-pistachio-spread.webp" alt="" width="816" height="815">
+          <img class="pa pa--right" src="images/cutouts/jar-almond-coconut.webp" alt="" width="1010" height="1033">
+        </div>
+        <div class="badge-star badge--lime phero-badge" aria-hidden="true">
+            <svg class="badge-star-shape" viewBox="0 0 100 100"><polygon points="99.57,58.69 92.08,63.77 95.07,72.22 86.46,74.95 86.95,83.97 77.93,84.16 75.84,92.95 67.10,90.65 62.63,98.42 54.94,93.75 48.41,100.00 42.31,93.39 34.29,97.53 30.31,89.44 21.48,91.20 19.95,82.38 10.95,81.57 12.00,72.60 3.59,69.35 7.16,61.05 -0.00,55.56 5.72,48.63 0.43,41.31 7.92,36.23 4.93,27.78 13.54,25.05 13.05,16.04 22.07,15.84 24.16,7.05 32.90,9.35 37.37,1.58 45.06,6.25 51.59,-0.00 57.69,6.61 65.71,2.47 69.69,10.56 78.52,8.80 80.05,17.62 89.05,18.43 88.00,27.40 96.41,30.65 92.84,38.95 100.00,44.44 94.28,51.37 99.57,58.69"/></svg>
+            <svg class="badge-star-ring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38"/></svg>
+            <span class="badge-star-text"><small>No</small><b>Fillers</b><small>Nothing fake</small></span>
+          </div>
+      </div>
+    </section>
+
+    <!-- RANGE -->
+    <section class="shop" id="range" aria-labelledby="rangeTitle">
+      <div class="container">
+        <div class="shop-head reveal">
+          <div>
+            <p class="eyebrow">Our range</p>
+            <h2 class="grunge-title" id="rangeTitle">Pure pistachio,<br><span>every jar.</span></h2>
+          </div>
+          <div class="filter" role="tablist" aria-label="Filter products" data-filter>
+            <span class="filter-indicator" aria-hidden="true"></span>
+            <button type="button" role="tab" aria-selected="true" data-filter-value="all">All (4)</button>
+            <button type="button" role="tab" aria-selected="false" data-filter-value="spreads" tabindex="-1">Spreads</button>
+            <button type="button" role="tab" aria-selected="false" data-filter-value="pistachios" tabindex="-1">Pistachios</button>
+          </div>
+        </div>
+        <div class="shop-bar">
+          <p class="shop-count" data-count>Showing 4 products</p>
+          <label class="shop-sort">Sort by:
+            <select data-sort>
+              <option value="featured">Featured</option>
+              <option value="az">Name: A–Z</option>
+              <option value="za">Name: Z–A</option>
+            </select>
+          </label>
+        </div>
+        <ul class="shop-grid" data-grid>
+          <li class="shop-card" data-cat="spreads" data-order="0" data-name="100% Pistachio Spread" style="--tint:radial-gradient(75% 75% at 50% 45%, #f4effa, #e6dcf2)">
+            <div class="shop-media">
+              <a class="shop-media-link" href="product.html?p=pistachio-spread" aria-hidden="true" tabindex="-1"><img src="images/cutouts/jar-pistachio-spread.webp" alt="100% Pistachio Spread jar" width="816" height="815" loading="lazy"></a>
+              <button class="wish" type="button" aria-label="Save 100% Pistachio Spread" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3S3 15 3 8.7A4.7 4.7 0 0 1 12 6a4.7 4.7 0 0 1 9 2.7C21 15 12 20.3 12 20.3z"/></svg></button>
+            </div>
+            <div class="shop-body">
+              <div class="product-chips"><span class="chip">250 g</span></div>
+              <h3 class="shop-name"><a href="product.html?p=pistachio-spread">100% Pistachio Spread</a></h3>
+              <p class="shop-desc">Just pistachios. No fillers, nothing fake.</p>
+              <div class="shop-meta">
+                <span class="shop-price" data-price>Price on request</span>
+                <span class="shop-stock">In stock</span>
+              </div>
+              <div class="shop-buy">
+                <div class="qty" data-qty>
+                  <button type="button" data-step="-1" aria-label="Less">–</button>
+                  <input type="number" value="1" min="1" max="99" aria-label="Quantity of 100% Pistachio Spread">
+                  <button type="button" data-step="1" aria-label="More">+</button>
+                </div>
+                <button class="btn btn--primary btn--sm" type="button" data-add="pistachio-spread" data-title="100% Pistachio Spread" data-img="images/cutouts/jar-pistachio-spread.webp">Add to cart</button>
+              </div>
+            </div>
+          </li>
+          <li class="shop-card" data-cat="spreads" data-order="1" data-name="Sweetened Pistachio Spread" style="--tint:radial-gradient(75% 75% at 50% 45%, #f1f6e4, #e1ebcb)">
+            <div class="shop-media">
+              <a class="shop-media-link" href="product.html?p=sweet-pistachio" aria-hidden="true" tabindex="-1"><img src="images/cutouts/jar-sweet-pistachio.webp" alt="Sweetened Pistachio Spread jar" width="1048" height="1032" loading="lazy"></a>
+              <button class="wish" type="button" aria-label="Save Sweetened Pistachio Spread" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3S3 15 3 8.7A4.7 4.7 0 0 1 12 6a4.7 4.7 0 0 1 9 2.7C21 15 12 20.3 12 20.3z"/></svg></button>
+            </div>
+            <div class="shop-body">
+              <div class="product-chips"><span class="chip">70% pistachio</span><span class="chip">250 g</span></div>
+              <h3 class="shop-name"><a href="product.html?p=sweet-pistachio">Sweetened Pistachio Spread</a></h3>
+              <p class="shop-desc">Smooth, rich and lightly sweet.</p>
+              <div class="shop-meta">
+                <span class="shop-price" data-price>Price on request</span>
+                <span class="shop-stock">In stock</span>
+              </div>
+              <div class="shop-buy">
+                <div class="qty" data-qty>
+                  <button type="button" data-step="-1" aria-label="Less">–</button>
+                  <input type="number" value="1" min="1" max="99" aria-label="Quantity of Sweetened Pistachio Spread">
+                  <button type="button" data-step="1" aria-label="More">+</button>
+                </div>
+                <button class="btn btn--primary btn--sm" type="button" data-add="sweet-pistachio" data-title="Sweetened Pistachio Spread" data-img="images/cutouts/jar-sweet-pistachio.webp">Add to cart</button>
+              </div>
+            </div>
+          </li>
+          <li class="shop-card" data-cat="pistachios" data-order="2" data-name="Slivered Pistachios" style="--tint:radial-gradient(75% 75% at 50% 45%, #eaf3ea, #d6e7d8)">
+            <div class="shop-media">
+              <a class="shop-media-link" href="product.html?p=slivered-jar" aria-hidden="true" tabindex="-1"><img src="images/cutouts/jar-slivered.webp" alt="Slivered Pistachios jar" width="1051" height="1038" loading="lazy"></a>
+              <button class="wish" type="button" aria-label="Save Slivered Pistachios" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3S3 15 3 8.7A4.7 4.7 0 0 1 12 6a4.7 4.7 0 0 1 9 2.7C21 15 12 20.3 12 20.3z"/></svg></button>
+            </div>
+            <div class="shop-body">
+              <div class="product-chips"></div>
+              <h3 class="shop-name"><a href="product.html?p=slivered-jar">Slivered Pistachios</a></h3>
+              <p class="shop-desc">Bright green slivers for baking and topping.</p>
+              <div class="shop-meta">
+                <span class="shop-price" data-price>Price on request</span>
+                <span class="shop-stock">In stock</span>
+              </div>
+              <div class="shop-buy">
+                <div class="qty" data-qty>
+                  <button type="button" data-step="-1" aria-label="Less">–</button>
+                  <input type="number" value="1" min="1" max="99" aria-label="Quantity of Slivered Pistachios">
+                  <button type="button" data-step="1" aria-label="More">+</button>
+                </div>
+                <button class="btn btn--primary btn--sm" type="button" data-add="slivered-jar" data-title="Slivered Pistachios" data-img="images/cutouts/jar-slivered.webp">Add to cart</button>
+              </div>
+            </div>
+          </li>
+          <li class="shop-card" data-cat="spreads" data-order="3" data-name="Almond &amp; Coconut Spread" style="--tint:radial-gradient(75% 75% at 50% 45%, #fbeee5, #f3d9c8)">
+            <div class="shop-media">
+              <a class="shop-media-link" href="product.html?p=almond-coconut" aria-hidden="true" tabindex="-1"><img src="images/cutouts/jar-almond-coconut.webp" alt="Almond &amp; Coconut Spread jar" width="1010" height="1033" loading="lazy"></a>
+              <button class="wish" type="button" aria-label="Save Almond &amp; Coconut Spread" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3S3 15 3 8.7A4.7 4.7 0 0 1 12 6a4.7 4.7 0 0 1 9 2.7C21 15 12 20.3 12 20.3z"/></svg></button>
+            </div>
+            <div class="shop-body">
+              <div class="product-chips"><span class="chip">60% almond</span><span class="chip">30% coconut</span><span class="chip">250 g</span></div>
+              <h3 class="shop-name"><a href="product.html?p=almond-coconut">Almond &amp; Coconut Spread</a></h3>
+              <p class="shop-desc">Crunchy, creamy and seriously good.</p>
+              <div class="shop-meta">
+                <span class="shop-price" data-price>Price on request</span>
+                <span class="shop-stock">In stock</span>
+              </div>
+              <div class="shop-buy">
+                <div class="qty" data-qty>
+                  <button type="button" data-step="-1" aria-label="Less">–</button>
+                  <input type="number" value="1" min="1" max="99" aria-label="Quantity of Almond &amp; Coconut Spread">
+                  <button type="button" data-step="1" aria-label="More">+</button>
+                </div>
+                <button class="btn btn--primary btn--sm" type="button" data-add="almond-coconut" data-title="Almond &amp; Coconut Spread" data-img="images/cutouts/jar-almond-coconut.webp">Add to cart</button>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="values-strip" aria-label="Our promise">
+      <div class="container">
+        <ul class="values-grid" data-stagger>
+          <li class="value value--green">
+            <span class="value-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <h3 class="value-title">100% Natural</h3>
+            <p class="value-sub">Only pure nuts.</p>
+          </li>
+          <li class="value value--amber">
+            <span class="value-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <h3 class="value-title">No Additives</h3>
+            <p class="value-sub">Nothing artificial.</p>
+          </li>
+          <li class="value value--purple">
+            <span class="value-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <h3 class="value-title">Rich in Nutrients</h3>
+            <p class="value-sub">Goodness in every bite.</p>
+          </li>
+          <li class="value value--red">
+            <span class="value-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <h3 class="value-title">Made with Love</h3>
+            <p class="value-sub">For you and the planet.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- COMPARE -->
+    <section class="compare" aria-labelledby="compareTitle">
+      <div class="container">
+        <div class="reveal">
+          <p class="eyebrow">Which spread is for you?</p>
+          <h2 class="grunge-title" id="compareTitle">Pure or<br><span>lightly sweet?</span></h2>
+        </div>
+        <div class="cmp-grid" data-stagger>
+          <article class="cmp-card">
+            <div class="cmp-media" style="--tint:radial-gradient(75% 75% at 50% 45%, #f4effa, #e6dcf2)"><img src="images/cutouts/jar-pistachio-spread.webp" alt="100% Pistachio Spread jar" width="816" height="815" loading="lazy"></div>
+            <div class="cmp-body">
+              <h3 class="cmp-name"><a href="product.html?p=pistachio-spread">100% Pistachio Spread</a></h3>
+              <dl class="cmp-table">
+                <div class="cmp-row"><dt>Pistachio</dt><dd>100%</dd></div>
+                <div class="cmp-row"><dt>Added sugar</dt><dd>None</dd></div>
+                <div class="cmp-row"><dt>Size</dt><dd>250 g</dd></div>
+                <div class="cmp-row"><dt>Taste</dt><dd>Pure, nutty, intense</dd></div>
+              </dl>
+              <button class="btn btn--primary btn--sm" type="button" data-add="pistachio-spread" data-title="100% Pistachio Spread" data-img="images/cutouts/jar-pistachio-spread.webp">Add to cart</button>
+            </div>
+          </article>
+          <article class="cmp-card">
+            <div class="cmp-media" style="--tint:radial-gradient(75% 75% at 50% 45%, #f1f6e4, #e1ebcb)"><img src="images/cutouts/jar-sweet-pistachio.webp" alt="Sweetened Pistachio Spread jar" width="1048" height="1032" loading="lazy"></div>
+            <div class="cmp-body">
+              <h3 class="cmp-name"><a href="product.html?p=sweet-pistachio">Sweetened Pistachio Spread</a></h3>
+              <dl class="cmp-table">
+                <div class="cmp-row"><dt>Pistachio</dt><dd>70%</dd></div>
+                <div class="cmp-row"><dt>Added sugar</dt><dd>Yes</dd></div>
+                <div class="cmp-row"><dt>Size</dt><dd>250 g</dd></div>
+                <div class="cmp-row"><dt>Taste</dt><dd>Smooth, rich, lightly sweet</dd></div>
+              </dl>
+              <button class="btn btn--primary btn--sm" type="button" data-add="sweet-pistachio" data-title="Sweetened Pistachio Spread" data-img="images/cutouts/jar-sweet-pistachio.webp">Add to cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUSINESS BANNER -->
+    <section class="container">
+      <div class="biz-banner reveal">
+        <div>
+          <h2 class="biz-title">Buying for a business?</h2>
+          <p class="biz-text">Bulk pistachio paste, kernels and slivers in 4.5 kg to 20 kg packs.</p>
+        </div>
+        <a href="wholesale.html" class="btn btn--light">See wholesale <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+      </div>
+    </section>
+
+    <section class="ribbon-band">
+      <div class="ribbons" aria-hidden="true">
+        <div class="ribbon ribbon--back"><div class="ribbon-track">
+          <span>Just natural</span><i></i><span>Just nut</span><i></i><span>From Kerman with love</span><i></i><span>Just natural</span><i></i><span>Just nut</span><i></i><span>From Kerman with love</span><i></i>
+        </div></div>
+        <div class="ribbon ribbon--front"><div class="ribbon-track">
+          <span>100% Natural</span><i></i><span>No Additives</span><i></i><span>Rich in Nutrients</span><i></i><span>Made with Love</span><i></i><span>100% Natural</span><i></i><span>No Additives</span><i></i><span>Rich in Nutrients</span><i></i><span>Made with Love</span><i></i>
+        </div></div>
+      </div>
+    </section>
+
+    <!-- END BANNER (client artwork) -->
+    <section class="container">
+      <a class="end-banner reveal" href="#range" aria-label="Good nuts. Great company. Nut spreads and slivered pistachios for your pantry — shop the range">
+        <img src="images/retail-banner.webp" alt="" width="2400" height="842" loading="lazy">
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-card">
+        <a href="index.html" class="footer-brand" aria-label="Dot Nut — back to top">
+          <img src="images/logo-mark.svg" alt="" width="96" height="26">
+          <span class="footer-dotnut">DOT NUT</span>
+        </a>
+
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#values">Our Values</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="index.html#products">Products</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="#">Recipes</a></li>
+          <li><a href="legal.html#terms">Conditions</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="contact.html#faq">FAQ</a></li>
+          <li><a href="legal.html#shipping">Shipping &amp; Returns</a></li>
+        </ul>
+
+        <div class="footer-follow">
+          <p class="footer-col-title">Follow Us</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" aria-label="Instagram" data-todo="instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none"><path d="M14 8.5h2.5V5H14c-2 0-3.5 1.6-3.5 3.5V11H8v3.5h2.5V22H14v-7.5h2.5l.5-3.5h-3V8.5c0-.3.2-.5.5-.5z" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 0 0-3.3 17.4c0-.8 0-1.8.2-2.6l1.4-6s-.3-.7-.3-1.7c0-1.6.9-2.8 2.1-2.8 1 0 1.5.7 1.5 1.6 0 1-.6 2.5-1 3.9-.3 1.1.6 2 1.7 2 2 0 3.5-2.1 3.5-5.2 0-2.7-2-4.6-4.7-4.6-3.2 0-5.1 2.4-5.1 4.9 0 1 .4 2 .8 2.6.1.1.1.2.1.3l-.3 1.3c0 .2-.2.2-.4.1-1.2-.5-2-2.3-2-3.7 0-3 2.2-5.8 6.3-5.8 3.3 0 5.9 2.4 5.9 5.5 0 3.3-2.1 6-5 6-1 0-1.9-.5-2.2-1.1l-.6 2.3c-.2.8-.8 1.9-1.2 2.5.9.3 1.9.4 2.9.4A9 9 0 0 0 12 3z" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a class="footer-insta" href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" data-todo="instagram">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+          <span>Follow us on Instagram <b>@dotnut.au</b></span>
+        </a>
+        <p>&copy; <span id="footerYear">2026</span> DOT NUT. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- order list (no online payment — it becomes an email enquiry) -->
+  <div class="cart-scrim" id="cartScrim" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your order" hidden>
+    <div class="cd-head">
+      <h2 class="cd-title">Your order</h2>
+      <button class="cd-close" type="button" id="cartClose" aria-label="Close order">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <ul class="cd-list" id="cartList"></ul>
+    <div class="cd-empty" id="cartEmpty">
+      <p>Your order is empty.</p>
+      <a href="retail.html#range" class="link-arrow">Browse the range <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+    </div>
+    <div class="cd-foot" id="cartFoot">
+      <div class="cd-total"><span>Items</span><strong id="cartTotal">0</strong></div>
+      <a href="checkout.html" class="btn btn--primary cd-send">Checkout <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+      <a href="cart.html" class="btn btn--outline cd-view">View cart</a>
+      <p class="cd-note">Prices are confirmed by our team before any payment.</p>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/site.js"></script>
+</body>
+</html>

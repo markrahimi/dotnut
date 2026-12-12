@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dot Nut — Premium Iranian Pistachios in Australia</title>
+  <meta name="description" content="Dot Nut brings premium Iranian pistachios to Australia — bulk pistachio paste for businesses and everyday pistachio favourites for home.">
+  <meta name="theme-color" content="#74931e">
+  <link rel="icon" href="images/logo-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/AdventPro-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="fonts/Misproject-Recife.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="is-intro">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- purple "hole" shown until the intro starts: the dot begins huge and shrinks into the logo -->
+  <div class="intro-cover" id="introCover" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       HEADER — transparent over the hero, turns jade once the
+       logo has travelled into its slot (driven by --dock in JS)
+       ========================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-bar">
+      <span class="header-logo-slot" id="headerSlot" aria-hidden="true"></span>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteMenu" aria-label="Open menu">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       BRAND LOGO — one element. Plays the intro (dot drops,
+       splashes, NUT builds) in the hero, then flies into the
+       header slot as the page scrolls.
+       ========================================================= -->
+  <a href="#top" class="brand" id="brand" aria-label="Dot Nut — back to top">
+    <svg class="brand-svg" viewBox="230 190 1440 610" role="img" aria-labelledby="brandTitle">
+      <title id="brandTitle">Dot Nut</title>
+      <g class="lg-splash" id="lgSplash">
+        <ellipse id="lgRipple" cx="316.64" cy="523.66" rx="1" ry="1" />
+      </g>
+      <defs>
+        <radialGradient id="dotShade" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#0c1503" stop-opacity="1"/>
+          <stop offset=".35" stop-color="#2b4109" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#74931e" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <g class="lg-part lg-dot" id="lgDot"><path class="lg-dot-fill" d="M395.5,445.0C395.7,445.8 395.9,446.7 396.1,447.5C396.4,448.4 396.7,449.2 396.9,450.1C397.2,450.9 397.6,451.8 397.9,452.7C398.2,453.6 398.5,454.5 398.9,455.4C399.2,456.3 399.5,457.3 399.8,458.2C400.0,459.1 400.3,460.1 400.4,461.0C400.5,461.9 400.6,462.9 400.6,463.8C400.5,464.7 400.4,465.6 400.2,466.5C399.9,467.3 399.5,468.2 399.1,469.0C398.7,469.8 398.1,470.6 397.5,471.3C396.9,472.0 396.2,472.7 395.5,473.4C394.8,474.1 394.0,474.7 393.2,475.3C392.5,476.0 391.7,476.6 391.0,477.2C390.3,477.8 389.6,478.4 388.9,479.0C388.2,479.6 387.5,480.2 386.9,480.8C386.3,481.4 385.7,482.0 385.1,482.7C384.6,483.3 384.0,483.9 383.5,484.5C382.9,485.2 382.4,485.8 381.9,486.4C381.4,487.1 380.9,487.7 380.4,488.3C379.9,489.0 379.4,489.6 378.8,490.2C378.3,490.8 377.8,491.4 377.3,492.1C376.8,492.7 376.2,493.3 375.7,493.9C375.1,494.5 374.6,495.0 374.0,495.6C373.5,496.2 372.9,496.8 372.3,497.3C371.8,497.9 371.2,498.4 370.6,499.0C370.0,499.5 369.4,500.1 368.8,500.6C368.2,501.1 367.6,501.6 367.0,502.1C366.4,502.7 365.8,503.2 365.1,503.6C364.5,504.1 363.9,504.6 363.2,505.1C362.6,505.5 361.9,506.0 361.3,506.5C360.6,506.9 360.0,507.3 359.3,507.8C358.6,508.2 357.9,508.6 357.3,509.0C356.6,509.5 355.9,509.9 355.2,510.2C354.5,510.6 353.8,511.0 353.1,511.4C352.4,511.8 351.7,512.1 351.0,512.5C350.3,512.8 349.6,513.2 348.9,513.5C348.1,513.8 347.4,514.2 346.7,514.5C346.0,514.8 345.2,515.1 344.5,515.4C343.8,515.7 343.1,516.0 342.3,516.3C341.6,516.7 340.9,517.0 340.1,517.3C339.4,517.6 338.7,518.0 337.9,518.3C337.2,518.7 336.5,519.1 335.8,519.5C335.0,519.9 334.3,520.3 333.6,520.8C332.8,521.2 332.1,521.7 331.4,522.1C330.6,522.6 329.8,523.1 329.1,523.5C328.3,523.9 327.5,524.4 326.7,524.7C325.9,525.0 325.1,525.3 324.2,525.5C323.4,525.7 322.6,525.8 321.7,525.8C320.9,525.9 320.0,525.8 319.2,525.6C318.3,525.5 317.5,525.2 316.6,525.0C315.8,524.7 315.0,524.4 314.2,524.0C313.3,523.7 312.5,523.3 311.7,523.0C310.9,522.7 310.1,522.3 309.4,522.0C308.6,521.7 307.8,521.4 307.0,521.1C306.3,520.8 305.5,520.6 304.7,520.3C303.9,520.1 303.2,519.9 302.4,519.7C301.6,519.5 300.9,519.3 300.1,519.0C299.3,518.8 298.6,518.6 297.8,518.4C297.0,518.2 296.3,518.0 295.5,517.8C294.7,517.5 294.0,517.3 293.2,517.0C292.5,516.8 291.7,516.6 291.0,516.3C290.2,516.0 289.5,515.8 288.7,515.5C288.0,515.3 287.2,515.0 286.5,514.7C285.7,514.5 285.0,514.2 284.2,514.0C283.4,513.8 282.6,513.5 281.8,513.3C281.0,513.1 280.2,513.0 279.4,512.8C278.5,512.6 277.7,512.5 276.8,512.4C275.9,512.2 275.0,512.1 274.1,512.0C273.2,511.9 272.3,511.8 271.3,511.7C270.4,511.6 269.4,511.5 268.5,511.3C267.6,511.1 266.6,510.9 265.7,510.6C264.9,510.4 264.0,510.0 263.2,509.6C262.4,509.2 261.6,508.7 261.0,508.2C260.3,507.6 259.7,506.9 259.2,506.2C258.6,505.5 258.2,504.7 257.8,503.9C257.4,503.0 257.1,502.1 256.8,501.2C256.5,500.3 256.3,499.4 256.1,498.4C255.9,497.5 255.7,496.5 255.5,495.6C255.3,494.7 255.2,493.7 255.0,492.9C254.8,492.0 254.6,491.1 254.4,490.3C254.2,489.4 253.9,488.6 253.7,487.8C253.4,487.0 253.2,486.2 252.9,485.5C252.6,484.7 252.3,484.0 252.0,483.3C251.7,482.5 251.3,481.8 251.0,481.1C250.7,480.4 250.4,479.7 250.0,479.0C249.7,478.2 249.4,477.5 249.1,476.8C248.7,476.1 248.4,475.4 248.1,474.7C247.8,474.0 247.5,473.2 247.2,472.5C246.9,471.8 246.6,471.1 246.4,470.3C246.1,469.6 245.8,468.9 245.6,468.1C245.3,467.4 245.1,466.6 244.8,465.9C244.6,465.1 244.4,464.4 244.1,463.6C243.9,462.9 243.7,462.1 243.5,461.4C243.3,460.6 243.1,459.8 243.0,459.1C242.8,458.3 242.6,457.5 242.5,456.8C242.3,456.0 242.2,455.2 242.0,454.4C241.9,453.7 241.8,452.9 241.7,452.1C241.5,451.3 241.4,450.5 241.3,449.8C241.2,449.0 241.1,448.2 241.1,447.4C241.0,446.6 240.9,445.8 240.8,445.0C240.7,444.2 240.6,443.4 240.5,442.6C240.4,441.8 240.3,441.0 240.2,440.2C240.0,439.4 239.9,438.6 239.7,437.7C239.5,436.9 239.3,436.1 239.1,435.2C238.9,434.4 238.7,433.5 238.5,432.6C238.3,431.8 238.0,430.9 237.9,430.0C237.7,429.1 237.6,428.2 237.6,427.3C237.5,426.5 237.6,425.6 237.7,424.8C237.8,423.9 238.1,423.1 238.3,422.3C238.6,421.5 239.0,420.7 239.5,419.9C239.9,419.2 240.4,418.5 240.9,417.7C241.4,417.0 241.9,416.3 242.4,415.6C243.0,414.9 243.5,414.3 244.0,413.6C244.5,412.9 245.0,412.2 245.4,411.5C245.9,410.8 246.3,410.1 246.8,409.4C247.2,408.7 247.6,408.0 248.0,407.3C248.4,406.6 248.8,405.9 249.2,405.2C249.6,404.4 250.1,403.7 250.5,403.0C250.9,402.3 251.3,401.6 251.8,400.9C252.2,400.2 252.6,399.5 253.1,398.8C253.5,398.1 254.0,397.4 254.4,396.7C254.9,396.0 255.3,395.4 255.7,394.6C256.2,393.9 256.6,393.2 257.0,392.5C257.5,391.7 257.9,391.0 258.3,390.2C258.6,389.4 259.0,388.6 259.4,387.8C259.8,386.9 260.1,386.1 260.5,385.2C260.8,384.3 261.2,383.4 261.6,382.5C262.0,381.7 262.3,380.8 262.8,379.9C263.3,379.1 263.7,378.3 264.3,377.5C264.9,376.8 265.5,376.1 266.2,375.5C266.8,375.0 267.6,374.5 268.4,374.1C269.2,373.7 270.1,373.4 271.0,373.1C271.9,372.9 272.9,372.8 273.9,372.7C274.8,372.6 275.9,372.6 276.8,372.6C277.8,372.6 278.8,372.6 279.8,372.7C280.7,372.7 281.7,372.7 282.6,372.7C283.5,372.7 284.4,372.7 285.3,372.6C286.2,372.6 287.1,372.5 287.9,372.4C288.7,372.3 289.6,372.2 290.4,372.1C291.2,372.0 292.0,371.9 292.8,371.7C293.6,371.6 294.4,371.5 295.2,371.4C296.0,371.2 296.8,371.1 297.6,371.0C298.4,370.9 299.2,370.8 300.0,370.7C300.8,370.6 301.6,370.5 302.4,370.4C303.2,370.3 304.0,370.3 304.8,370.2C305.6,370.2 306.4,370.1 307.2,370.1C308.0,370.1 308.8,370.0 309.6,370.0C310.3,370.0 311.1,370.0 311.9,370.1C312.7,370.1 313.5,370.1 314.3,370.2C315.1,370.2 315.9,370.3 316.6,370.3C317.4,370.4 318.2,370.5 319.0,370.6C319.8,370.6 320.5,370.7 321.3,370.9C322.1,371.0 322.8,371.1 323.6,371.2C324.4,371.3 325.2,371.5 325.9,371.6C326.7,371.8 327.4,371.9 328.2,372.1C328.9,372.3 329.7,372.4 330.4,372.6C331.2,372.8 331.9,373.0 332.7,373.2C333.4,373.4 334.2,373.6 334.9,373.8C335.7,374.0 336.4,374.3 337.1,374.5C337.9,374.7 338.6,374.9 339.3,375.1C340.1,375.3 340.8,375.6 341.6,375.7C342.3,375.9 343.1,376.1 343.9,376.3C344.6,376.4 345.4,376.6 346.2,376.7C347.0,376.8 347.8,376.9 348.6,377.0C349.5,377.1 350.3,377.1 351.2,377.2C352.0,377.3 352.9,377.4 353.8,377.5C354.6,377.6 355.5,377.7 356.3,377.9C357.1,378.2 357.9,378.4 358.7,378.7C359.5,379.1 360.2,379.5 360.9,380.0C361.5,380.4 362.1,381.0 362.7,381.6C363.3,382.2 363.8,382.9 364.3,383.6C364.8,384.2 365.3,385.0 365.7,385.7C366.2,386.4 366.6,387.2 367.0,387.9C367.5,388.6 367.9,389.3 368.3,390.0C368.8,390.7 369.2,391.3 369.7,392.0C370.2,392.6 370.7,393.2 371.2,393.8C371.7,394.4 372.2,395.0 372.7,395.6C373.2,396.2 373.7,396.8 374.2,397.4C374.7,398.0 375.3,398.5 375.8,399.1C376.3,399.7 376.8,400.3 377.3,400.9C377.8,401.5 378.3,402.1 378.8,402.8C379.3,403.4 379.8,404.0 380.3,404.6C380.8,405.3 381.2,405.9 381.7,406.6C382.1,407.2 382.6,407.9 383.0,408.5C383.5,409.2 383.9,409.9 384.3,410.5C384.7,411.2 385.1,411.9 385.5,412.6C385.9,413.3 386.3,414.0 386.7,414.7C387.1,415.4 387.4,416.1 387.8,416.9C388.1,417.6 388.5,418.3 388.8,419.0C389.1,419.8 389.4,420.5 389.7,421.3C390.0,422.0 390.3,422.8 390.6,423.5C390.9,424.3 391.1,425.1 391.4,425.8C391.6,426.6 391.8,427.4 392.1,428.2C392.3,428.9 392.5,429.7 392.7,430.5C392.9,431.3 393.1,432.1 393.2,432.9C393.4,433.7 393.6,434.5 393.7,435.3C393.9,436.1 394.0,436.9 394.1,437.7C394.3,438.5 394.4,439.3 394.6,440.1C394.7,440.9 394.8,441.7 395.0,442.6C395.2,443.4 395.3,444.2 395.5,445.0ZM420.8,469.8A7,7 0 1 0 406.8,469.8A7,7 0 1 0 420.8,469.8ZM254.8,521.0A6,6 0 1 0 242.8,521.0A6,6 0 1 0 254.8,521.0ZM264.8,364.2A5,5 0 1 0 254.8,364.2A5,5 0 1 0 264.8,364.2Z"/><path class="lg-dot-shade" id="lgDotShade" d="M395.5,445.0C395.7,445.8 395.9,446.7 396.1,447.5C396.4,448.4 396.7,449.2 396.9,450.1C397.2,450.9 397.6,451.8 397.9,452.7C398.2,453.6 398.5,454.5 398.9,455.4C399.2,456.3 399.5,457.3 399.8,458.2C400.0,459.1 400.3,460.1 400.4,461.0C400.5,461.9 400.6,462.9 400.6,463.8C400.5,464.7 400.4,465.6 400.2,466.5C399.9,467.3 399.5,468.2 399.1,469.0C398.7,469.8 398.1,470.6 397.5,471.3C396.9,472.0 396.2,472.7 395.5,473.4C394.8,474.1 394.0,474.7 393.2,475.3C392.5,476.0 391.7,476.6 391.0,477.2C390.3,477.8 389.6,478.4 388.9,479.0C388.2,479.6 387.5,480.2 386.9,480.8C386.3,481.4 385.7,482.0 385.1,482.7C384.6,483.3 384.0,483.9 383.5,484.5C382.9,485.2 382.4,485.8 381.9,486.4C381.4,487.1 380.9,487.7 380.4,488.3C379.9,489.0 379.4,489.6 378.8,490.2C378.3,490.8 377.8,491.4 377.3,492.1C376.8,492.7 376.2,493.3 375.7,493.9C375.1,494.5 374.6,495.0 374.0,495.6C373.5,496.2 372.9,496.8 372.3,497.3C371.8,497.9 371.2,498.4 370.6,499.0C370.0,499.5 369.4,500.1 368.8,500.6C368.2,501.1 367.6,501.6 367.0,502.1C366.4,502.7 365.8,503.2 365.1,503.6C364.5,504.1 363.9,504.6 363.2,505.1C362.6,505.5 361.9,506.0 361.3,506.5C360.6,506.9 360.0,507.3 359.3,507.8C358.6,508.2 357.9,508.6 357.3,509.0C356.6,509.5 355.9,509.9 355.2,510.2C354.5,510.6 353.8,511.0 353.1,511.4C352.4,511.8 351.7,512.1 351.0,512.5C350.3,512.8 349.6,513.2 348.9,513.5C348.1,513.8 347.4,514.2 346.7,514.5C346.0,514.8 345.2,515.1 344.5,515.4C343.8,515.7 343.1,516.0 342.3,516.3C341.6,516.7 340.9,517.0 340.1,517.3C339.4,517.6 338.7,518.0 337.9,518.3C337.2,518.7 336.5,519.1 335.8,519.5C335.0,519.9 334.3,520.3 333.6,520.8C332.8,521.2 332.1,521.7 331.4,522.1C330.6,522.6 329.8,523.1 329.1,523.5C328.3,523.9 327.5,524.4 326.7,524.7C325.9,525.0 325.1,525.3 324.2,525.5C323.4,525.7 322.6,525.8 321.7,525.8C320.9,525.9 320.0,525.8 319.2,525.6C318.3,525.5 317.5,525.2 316.6,525.0C315.8,524.7 315.0,524.4 314.2,524.0C313.3,523.7 312.5,523.3 311.7,523.0C310.9,522.7 310.1,522.3 309.4,522.0C308.6,521.7 307.8,521.4 307.0,521.1C306.3,520.8 305.5,520.6 304.7,520.3C303.9,520.1 303.2,519.9 302.4,519.7C301.6,519.5 300.9,519.3 300.1,519.0C299.3,518.8 298.6,518.6 297.8,518.4C297.0,518.2 296.3,518.0 295.5,517.8C294.7,517.5 294.0,517.3 293.2,517.0C292.5,516.8 291.7,516.6 291.0,516.3C290.2,516.0 289.5,515.8 288.7,515.5C288.0,515.3 287.2,515.0 286.5,514.7C285.7,514.5 285.0,514.2 284.2,514.0C283.4,513.8 282.6,513.5 281.8,513.3C281.0,513.1 280.2,513.0 279.4,512.8C278.5,512.6 277.7,512.5 276.8,512.4C275.9,512.2 275.0,512.1 274.1,512.0C273.2,511.9 272.3,511.8 271.3,511.7C270.4,511.6 269.4,511.5 268.5,511.3C267.6,511.1 266.6,510.9 265.7,510.6C264.9,510.4 264.0,510.0 263.2,509.6C262.4,509.2 261.6,508.7 261.0,508.2C260.3,507.6 259.7,506.9 259.2,506.2C258.6,505.5 258.2,504.7 257.8,503.9C257.4,503.0 257.1,502.1 256.8,501.2C256.5,500.3 256.3,499.4 256.1,498.4C255.9,497.5 255.7,496.5 255.5,495.6C255.3,494.7 255.2,493.7 255.0,492.9C254.8,492.0 254.6,491.1 254.4,490.3C254.2,489.4 253.9,488.6 253.7,487.8C253.4,487.0 253.2,486.2 252.9,485.5C252.6,484.7 252.3,484.0 252.0,483.3C251.7,482.5 251.3,481.8 251.0,481.1C250.7,480.4 250.4,479.7 250.0,479.0C249.7,478.2 249.4,477.5 249.1,476.8C248.7,476.1 248.4,475.4 248.1,474.7C247.8,474.0 247.5,473.2 247.2,472.5C246.9,471.8 246.6,471.1 246.4,470.3C246.1,469.6 245.8,468.9 245.6,468.1C245.3,467.4 245.1,466.6 244.8,465.9C244.6,465.1 244.4,464.4 244.1,463.6C243.9,462.9 243.7,462.1 243.5,461.4C243.3,460.6 243.1,459.8 243.0,459.1C242.8,458.3 242.6,457.5 242.5,456.8C242.3,456.0 242.2,455.2 242.0,454.4C241.9,453.7 241.8,452.9 241.7,452.1C241.5,451.3 241.4,450.5 241.3,449.8C241.2,449.0 241.1,448.2 241.1,447.4C241.0,446.6 240.9,445.8 240.8,445.0C240.7,444.2 240.6,443.4 240.5,442.6C240.4,441.8 240.3,441.0 240.2,440.2C240.0,439.4 239.9,438.6 239.7,437.7C239.5,436.9 239.3,436.1 239.1,435.2C238.9,434.4 238.7,433.5 238.5,432.6C238.3,431.8 238.0,430.9 237.9,430.0C237.7,429.1 237.6,428.2 237.6,427.3C237.5,426.5 237.6,425.6 237.7,424.8C237.8,423.9 238.1,423.1 238.3,422.3C238.6,421.5 239.0,420.7 239.5,419.9C239.9,419.2 240.4,418.5 240.9,417.7C241.4,417.0 241.9,416.3 242.4,415.6C243.0,414.9 243.5,414.3 244.0,413.6C244.5,412.9 245.0,412.2 245.4,411.5C245.9,410.8 246.3,410.1 246.8,409.4C247.2,408.7 247.6,408.0 248.0,407.3C248.4,406.6 248.8,405.9 249.2,405.2C249.6,404.4 250.1,403.7 250.5,403.0C250.9,402.3 251.3,401.6 251.8,400.9C252.2,400.2 252.6,399.5 253.1,398.8C253.5,398.1 254.0,397.4 254.4,396.7C254.9,396.0 255.3,395.4 255.7,394.6C256.2,393.9 256.6,393.2 257.0,392.5C257.5,391.7 257.9,391.0 258.3,390.2C258.6,389.4 259.0,388.6 259.4,387.8C259.8,386.9 260.1,386.1 260.5,385.2C260.8,384.3 261.2,383.4 261.6,382.5C262.0,381.7 262.3,380.8 262.8,379.9C263.3,379.1 263.7,378.3 264.3,377.5C264.9,376.8 265.5,376.1 266.2,375.5C266.8,375.0 267.6,374.5 268.4,374.1C269.2,373.7 270.1,373.4 271.0,373.1C271.9,372.9 272.9,372.8 273.9,372.7C274.8,372.6 275.9,372.6 276.8,372.6C277.8,372.6 278.8,372.6 279.8,372.7C280.7,372.7 281.7,372.7 282.6,372.7C283.5,372.7 284.4,372.7 285.3,372.6C286.2,372.6 287.1,372.5 287.9,372.4C288.7,372.3 289.6,372.2 290.4,372.1C291.2,372.0 292.0,371.9 292.8,371.7C293.6,371.6 294.4,371.5 295.2,371.4C296.0,371.2 296.8,371.1 297.6,371.0C298.4,370.9 299.2,370.8 300.0,370.7C300.8,370.6 301.6,370.5 302.4,370.4C303.2,370.3 304.0,370.3 304.8,370.2C305.6,370.2 306.4,370.1 307.2,370.1C308.0,370.1 308.8,370.0 309.6,370.0C310.3,370.0 311.1,370.0 311.9,370.1C312.7,370.1 313.5,370.1 314.3,370.2C315.1,370.2 315.9,370.3 316.6,370.3C317.4,370.4 318.2,370.5 319.0,370.6C319.8,370.6 320.5,370.7 321.3,370.9C322.1,371.0 322.8,371.1 323.6,371.2C324.4,371.3 325.2,371.5 325.9,371.6C326.7,371.8 327.4,371.9 328.2,372.1C328.9,372.3 329.7,372.4 330.4,372.6C331.2,372.8 331.9,373.0 332.7,373.2C333.4,373.4 334.2,373.6 334.9,373.8C335.7,374.0 336.4,374.3 337.1,374.5C337.9,374.7 338.6,374.9 339.3,375.1C340.1,375.3 340.8,375.6 341.6,375.7C342.3,375.9 343.1,376.1 343.9,376.3C344.6,376.4 345.4,376.6 346.2,376.7C347.0,376.8 347.8,376.9 348.6,377.0C349.5,377.1 350.3,377.1 351.2,377.2C352.0,377.3 352.9,377.4 353.8,377.5C354.6,377.6 355.5,377.7 356.3,377.9C357.1,378.2 357.9,378.4 358.7,378.7C359.5,379.1 360.2,379.5 360.9,380.0C361.5,380.4 362.1,381.0 362.7,381.6C363.3,382.2 363.8,382.9 364.3,383.6C364.8,384.2 365.3,385.0 365.7,385.7C366.2,386.4 366.6,387.2 367.0,387.9C367.5,388.6 367.9,389.3 368.3,390.0C368.8,390.7 369.2,391.3 369.7,392.0C370.2,392.6 370.7,393.2 371.2,393.8C371.7,394.4 372.2,395.0 372.7,395.6C373.2,396.2 373.7,396.8 374.2,397.4C374.7,398.0 375.3,398.5 375.8,399.1C376.3,399.7 376.8,400.3 377.3,400.9C377.8,401.5 378.3,402.1 378.8,402.8C379.3,403.4 379.8,404.0 380.3,404.6C380.8,405.3 381.2,405.9 381.7,406.6C382.1,407.2 382.6,407.9 383.0,408.5C383.5,409.2 383.9,409.9 384.3,410.5C384.7,411.2 385.1,411.9 385.5,412.6C385.9,413.3 386.3,414.0 386.7,414.7C387.1,415.4 387.4,416.1 387.8,416.9C388.1,417.6 388.5,418.3 388.8,419.0C389.1,419.8 389.4,420.5 389.7,421.3C390.0,422.0 390.3,422.8 390.6,423.5C390.9,424.3 391.1,425.1 391.4,425.8C391.6,426.6 391.8,427.4 392.1,428.2C392.3,428.9 392.5,429.7 392.7,430.5C392.9,431.3 393.1,432.1 393.2,432.9C393.4,433.7 393.6,434.5 393.7,435.3C393.9,436.1 394.0,436.9 394.1,437.7C394.3,438.5 394.4,439.3 394.6,440.1C394.7,440.9 394.8,441.7 395.0,442.6C395.2,443.4 395.3,444.2 395.5,445.0ZM420.8,469.8A7,7 0 1 0 406.8,469.8A7,7 0 1 0 420.8,469.8ZM254.8,521.0A6,6 0 1 0 242.8,521.0A6,6 0 1 0 254.8,521.0ZM264.8,364.2A5,5 0 1 0 254.8,364.2A5,5 0 1 0 264.8,364.2Z" fill="url(#dotShade)" opacity="0"/><ellipse class="lg-dot-shine" cx="292.64" cy="419.02" rx="21" ry="10" transform="rotate(-38 292.64 419.02)"/><circle class="lg-dot-shine" cx="320.64" cy="401.02" r="5"/></g>
+      <g class="lg-part lg-n1" id="lgN1"><rect x="483.47" y="207.54" width="161.45" height="320.35"/></g>
+      <g class="lg-part lg-n2" id="lgN2"><rect x="729.6" y="170.19" width="20.73" height="275.4" transform="translate(10.68 640.28) rotate(-47.09)"/></g>
+      <g class="lg-part lg-n3" id="lgN3"><rect x="818.3" y="207.54" width="161.45" height="320.35"/></g>
+      <g class="lg-part lg-u" id="lgU"><path d="M1205.69,207.55v162.99h-34.87v-162.99h-156.74l-.36,165.56s4.15,155.26,174.36,154.79c178.27-.26,174.36-154.79,174.36-154.79l.36-165.56h-157.11Z"/></g>
+      <g class="lg-part lg-t1" id="lgT1"><rect x="1395.15" y="206.5" width="265.42" height="20.73"/></g>
+      <g class="lg-part lg-t2" id="lgT2"><rect x="1447.13" y="207.54" width="161.45" height="320.35"/></g>
+      <g class="lg-part lg-text" id="lgText"><text x="483.47" y="739.09">DOT NUT</text></g>
+      <path class="lg-swoosh" id="lgSwoosh" pathLength="1" d="M478,782 C600,770 760,768 1010,774" />
+    </svg>
+  </a>
+
+  <!-- =========================================================
+       FULL-SCREEN MENU
+       ========================================================= -->
+  <div class="site-menu" id="siteMenu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+    <div class="menu-inner">
+      <div class="menu-top">
+        <a href="#top" class="menu-logo" data-menu-close aria-label="Dot Nut — home">
+          <img src="images/logo-mark.svg" alt="" width="140" height="38">
+        </a>
+        <button class="menu-close" type="button" data-menu-close aria-label="Close menu">
+          <span>Close</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <div class="menu-body">
+        <nav class="menu-nav" aria-label="Primary">
+          <ol>
+            <li><a href="#top" data-menu-close><span class="mn-num">01</span><span class="mn-label">Home</span></a></li>
+            <li><a href="about.html" data-menu-close><span class="mn-num">02</span><span class="mn-label">About Us</span></a></li>
+            <li><a href="wholesale.html" data-menu-close><span class="mn-num">03</span><span class="mn-label">Wholesale</span></a></li>
+            <li><a href="retail.html" data-menu-close><span class="mn-num">04</span><span class="mn-label">Retail</span></a></li>
+            <li><a href="#story" data-menu-close><span class="mn-num">05</span><span class="mn-label">Our Story</span></a></li>
+            <li><a class="is-soon" aria-disabled="true" title="Coming soon"><span class="mn-num">06</span><span class="mn-label">Recipes</span><span class="mn-soon">Coming soon</span></a></li>
+            <li><a href="contact.html" data-menu-close><span class="mn-num">07</span><span class="mn-label">Contact</span></a></li>
+          </ol>
+        </nav>
+
+        <aside class="menu-aside">
+          <div class="menu-friends" aria-hidden="true">
+            <img class="mf mf--almond" src="images/friends/almond.webp" alt="" width="502" height="900" loading="lazy">
+            <img class="mf mf--pistachio" src="images/friends/cta-pistachio.webp" alt="" width="485" height="666" loading="lazy">
+            <img class="mf mf--fig" src="images/friends/fig.webp" alt="" width="542" height="626" loading="lazy">
+          </div>
+          <div class="menu-contact">
+            <p class="menu-label">Say hello</p>
+            <a href="mailto:info@dotnut.com.au">info@dotnut.com.au</a>
+            <a href="tel:+61478841767"><span class="mc-tag">AU</span> +61 478 841 767</a>
+            <a href="tel:+971000000000" data-todo="dubai-number"><span class="mc-tag">Dubai</span> +971 XX XXX XXXX</a>
+            <a href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" data-todo="instagram"><span class="mc-tag">IG</span> @dotnut.au</a>
+            <p>21 Wentworth Ave, Kingston ACT 2604</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- =========================================================
+         1 · HERO / INTRO
+         ========================================================= -->
+    <section class="hero" id="top">
+      <div class="hero-stage">
+        <div class="hero-logo-slot" id="heroSlot" aria-hidden="true"></div>
+        <p class="hero-tagline">Taste it once, nothing else will ever compare!</p>
+      </div>
+      <a href="#range" class="scroll-cue" aria-label="Scroll to products">
+        <span class="scroll-mouse" aria-hidden="true"><span class="scroll-wheel"></span></span>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         2 · WHOLESALE / RETAIL
+         ========================================================= -->
+    <section class="range" id="range" aria-labelledby="rangeTitle">
+      <h2 class="sr-only" id="rangeTitle">Our ranges</h2>
+      <div class="container range-grid">
+
+        <article class="range-col range-col--wholesale reveal">
+          <span class="range-chip">For business</span>
+          <h3 class="range-title">Wholesale</h3>
+          <p class="range-sub">Bulk packs for your business</p>
+          <a href="wholesale.html#enquiry" class="btn btn--primary">
+            Wholesale enquiries
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
+          </a>
+          <a href="wholesale.html" class="range-media" tabindex="-1" aria-hidden="true">
+            <img src="images/range-wholesale.webp" alt="" width="1767" height="880" loading="lazy">
+          </a>
+        </article>
+
+        <span class="range-divider" aria-hidden="true"></span>
+
+        <article class="range-col range-col--retail reveal reveal--delay">
+          <span class="range-chip">For home</span>
+          <h3 class="range-title">Retail</h3>
+          <p class="range-sub">Everyday favourites for home</p>
+          <a href="retail.html#range" class="btn btn--primary">
+            Explore the range
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
+          </a>
+          <a href="retail.html" class="range-media" tabindex="-1" aria-hidden="true">
+            <img src="images/range-retail.webp" alt="" width="1323" height="950" loading="lazy">
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2b · PROMISE — four brand values + crossing ribbons that
+         carry the page into the story
+         ========================================================= -->
+    <section class="promise" id="values" aria-labelledby="promiseTitle">
+      <div class="container">
+        <h2 class="sr-only" id="promiseTitle">What goes into every jar</h2>
+        <ul class="promise-grid">
+          <li class="promise-item promise-item--green">
+            <span class="promise-badge" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path pathLength="1" d="M10 38c0-15 10-26 29-27 0 19-11 29-26 29"/><path pathLength="1" d="M10 38l17-17"/><path pathLength="1" d="M20 29h7M24 25v-6"/></svg>
+            </span>
+            <h3 class="promise-title">100% Natural</h3>
+            <p class="promise-sub">Only pure nuts.</p>
+          </li>
+          <li class="promise-item promise-item--amber">
+            <span class="promise-badge" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path pathLength="1" d="M18 7h12M20 7v11L10 35a4 4 0 0 0 3.5 6h21a4 4 0 0 0 3.5-6L28 18V7"/><path pathLength="1" d="M15 29h18"/><path pathLength="1" d="M7 7l34 34"/></svg>
+            </span>
+            <h3 class="promise-title">No Additives</h3>
+            <p class="promise-sub">Nothing artificial.</p>
+          </li>
+          <li class="promise-item promise-item--purple">
+            <span class="promise-badge" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path pathLength="1" d="M24 6c8 0 13 8 13 18s-5 18-13 18-13-8-13-18S16 6 24 6z"/><path pathLength="1" d="M24 13c4 3 6 7 6 11s-2 8-6 11c-4-3-6-7-6-11s2-8 6-11z"/><path pathLength="1" d="M40 8l1.5 3.5L45 13l-3.5 1.5L40 18l-1.5-3.5L35 13l3.5-1.5z"/></svg>
+            </span>
+            <h3 class="promise-title">Rich in Nutrients</h3>
+            <p class="promise-sub">Goodness in every bite.</p>
+          </li>
+          <li class="promise-item promise-item--red">
+            <span class="promise-badge" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path pathLength="1" d="M24 40S7 30 7 18a9 9 0 0 1 17-4 9 9 0 0 1 17 4c0 12-17 22-17 22z"/><path pathLength="1" d="M14 18a5 5 0 0 1 5-5"/></svg>
+            </span>
+            <h3 class="promise-title">Made with Love</h3>
+            <p class="promise-sub">For you and the planet.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="ribbons" aria-hidden="true">
+        <div class="ribbon ribbon--back"><div class="ribbon-track">
+          <span>Just natural</span><i></i><span>Just nut</span><i></i><span>From Kerman with love</span><i></i><span>Just natural</span><i></i><span>Just nut</span><i></i><span>From Kerman with love</span><i></i>
+        </div></div>
+        <div class="ribbon ribbon--front"><div class="ribbon-track">
+          <span>100% Natural</span><i></i><span>No Additives</span><i></i><span>Rich in Nutrients</span><i></i><span>Made with Love</span><i></i><span>100% Natural</span><i></i><span>No Additives</span><i></i><span>Rich in Nutrients</span><i></i><span>Made with Love</span><i></i>
+        </div></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3 · OUR STORY — pinned horizontal journey on desktop,
+         swipe slider on small screens
+         ========================================================= -->
+    <section class="story" id="story" aria-labelledby="storyTitle">
+      <div class="story-pin" id="storyPin">
+        <div class="container story-head">
+          <div>
+            <p class="eyebrow">From Kerman to Australia</p>
+            <h2 class="story-title" id="storyTitle">Our Story</h2>
+            <p class="story-swipe" aria-hidden="true">Swipe <svg viewBox="0 0 26 12"><path d="M1 6h23M19 1l5 5-5 5"/></svg></p>
+          </div>
+        </div>
+
+        <div class="story-viewport" id="storyViewport">
+          <ol class="story-track" id="storyTrack">
+            <li class="chapter">
+              <figure class="chapter-art"><img src="images/story/01-kerman.webp" alt="Pencil sketch of pistachio orchards in Kerman with a bowl of pistachios" width="698" height="654" loading="lazy"></figure>
+              <div class="chapter-copy">
+                <span class="chapter-num">01</span>
+                <h3>Rooted in Kerman</h3>
+                <p>Our story begins in Kerman, Iran — one of the world’s finest pistachio regions. Growing up surrounded by orchards, we learned early what real quality tastes like.</p>
+              </div>
+            </li>
+            <li class="chapter">
+              <figure class="chapter-art"><img src="images/story/02-home.webp" alt="Pencil sketch of a mother and son baking cookies together" width="948" height="952" loading="lazy"></figure>
+              <div class="chapter-copy">
+                <span class="chapter-num">02</span>
+                <h3>Inspired by home</h3>
+                <p>Our founder’s first inspiration came from his mother’s baking. The cookies she made with love became a tradition — and a memory that stayed for life.</p>
+              </div>
+            </li>
+            <li class="chapter">
+              <figure class="chapter-art"><img src="images/story/03-market.webp" alt="Pencil sketch of the Azar Dokht Persian Bakery market stall in Canberra" width="744" height="642" loading="lazy"></figure>
+              <div class="chapter-copy">
+                <span class="chapter-num">03</span>
+                <h3>A small start, a big response</h3>
+                <p>In Canberra, Azar Dokht Persian Bakery began as a weekend stall at the Old Bus Depot Markets. Our cookies sold out — again and again.</p>
+              </div>
+            </li>
+            <li class="chapter">
+              <figure class="chapter-art"><img src="images/story/04-shipment.webp" alt="Pencil sketch of a shipping container being unloaded next to import documents" width="700" height="544" loading="lazy"></figure>
+              <div class="chapter-copy">
+                <span class="chapter-num">04</span>
+                <h3>One question changed everything</h3>
+                <p>“Where do you get your pistachios?” A simple question to a supplier showed us importing from Iran was possible. Months of research later, our first shipment arrived — and Dot Nut began.</p>
+              </div>
+            </li>
+            <li class="chapter">
+              <figure class="chapter-art"><img src="images/story/05-paste.webp" alt="Pencil sketch of a bowl of pistachios beside a jar of pure pistachio paste" width="652" height="540" loading="lazy"></figure>
+              <div class="chapter-copy">
+                <span class="chapter-num">05</span>
+                <h3>Raising the standard</h3>
+                <p>We found a gap in Australia — especially in pistachio paste — so we made our own: premium Iranian pistachios, pure, with no additives. Bakers and chocolatiers taste the difference instantly.</p>
+              </div>
+            </li>
+            <li class="chapter chapter--final">
+              <figure class="chapter-art"><img src="images/story/06-australia.webp" alt="Pencil sketch of a pistachio branch with a dotted path to a map of Australia" width="740" height="360" loading="lazy"></figure>
+              <div class="chapter-copy">
+                <span class="chapter-num">06</span>
+                <h3>From Kerman to Australia</h3>
+                <p>From a mother’s baking to a thriving Australian business, Dot Nut is how we share the pistachios we grew up with — connecting our heritage with the place we now call home.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="container">
+          <div class="story-progress" aria-hidden="true">
+            <span class="sp-label">Kerman</span>
+            <span class="sp-line"><span class="sp-fill" id="storyFill"></span><span class="sp-dot" id="storyDot"></span></span>
+            <span class="sp-label">Australia <svg viewBox="0 0 24 24"><path d="M12 20.3S3 15 3 8.7A4.7 4.7 0 0 1 12 6a4.7 4.7 0 0 1 9 2.7C21 15 12 20.3 12 20.3z"/></svg></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4 · MEET DOT'S BEST FRIENDS
+         ========================================================= -->
+    <section class="friends" id="friends" aria-labelledby="friendsTitle">
+      <div class="container">
+        <div class="friends-grid">
+          <div class="friend-intro reveal">
+            <h2 class="friends-title" id="friendsTitle">Meet Dot’s<span>Best Friends!</span></h2>
+            <p class="friends-lead">Each nut has its own superpower! Together, they bring natural energy, great taste, and lots of fun to your everyday.</p>
+            <a href="about.html" class="link-arrow">
+              Learn more about us
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
+            </a>
+          </div>
+          <div class="friend">
+            <div class="friend-photo"><img src="images/friends/pistachio.webp" alt="Pistachio character" width="761" height="900" loading="lazy"></div>
+            <h3 class="friend-name">Pistachio</h3>
+            <p class="friend-tag">The cheerful one. Full of color and life!</p>
+          </div>
+          <div class="friend">
+            <div class="friend-photo"><img src="images/friends/almond.webp" alt="Almond character" width="502" height="900" loading="lazy"></div>
+            <h3 class="friend-name">Almond</h3>
+            <p class="friend-tag">The strong one. Packed with protein!</p>
+          </div>
+          <div class="friend">
+            <div class="friend-photo"><img src="images/friends/fig.webp" alt="Fig character" width="542" height="626" loading="lazy"></div>
+            <h3 class="friend-name">Fig</h3>
+            <p class="friend-tag">The sweet one. Bouncy and full of energy!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4b · OUR RANGE — retail / wholesale switch
+         ========================================================= -->
+    <section class="products" id="products" aria-labelledby="productsTitle">
+      <div class="container">
+        <div class="products-head reveal">
+          <div>
+            <p class="eyebrow">Our range</p>
+            <h2 class="products-title" id="productsTitle">Pure pistachio,<br><span>every size.</span></h2>
+          </div>
+          <div class="products-switch" role="tablist" aria-label="Product range">
+            <span class="ps-indicator" aria-hidden="true"></span>
+            <button type="button" role="tab" class="ps-tab" id="tabWholesale" aria-selected="true" aria-controls="panelWholesale">Wholesale <small>For business</small></button>
+            <button type="button" role="tab" class="ps-tab" id="tabRetail" aria-selected="false" aria-controls="panelRetail" tabindex="-1">Retail <small>For home</small></button>
+          </div>
+        </div>
+
+        <div class="products-panel is-active" id="panelWholesale" role="tabpanel" aria-labelledby="tabWholesale">
+          <ul class="products-grid">
+              <li class="product" style="--tint:#eef1d9">
+                <a href="product.html?p=paste-case" class="product-link">
+                  <div class="product-media"><img src="images/products/wholesale-paste-case.webp" alt="Case of Dot Nut 100% pistachio paste with four 4.5 kg tins" width="1000" height="800" loading="lazy"></div>
+                  <div class="product-info">
+                    <div class="product-chips"><span class="chip">4 × 4.5 kg</span><span class="chip">Case</span></div>
+                    <h3 class="product-name">100% Pistachio Paste</h3>
+                    <p class="product-desc">Roasted or raw. No fillers, no added sugar.</p>
+                  </div>
+                  <span class="product-go" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+                </a>
+              </li>
+              <li class="product" style="--tint:#eef4dc">
+                <a href="product.html?p=paste-tin" class="product-link">
+                  <div class="product-media"><img src="images/products/wholesale-paste-tin.webp" alt="Single 4.5 kg tin of Dot Nut 100% pistachio paste" width="1000" height="800" loading="lazy"></div>
+                  <div class="product-info">
+                    <div class="product-chips"><span class="chip">4.5 kg</span><span class="chip">Tin</span></div>
+                    <h3 class="product-name">100% Pistachio Paste</h3>
+                    <p class="product-desc">The same pure paste in a single tin.</p>
+                  </div>
+                  <span class="product-go" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+                </a>
+              </li>
+              <li class="product" style="--tint:#f2ecd6">
+                <a href="product.html?p=bucket-10" class="product-link">
+                  <div class="product-media"><img src="images/products/wholesale-bucket-10.webp" alt="10 kg bucket of Dot Nut pistachio paste" width="1000" height="800" loading="lazy"></div>
+                  <div class="product-info">
+                    <div class="product-chips"><span class="chip">10 kg</span><span class="chip">Bucket</span></div>
+                    <h3 class="product-name">100% Pistachio Paste</h3>
+                    <p class="product-desc">For gelato, fillings and chocolate.</p>
+                  </div>
+                  <span class="product-go" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+                </a>
+              </li>
+              <li class="product" style="--tint:#f5eedb">
+                <a href="product.html?p=bucket-20" class="product-link">
+                  <div class="product-media"><img src="images/products/wholesale-bucket-20.webp" alt="20 kg bucket of Dot Nut pistachio paste" width="1000" height="800" loading="lazy"></div>
+                  <div class="product-info">
+                    <div class="product-chips"><span class="chip">20 kg</span><span class="chip">Bucket</span></div>
+                    <h3 class="product-name">100% Pistachio Paste</h3>
+                    <p class="product-desc">Our biggest pack for busy kitchens.</p>
+                  </div>
+                  <span class="product-go" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+                </a>
+              </li>
+              <li class="product" style="--tint:#e5eedf">
+                <a href="product.html?p=kernels" class="product-link">
+                  <div class="product-media"><img src="images/products/wholesale-kernels.webp" alt="10 kg carton and vacuum bag of Iranian pistachio kernels" width="1000" height="800" loading="lazy"></div>
+                  <div class="product-info">
+                    <div class="product-chips"><span class="chip">10 kg</span><span class="chip">Carton</span></div>
+                    <h3 class="product-name">Iranian Pistachio Kernels</h3>
+                    <p class="product-desc">Roasted or raw, hand-selected kernels.</p>
+                  </div>
+                  <span class="product-go" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+                </a>
+              </li>
+              <li class="product" style="--tint:#e3eecf">
+                <a href="product.html?p=slivered" class="product-link">
+                  <div class="product-media"><img src="images/products/wholesale-slivered.webp" alt="Carton and bag of Iranian slivered pistachio strips" width="1000" height="800" loading="lazy"></div>
+                  <div class="product-info">
+                    <div class="product-chips"><span class="chip">9 kg</span><span class="chip">Carton</span></div>
+                    <h3 class="product-name">Slivered Pistachio Strips</h3>
+                    <p class="product-desc">Early-harvest kernels cut into green strips.</p>
+                  </div>
+                  <span class="product-go" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+                </a>
+              </li>
+              <li class="product" style="--tint:#f6e3dc">
+                <a href="product.html?p=parak-figs" class="product-link">
+                  <div class="product-media"><img src="images/products/wholesale-parak-figs.webp" alt="Carton and bag of Iranian Parak figs" width="1000" height="800" loading="lazy"></div>
+                  <div class="product-info">
+                    <div class="product-chips"><span class="chip">7 kg</span><span class="chip">Carton</span></div>
+                    <h3 class="product-name">Iranian Parak Figs</h3>
+                    <p class="product-desc">Sun-dried, naturally sweet. Nothing added.</p>
+                  </div>
+                  <span class="product-go" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+                </a>
+              </li>
+              <li class="product" style="--tint:#f3e6d6">
+                <a href="product.html?p=bud-figs" class="product-link">
+                  <div class="product-media"><img src="images/products/wholesale-bud-figs.webp" alt="Carton and bag of Iranian bud figs" width="1000" height="800" loading="lazy"></div>
+                  <div class="product-info">
+                    <div class="product-chips"><span class="chip">8 kg</span><span class="chip">Carton</span></div>
+                    <h3 class="product-name">Iranian Bud Figs</h3>
+                    <p class="product-desc">Sun-dried bud figs, 100% natural.</p>
+                  </div>
+                  <span class="product-go" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+                </a>
+              </li>
+          </ul>
+          <div class="products-foot">
+            <a href="wholesale.html#enquiry" class="btn btn--primary">Wholesale enquiries <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+          </div>
+        </div>
+
+        <div class="products-panel" id="panelRetail" role="tabpanel" aria-labelledby="tabRetail" hidden>
+          <ul class="products-grid">
+              <li class="product" style="--tint:#ece3f4">
+                <a href="product.html?p=pistachio-spread" class="product-link">
+                  <div class="product-media"><img src="images/products/retail-pistachio-spread.webp" alt="Jar of Dot Nut 100% pistachio spread, 250 g" width="1000" height="800" loading="lazy"></div>
+                  <div class="product-info">
+                    <div class="product-chips"><span class="chip">250 g</span></div>
+                    <h3 class="product-name">100% Pistachio Spread</h3>
+                    <p class="product-desc">Just pistachios. No fillers, nothing fake.</p>
+                  </div>
+                  <span class="product-go" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+                </a>
+              </li>
+              <li class="product" style="--tint:#e7efd3">
+                <a href="product.html?p=sweet-pistachio" class="product-link">
+                  <div class="product-media"><img src="images/products/retail-sweet-pistachio.webp" alt="Jar of Dot Nut sweetened pistachio spread, 70% pistachio, 250 g" width="1000" height="800" loading="lazy"></div>
+                  <div class="product-info">
+                    <div class="product-chips"><span class="chip">70% pistachio</span><span class="chip">250 g</span></div>
+                    <h3 class="product-name">Sweetened Pistachio Spread</h3>
+                    <p class="product-desc">Smooth, rich and lightly sweet.</p>
+                  </div>
+                  <span class="product-go" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+                </a>
+              </li>
+              <li class="product" style="--tint:#dde9de">
+                <a href="product.html?p=slivered-jar" class="product-link">
+                  <div class="product-media"><img src="images/products/retail-slivered.webp" alt="Jar of Dot Nut slivered pistachios" width="1000" height="800" loading="lazy"></div>
+                  <div class="product-info">
+                    <div class="product-chips"></div>
+                    <h3 class="product-name">Slivered Pistachios</h3>
+                    <p class="product-desc">Bright green slivers for baking and topping.</p>
+                  </div>
+                  <span class="product-go" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+                </a>
+              </li>
+              <li class="product" style="--tint:#f7e1d2">
+                <a href="product.html?p=almond-coconut" class="product-link">
+                  <div class="product-media"><img src="images/products/retail-almond-coconut.webp" alt="Jar of Dot Nut crunchy almond and coconut spread, 250 g" width="1000" height="800" loading="lazy"></div>
+                  <div class="product-info">
+                    <div class="product-chips"><span class="chip">60% almond</span><span class="chip">30% coconut</span><span class="chip">250 g</span></div>
+                    <h3 class="product-name">Almond &amp; Coconut Spread</h3>
+                    <p class="product-desc">Crunchy, creamy and seriously good.</p>
+                  </div>
+                  <span class="product-go" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+                </a>
+              </li>
+          </ul>
+          <div class="products-foot">
+            <a href="retail.html#range" class="link-arrow">Explore the retail range <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5 · CTA — One Bite, Pure Joy!
+         ========================================================= -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta reveal">
+          <div class="cta-inner">
+            <div>
+              <h2 class="cta-title">One Bite,<br>Pure Joy!</h2>
+              <p class="cta-text">Real ingredients. Real taste. Real energy for your day.</p>
+              <a href="#range" class="btn btn--primary">
+                Discover the Taste
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
+              </a>
+            </div>
+            <div class="cta-media" aria-hidden="true">
+              <img src="images/friends/cta-pistachio.webp" alt="" width="485" height="666" loading="lazy">
+              <img src="images/friends/cta-almond.webp" alt="" width="381" height="698" loading="lazy">
+              <img src="images/friends/cta-fig.webp" alt="" width="627" height="684" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-card">
+        <a href="#top" class="footer-brand" aria-label="Dot Nut — back to top">
+          <img src="images/logo-mark.svg" alt="" width="96" height="26">
+          <span class="footer-dotnut">DOT NUT</span>
+        </a>
+
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#values">Our Values</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="#products">Products</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="#">Recipes</a></li>
+          <li><a href="legal.html#terms">Conditions</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="contact.html#faq">FAQ</a></li>
+          <li><a href="legal.html#shipping">Shipping &amp; Returns</a></li>
+        </ul>
+
+        <div class="footer-follow">
+          <p class="footer-col-title">Follow Us</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" aria-label="Instagram" data-todo="instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none"><path d="M14 8.5h2.5V5H14c-2 0-3.5 1.6-3.5 3.5V11H8v3.5h2.5V22H14v-7.5h2.5l.5-3.5h-3V8.5c0-.3.2-.5.5-.5z" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 0 0-3.3 17.4c0-.8 0-1.8.2-2.6l1.4-6s-.3-.7-.3-1.7c0-1.6.9-2.8 2.1-2.8 1 0 1.5.7 1.5 1.6 0 1-.6 2.5-1 3.9-.3 1.1.6 2 1.7 2 2 0 3.5-2.1 3.5-5.2 0-2.7-2-4.6-4.7-4.6-3.2 0-5.1 2.4-5.1 4.9 0 1 .4 2 .8 2.6.1.1.1.2.1.3l-.3 1.3c0 .2-.2.2-.4.1-1.2-.5-2-2.3-2-3.7 0-3 2.2-5.8 6.3-5.8 3.3 0 5.9 2.4 5.9 5.5 0 3.3-2.1 6-5 6-1 0-1.9-.5-2.2-1.1l-.6 2.3c-.2.8-.8 1.9-1.2 2.5.9.3 1.9.4 2.9.4A9 9 0 0 0 12 3z" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a class="footer-insta" href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" data-todo="instagram">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+          <span>Follow us on Instagram <b>@dotnut.au</b></span>
+        </a>
+        <p>&copy; <span id="footerYear">2026</span> DOT NUT. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

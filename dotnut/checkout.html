@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout — Dot Nut</title>
+  <meta name="description" content="Checkout — Dot Nut.">
+  <meta name="theme-color" content="#74931e">
+  <link rel="icon" href="images/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="inner-page shop-page woocommerce-checkout">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="page-header" id="pageHeader">
+    <div class="ph-bar">
+      <a href="index.html" class="ph-logo" aria-label="Dot Nut — home">
+          <svg class="ph-logo-svg" viewBox="230 190 1440 610" aria-hidden="true">
+            <circle cx="316.64" cy="445.02" r="78.64"/>
+            <rect x="483.47" y="207.54" width="161.45" height="320.35"/>
+            <rect x="729.6" y="170.19" width="20.73" height="275.4" transform="translate(10.68 640.28) rotate(-47.09)"/>
+            <rect x="818.3" y="207.54" width="161.45" height="320.35"/>
+            <path d="M1205.69,207.55v162.99h-34.87v-162.99h-156.74l-.36,165.56s4.15,155.26,174.36,154.79c178.27-.26,174.36-154.79,174.36-154.79l.36-165.56h-157.11Z"/>
+            <rect x="1395.15" y="206.5" width="265.42" height="20.73"/>
+            <rect x="1447.13" y="207.54" width="161.45" height="320.35"/>
+            <text x="483.47" y="739.09">DOT NUT</text>
+            <path class="ph-logo-swoosh" d="M478,782 C600,770 760,768 1010,774"/>
+          </svg>
+      </a>
+      <nav class="ph-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="wholesale.html">Wholesale</a>
+          <a href="retail.html">Retail</a>
+          <a href="index.html#story">Our Story</a>
+          <a class="is-soon" aria-disabled="true" title="Coming soon">Recipes<span class="ph-soon">Soon</span></a>
+          <a href="contact.html">Contact</a>
+      </nav>
+      <div class="ph-actions">
+        <a class="ph-account" href="account.html" aria-label="My account"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.2-4 4.4-6 8-6s6.8 2 8 6"/></svg></a>
+        <button class="ph-cart" id="cartToggle" type="button" aria-controls="cartDrawer" aria-expanded="false" aria-label="Your order, 0 items">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 12.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9" cy="21" r="1.3"/><circle cx="18" cy="21" r="1.3"/></svg>
+          <span class="ph-cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle ph-burger" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteMenu" aria-label="Open menu">
+          <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="site-menu" id="siteMenu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+    <div class="menu-inner">
+      <div class="menu-top">
+        <a href="index.html" class="menu-logo" data-menu-close aria-label="Dot Nut — home">
+          <img src="images/logo-mark.svg" alt="" width="140" height="38">
+        </a>
+        <button class="menu-close" type="button" data-menu-close aria-label="Close menu">
+          <span>Close</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <div class="menu-body">
+        <nav class="menu-nav" aria-label="Primary">
+          <ol>
+            <li><a href="index.html" data-menu-close><span class="mn-num">01</span><span class="mn-label">Home</span></a></li>
+            <li><a href="about.html" data-menu-close><span class="mn-num">02</span><span class="mn-label">About Us</span></a></li>
+            <li><a href="wholesale.html" data-menu-close><span class="mn-num">03</span><span class="mn-label">Wholesale</span></a></li>
+            <li><a href="retail.html" data-menu-close><span class="mn-num">04</span><span class="mn-label">Retail</span></a></li>
+            <li><a href="index.html#story" data-menu-close><span class="mn-num">05</span><span class="mn-label">Our Story</span></a></li>
+            <li><a class="is-soon" aria-disabled="true" title="Coming soon"><span class="mn-num">06</span><span class="mn-label">Recipes</span><span class="mn-soon">Coming soon</span></a></li>
+            <li><a href="contact.html" data-menu-close><span class="mn-num">07</span><span class="mn-label">Contact</span></a></li>
+          </ol>
+        </nav>
+
+        <aside class="menu-aside">
+          <div class="menu-friends" aria-hidden="true">
+            <img class="mf mf--almond" src="images/friends/almond.webp" alt="" width="502" height="900" loading="lazy">
+            <img class="mf mf--pistachio" src="images/friends/cta-pistachio.webp" alt="" width="485" height="666" loading="lazy">
+            <img class="mf mf--fig" src="images/friends/fig.webp" alt="" width="542" height="626" loading="lazy">
+          </div>
+          <div class="menu-contact">
+            <p class="menu-label">Say hello</p>
+            <a href="mailto:info@dotnut.com.au">info@dotnut.com.au</a>
+            <a href="tel:+61478841767"><span class="mc-tag">AU</span> +61 478 841 767</a>
+            <a href="tel:+971000000000" data-todo="dubai-number"><span class="mc-tag">Dubai</span> +971 XX XXX XXXX</a>
+            <a href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" data-todo="instagram"><span class="mc-tag">IG</span> @dotnut.au</a>
+            <p>21 Wentworth Ave, Kingston ACT 2604</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <div class="container crumbs-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb" id="crumbs"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="cart.html">Cart</a><span aria-hidden="true">/</span><span aria-current="page" id="crumbLast">Checkout</span></nav>
+    </div>
+
+    <section class="container sp-head">
+      <div><p class="eyebrow">Almost there</p><h1 class="sp-title">Check<span>out.</span></h1></div>
+      <ol class="co-steps" aria-label="Checkout progress"><li class="is-done"><a href="cart.html"><span class="co-step-n">1</span><span>Cart</span></a></li><li class="is-current" aria-current="step"><span class="co-step-n">2</span><span>Details</span></li><li class=""><span class="co-step-n">3</span><span>Confirmation</span></li></ol>
+    </section>
+
+    <section class="container woocommerce-checkout">
+      <p class="co-login" id="coLogin">Returning customer? <a href="account.html#login">Log in</a> to use your saved details.</p>
+      <form class="ct-layout checkout" id="checkoutForm" novalidate>
+        <div class="co-main">
+          <fieldset class="co-card">
+            <legend class="co-card-title"><span>1</span>Contact</legend>
+            <div class="co-grid">
+              <div class="field"><label for="bEmail">Email *</label><input id="bEmail" name="billing_email" type="email" autocomplete="email" required></div>
+              <div class="field"><label for="bPhone">Phone *</label><input id="bPhone" name="billing_phone" type="tel" autocomplete="tel" required placeholder="+61"></div>
+              <label class="co-check field--full"><input type="checkbox" name="news" id="coNews"><span>Email me about new batches and market days</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="co-card">
+            <legend class="co-card-title"><span>2</span>Billing details</legend>
+            <div class="co-grid">
+            <div class="field"><label for="billingFirst">First name *</label><input id="billingFirst" name="billing_first_name" autocomplete="given-name" required></div>
+            <div class="field"><label for="billingLast">Last name *</label><input id="billingLast" name="billing_last_name" autocomplete="family-name" required></div>
+            <div class="field field--full"><label for="billingCompany">Company <small>(optional)</small></label><input id="billingCompany" name="billing_company" autocomplete="organization"></div>
+            <div class="field field--full"><label for="billingAddr">Street address *</label><input id="billingAddr" name="billing_address_1" placeholder="House number and street name" autocomplete="address-line1" required></div>
+            <div class="field field--full"><label class="sr-only" for="billingAddr2">Apartment, suite, unit</label><input id="billingAddr2" name="billing_address_2" placeholder="Apartment, suite, unit (optional)" autocomplete="address-line2"></div>
+            <div class="field"><label for="billingCity">Suburb *</label><input id="billingCity" name="billing_city" autocomplete="address-level2" required></div>
+            <div class="field field--third"><label for="billingState">State *</label><select id="billingState" name="billing_state" autocomplete="address-level1"><option selected>ACT</option><option>NSW</option><option>NT</option><option>QLD</option><option>SA</option><option>TAS</option><option>VIC</option><option>WA</option></select></div>
+            <div class="field field--third"><label for="billingPost">Postcode *</label><input id="billingPost" name="billing_postcode" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" autocomplete="postal-code" required></div>
+              <div class="field field--full"><label for="bCountry">Country</label><select id="bCountry" name="billing_country"><option selected>Australia</option></select></div>
+            </div>
+            <label class="co-check co-toggle"><input type="checkbox" id="shipDiff" name="ship_to_different_address"><span>Ship to a different address</span></label>
+            <div class="co-grid co-ship" id="shipFields" hidden>
+            <div class="field"><label for="shippingFirst">First name</label><input id="shippingFirst" name="shipping_first_name" autocomplete="given-name"></div>
+            <div class="field"><label for="shippingLast">Last name</label><input id="shippingLast" name="shipping_last_name" autocomplete="family-name"></div>
+            <div class="field field--full"><label for="shippingCompany">Company <small>(optional)</small></label><input id="shippingCompany" name="shipping_company" autocomplete="organization"></div>
+            <div class="field field--full"><label for="shippingAddr">Street address</label><input id="shippingAddr" name="shipping_address_1" placeholder="House number and street name" autocomplete="address-line1"></div>
+            <div class="field field--full"><label class="sr-only" for="shippingAddr2">Apartment, suite, unit</label><input id="shippingAddr2" name="shipping_address_2" placeholder="Apartment, suite, unit (optional)" autocomplete="address-line2"></div>
+            <div class="field"><label for="shippingCity">Suburb</label><input id="shippingCity" name="shipping_city" autocomplete="address-level2"></div>
+            <div class="field field--third"><label for="shippingState">State</label><select id="shippingState" name="shipping_state" autocomplete="address-level1"><option selected>ACT</option><option>NSW</option><option>NT</option><option>QLD</option><option>SA</option><option>TAS</option><option>VIC</option><option>WA</option></select></div>
+            <div class="field field--third"><label for="shippingPost">Postcode</label><input id="shippingPost" name="shipping_postcode" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" autocomplete="postal-code"></div>
+            </div>
+          </fieldset>
+
+          <fieldset class="co-card">
+            <legend class="co-card-title"><span>3</span>Delivery</legend>
+            <div class="co-methods">
+              <label class="co-method"><input type="radio" name="shipping_method" value="Delivery" checked><span><b>Delivery</b><small>Cost confirmed by email with your order</small></span></label>
+              <label class="co-method"><input type="radio" name="shipping_method" value="Local pickup — Kingston ACT"><span><b>Local pickup</b><small>Kingston ACT — we’ll arrange a time</small></span></label>
+            </div>
+            <div class="field field--full"><label for="coNote">Order notes <small>(optional)</small></label><textarea id="coNote" name="order_comments" rows="3" placeholder="Delivery instructions, business hours, gift message…"></textarea></div>
+          </fieldset>
+
+          <fieldset class="co-card" id="payment">
+            <legend class="co-card-title"><span>4</span>Payment</legend>
+            <div class="co-methods wc_payment_methods">
+              <label class="co-method"><input type="radio" name="payment_method" value="quote" checked><span><b>Confirm price first</b><small>No payment now — we email your final price and a secure payment link</small></span></label>
+              <label class="co-method co-method--card"><input type="radio" name="payment_method" value="stripe"><span><b>Card</b><small>Secure payments by Stripe</small></span><i class="co-cards"><em>VISA</em><em>MC</em><em>AMEX</em></i></label>
+            </div>
+            <div class="co-stripe" id="stripeBox" hidden>
+              <div class="co-stripe-el" aria-hidden="true">
+                <span class="co-stripe-row"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></svg><span>1234 1234 1234 1234</span><span>MM / YY</span><span>CVC</span></span>
+              </div>
+              <p class="co-stripe-note"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Card payments switch on once prices are live. Until then, choose “Confirm price first”.</p>
+            </div>
+            <label class="co-check co-terms"><input type="checkbox" id="coTerms" name="terms" required><span>I have read and agree to the <a href="legal.html#terms" target="_blank">terms &amp; conditions</a> and <a href="legal.html#privacy" target="_blank">privacy policy</a> *</span></label>
+            <label class="co-check" id="coCreateWrap"><input type="checkbox" id="coCreate" name="createaccount"><span>Create an account for faster checkout next time</span></label>
+          </fieldset>
+        </div>
+
+        <aside class="sum-card co-review woocommerce-checkout-review-order">
+          <p class="sum-title">Your order <a href="cart.html">Edit</a></p>
+          <ul class="co-items" id="coItems"></ul>
+          <dl class="sum-rows">
+            <div><dt>Subtotal</dt><dd>On request</dd></div>
+            <div><dt>Shipping</dt><dd id="coShipVal">Confirmed by email</dd></div>
+          </dl>
+          <div class="sum-total"><span>Total</span><b>Price on request</b></div>
+          <button class="btn btn--primary sum-cta co-place" type="submit" id="placeOrder"><span>Place order</span> <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></button>
+          <p class="enq-note co-note" id="coNoteMsg"></p>
+          <div class="sum-info sum-info--ok">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3Z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+            <p>Nothing is charged today. We confirm the price, stock and delivery with you first.</p>
+          </div>
+        </aside>
+      </form>
+      <div class="sp-empty" id="coEmpty" hidden>
+        <img src="images/friends/cta-pistachio.webp" alt="" width="485" height="666">
+        <h2 class="grunge-title">Nothing to<br><span>check out yet.</span></h2>
+        <div class="phero-actions"><a class="btn btn--primary" href="retail.html#range">Shop retail <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a><a class="btn btn--outline" href="wholesale.html#range">Shop wholesale</a></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-card">
+        <a href="index.html" class="footer-brand" aria-label="Dot Nut — back to top">
+          <img src="images/logo-mark.svg" alt="" width="96" height="26">
+          <span class="footer-dotnut">DOT NUT</span>
+        </a>
+
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#values">Our Values</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="index.html#products">Products</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="#">Recipes</a></li>
+          <li><a href="legal.html#terms">Conditions</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="contact.html#faq">FAQ</a></li>
+          <li><a href="legal.html#shipping">Shipping &amp; Returns</a></li>
+        </ul>
+
+        <div class="footer-follow">
+          <p class="footer-col-title">Follow Us</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" aria-label="Instagram" data-todo="instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none"><path d="M14 8.5h2.5V5H14c-2 0-3.5 1.6-3.5 3.5V11H8v3.5h2.5V22H14v-7.5h2.5l.5-3.5h-3V8.5c0-.3.2-.5.5-.5z" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 0 0-3.3 17.4c0-.8 0-1.8.2-2.6l1.4-6s-.3-.7-.3-1.7c0-1.6.9-2.8 2.1-2.8 1 0 1.5.7 1.5 1.6 0 1-.6 2.5-1 3.9-.3 1.1.6 2 1.7 2 2 0 3.5-2.1 3.5-5.2 0-2.7-2-4.6-4.7-4.6-3.2 0-5.1 2.4-5.1 4.9 0 1 .4 2 .8 2.6.1.1.1.2.1.3l-.3 1.3c0 .2-.2.2-.4.1-1.2-.5-2-2.3-2-3.7 0-3 2.2-5.8 6.3-5.8 3.3 0 5.9 2.4 5.9 5.5 0 3.3-2.1 6-5 6-1 0-1.9-.5-2.2-1.1l-.6 2.3c-.2.8-.8 1.9-1.2 2.5.9.3 1.9.4 2.9.4A9 9 0 0 0 12 3z" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a class="footer-insta" href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" data-todo="instagram">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+          <span>Follow us on Instagram <b>@dotnut.au</b></span>
+        </a>
+        <p>&copy; <span id="footerYear">2026</span> DOT NUT. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- order list (no online payment — it becomes an email enquiry) -->
+  <div class="cart-scrim" id="cartScrim" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your order" hidden>
+    <div class="cd-head">
+      <h2 class="cd-title">Your order</h2>
+      <button class="cd-close" type="button" id="cartClose" aria-label="Close order">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <ul class="cd-list" id="cartList"></ul>
+    <div class="cd-empty" id="cartEmpty">
+      <p>Your order is empty.</p>
+      <a href="retail.html#range" class="link-arrow">Browse the range <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+    </div>
+    <div class="cd-foot" id="cartFoot">
+      <div class="cd-total"><span>Items</span><strong id="cartTotal">0</strong></div>
+      <a href="checkout.html" class="btn btn--primary cd-send">Checkout <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+      <a href="cart.html" class="btn btn--outline cd-view">View cart</a>
+      <p class="cd-note">Prices are confirmed by our team before any payment.</p>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

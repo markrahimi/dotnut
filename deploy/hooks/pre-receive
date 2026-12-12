@@ -1,0 +1,8 @@
+#!/bin/bash
+# Refuses a push to main if any PHP file in the theme has a syntax error, so a typo cannot take the site down.
+while read -r _ new ref; do
+  [ "$ref" = refs/heads/main ] && [[ ! "$new" =~ ^0+$ ]] || continue
+  bad=$(git archive "$new" wp-theme/dotnut | docker run --rm -i --entrypoint sh wordpress:php8.3-apache -c \
+    'mkdir /tmp/t && tar xf - -C /tmp/t && find /tmp/t -name "*.php" -print0 | xargs -0 -n1 -P4 php -l 2>&1 | grep -v "^No syntax errors"') || true
+  if [ -n "$bad" ]; then echo "Push refused, PHP errors:"; echo "$bad"; exit 1; fi
+done

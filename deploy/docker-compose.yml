@@ -1,0 +1,86 @@
+# Dot Nut: WordPress + MariaDB + automatic HTTPS. Use ./dotnut.sh instead of calling this directly the first time.
+name: dotnut-wp
+
+x-wordpress: &wordpress
+  environment: &wpenv
+    WORDPRESS_DB_HOST: dotnut-db
+    WORDPRESS_DB_NAME: dotnut
+    WORDPRESS_DB_USER: dotnut
+    WORDPRESS_DB_PASSWORD: ${DB_PASSWORD:?run ./dotnut.sh install}
+    WORDPRESS_CONFIG_EXTRA: |
+      define( 'DISALLOW_FILE_EDIT', true );
+      define( 'WP_MEMORY_LIMIT', '256M' );
+      define( 'WP_MAX_MEMORY_LIMIT', '512M' );
+  volumes:
+    - wp:/var/www/html
+    - ./config/php.ini:/usr/local/etc/php/conf.d/dotnut.ini:ro
+    - ./config/cloudflare-ip.conf:/etc/apache2/conf-enabled/zz-cloudflare-ip.conf:ro
+    # The theme comes straight from git; read-only, so the repository is always the single source.
+    - ../wp-theme/dotnut:/var/www/html/wp-content/themes/dotnut:ro
+
+services:
+  # Service names are unique on purpose: plain "db"/"wordpress" can clash with other projects on a shared network.
+  dotnut-db:
+    image: mariadb:11.4
+    restart: unless-stopped
+    mem_limit: 1g
+    logging: &logs
+      driver: json-file
+      options: { max-size: 10m, max-file: "3" }
+    environment:
+      MARIADB_DATABASE: dotnut
+      MARIADB_USER: dotnut
+      MARIADB_PASSWORD: ${DB_PASSWORD:?run ./dotnut.sh install}
+      MARIADB_RANDOM_ROOT_PASSWORD: "1"
+    volumes:
+      - db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 40
+
+  dotnut-wp:
+    <<: *wordpress
+    image: wordpress:php8.3-apache
+    restart: unless-stopped
+    mem_limit: 2g
+    logging: *logs
+    depends_on:
+      dotnut-db:
+        condition: service_healthy
+    ports:
+      - "${WP_BIND:-127.0.0.1:8090}:80"
+
+  # Only used when this server has no other web server on ports 80/443.
+  caddy:
+    image: caddy:2
+    profiles: ["https"]
+    restart: unless-stopped
+    depends_on: [dotnut-wp]
+    environment:
+      SITE_ADDRESSES: ${SITE_ADDRESSES:-localhost}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./config/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy:/data
+
+  # WP-CLI: docker compose run --rm cli wp plugin list
+  cli:
+    <<: *wordpress
+    image: wordpress:cli-php8.3
+    profiles: ["tools"]
+    user: "33:33"
+    environment:
+      <<: *wpenv
+      HOME: /tmp
+    depends_on:
+      dotnut-db:
+        condition: service_healthy
+
+volumes:
+  db:
+  wp:
+  caddy:

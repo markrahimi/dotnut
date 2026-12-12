@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart — Dot Nut</title>
+  <meta name="description" content="Your Dot Nut order.">
+  <meta name="theme-color" content="#74931e">
+  <link rel="icon" href="images/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="inner-page shop-page woocommerce-cart">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="page-header" id="pageHeader">
+    <div class="ph-bar">
+      <a href="index.html" class="ph-logo" aria-label="Dot Nut — home">
+          <svg class="ph-logo-svg" viewBox="230 190 1440 610" aria-hidden="true">
+            <circle cx="316.64" cy="445.02" r="78.64"/>
+            <rect x="483.47" y="207.54" width="161.45" height="320.35"/>
+            <rect x="729.6" y="170.19" width="20.73" height="275.4" transform="translate(10.68 640.28) rotate(-47.09)"/>
+            <rect x="818.3" y="207.54" width="161.45" height="320.35"/>
+            <path d="M1205.69,207.55v162.99h-34.87v-162.99h-156.74l-.36,165.56s4.15,155.26,174.36,154.79c178.27-.26,174.36-154.79,174.36-154.79l.36-165.56h-157.11Z"/>
+            <rect x="1395.15" y="206.5" width="265.42" height="20.73"/>
+            <rect x="1447.13" y="207.54" width="161.45" height="320.35"/>
+            <text x="483.47" y="739.09">DOT NUT</text>
+            <path class="ph-logo-swoosh" d="M478,782 C600,770 760,768 1010,774"/>
+          </svg>
+      </a>
+      <nav class="ph-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="wholesale.html">Wholesale</a>
+          <a href="retail.html">Retail</a>
+          <a href="index.html#story">Our Story</a>
+          <a class="is-soon" aria-disabled="true" title="Coming soon">Recipes<span class="ph-soon">Soon</span></a>
+          <a href="contact.html">Contact</a>
+      </nav>
+      <div class="ph-actions">
+        <a class="ph-account" href="account.html" aria-label="My account"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.2-4 4.4-6 8-6s6.8 2 8 6"/></svg></a>
+        <button class="ph-cart" id="cartToggle" type="button" aria-controls="cartDrawer" aria-expanded="false" aria-label="Your order, 0 items">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 12.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9" cy="21" r="1.3"/><circle cx="18" cy="21" r="1.3"/></svg>
+          <span class="ph-cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle ph-burger" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteMenu" aria-label="Open menu">
+          <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="site-menu" id="siteMenu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+    <div class="menu-inner">
+      <div class="menu-top">
+        <a href="index.html" class="menu-logo" data-menu-close aria-label="Dot Nut — home">
+          <img src="images/logo-mark.svg" alt="" width="140" height="38">
+        </a>
+        <button class="menu-close" type="button" data-menu-close aria-label="Close menu">
+          <span>Close</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <div class="menu-body">
+        <nav class="menu-nav" aria-label="Primary">
+          <ol>
+            <li><a href="index.html" data-menu-close><span class="mn-num">01</span><span class="mn-label">Home</span></a></li>
+            <li><a href="about.html" data-menu-close><span class="mn-num">02</span><span class="mn-label">About Us</span></a></li>
+            <li><a href="wholesale.html" data-menu-close><span class="mn-num">03</span><span class="mn-label">Wholesale</span></a></li>
+            <li><a href="retail.html" data-menu-close><span class="mn-num">04</span><span class="mn-label">Retail</span></a></li>
+            <li><a href="index.html#story" data-menu-close><span class="mn-num">05</span><span class="mn-label">Our Story</span></a></li>
+            <li><a class="is-soon" aria-disabled="true" title="Coming soon"><span class="mn-num">06</span><span class="mn-label">Recipes</span><span class="mn-soon">Coming soon</span></a></li>
+            <li><a href="contact.html" data-menu-close><span class="mn-num">07</span><span class="mn-label">Contact</span></a></li>
+          </ol>
+        </nav>
+
+        <aside class="menu-aside">
+          <div class="menu-friends" aria-hidden="true">
+            <img class="mf mf--almond" src="images/friends/almond.webp" alt="" width="502" height="900" loading="lazy">
+            <img class="mf mf--pistachio" src="images/friends/cta-pistachio.webp" alt="" width="485" height="666" loading="lazy">
+            <img class="mf mf--fig" src="images/friends/fig.webp" alt="" width="542" height="626" loading="lazy">
+          </div>
+          <div class="menu-contact">
+            <p class="menu-label">Say hello</p>
+            <a href="mailto:info@dotnut.com.au">info@dotnut.com.au</a>
+            <a href="tel:+61478841767"><span class="mc-tag">AU</span> +61 478 841 767</a>
+            <a href="tel:+971000000000" data-todo="dubai-number"><span class="mc-tag">Dubai</span> +971 XX XXX XXXX</a>
+            <a href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" data-todo="instagram"><span class="mc-tag">IG</span> @dotnut.au</a>
+            <p>21 Wentworth Ave, Kingston ACT 2604</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <div class="container crumbs-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb" id="crumbs"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page" id="crumbLast">Cart</span></nav>
+    </div>
+
+    <section class="container sp-head">
+      <div><p class="eyebrow">Your order</p><h1 class="sp-title">Your <span>cart.</span></h1></div>
+      <ol class="co-steps" aria-label="Checkout progress"><li class="is-current" aria-current="step"><span class="co-step-n">1</span><span>Cart</span></li><li class=""><span class="co-step-n">2</span><span>Details</span></li><li class=""><span class="co-step-n">3</span><span>Confirmation</span></li></ol>
+    </section>
+
+    <section class="container woocommerce-cart">
+      <div class="ct-layout" id="cartPage">
+        <div class="cart-main">
+          <div class="cart-table" id="cartTable" role="table" aria-label="Products in your cart">
+            <div class="cart-row cart-row--head" role="row"><span role="columnheader">Product</span><span role="columnheader">Price</span><span role="columnheader">Quantity</span><span role="columnheader"><span class="sr-only">Remove</span></span></div>
+            <div id="cartRows"></div>
+          </div>
+          <div class="cart-tools">
+            <form class="cart-coupon" id="couponForm"><label class="sr-only" for="coupon">Coupon code</label><input id="coupon" placeholder="Coupon code" autocomplete="off"><button class="btn btn--outline btn--sm" type="submit">Apply</button></form>
+            <a class="link-arrow" href="retail.html#range">Continue shopping <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+          </div>
+          <div class="field cart-note"><label for="orderNote">Order notes</label><textarea id="orderNote" rows="3" placeholder="Anything we should know? Delivery times, gift message, business details…"></textarea></div>
+        </div>
+
+        <aside class="sum-card cart_totals" id="cartTotals">
+          <p class="sum-title">Order summary</p>
+          <dl class="sum-rows">
+            <div><dt>Items</dt><dd id="sumItems">0</dd></div>
+            <div><dt>Subtotal</dt><dd>On request</dd></div>
+            <div><dt>Shipping</dt><dd>Confirmed by email</dd></div>
+          </dl>
+          <div class="sum-total"><span>Total</span><b>Price on request</b></div>
+          <a href="checkout.html" class="btn btn--primary sum-cta checkout-button">Proceed to checkout <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+          <a href="tel:+61478841767" class="btn btn--outline sum-cta">Call for price</a>
+          <div class="sum-info">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+            <p>Prices aren’t live online yet. Place your order and we’ll email you a confirmed price and delivery cost before any payment is taken.</p>
+          </div>
+          <ul class="sum-pay" aria-label="Accepted payments (coming soon)"><li>Visa</li><li>Mastercard</li><li>Amex</li><li>Apple Pay</li><li>Google Pay</li></ul>
+        </aside>
+      </div>
+
+      <div class="sp-empty" id="cartEmptyPage" hidden>
+        <img src="images/friends/cta-pistachio.webp" alt="" width="485" height="666">
+        <h2 class="grunge-title">Your cart is<br><span>feeling empty.</span></h2>
+        <p>Let’s fix that — our jars and bulk packs are one click away.</p>
+        <div class="phero-actions"><a class="btn btn--primary" href="retail.html#range">Shop retail <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a><a class="btn btn--outline" href="wholesale.html#range">Shop wholesale</a></div>
+      </div>
+    </section>
+
+    <section class="container" id="crossWrap">
+      <div class="pd-sec-head reveal"><p class="eyebrow">Add something extra</p><h2 class="grunge-title">You may<br><span>also like.</span></h2></div>
+      <div class="pcards" id="crossSells" data-stagger></div>
+    </section>
+
+    <section class="ribbon-band">
+      <div class="ribbons" aria-hidden="true">
+        <div class="ribbon ribbon--back"><div class="ribbon-track">
+          <span>Just natural</span><i></i><span>Just nut</span><i></i><span>From Kerman with love</span><i></i><span>Just natural</span><i></i><span>Just nut</span><i></i><span>From Kerman with love</span><i></i>
+        </div></div>
+        <div class="ribbon ribbon--front"><div class="ribbon-track">
+          <span>100% Natural</span><i></i><span>No Additives</span><i></i><span>Rich in Nutrients</span><i></i><span>Made with Love</span><i></i><span>100% Natural</span><i></i><span>No Additives</span><i></i><span>Rich in Nutrients</span><i></i><span>Made with Love</span><i></i>
+        </div></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-card">
+        <a href="index.html" class="footer-brand" aria-label="Dot Nut — back to top">
+          <img src="images/logo-mark.svg" alt="" width="96" height="26">
+          <span class="footer-dotnut">DOT NUT</span>
+        </a>
+
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#values">Our Values</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="index.html#products">Products</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="#">Recipes</a></li>
+          <li><a href="legal.html#terms">Conditions</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="contact.html#faq">FAQ</a></li>
+          <li><a href="legal.html#shipping">Shipping &amp; Returns</a></li>
+        </ul>
+
+        <div class="footer-follow">
+          <p class="footer-col-title">Follow Us</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" aria-label="Instagram" data-todo="instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none"><path d="M14 8.5h2.5V5H14c-2 0-3.5 1.6-3.5 3.5V11H8v3.5h2.5V22H14v-7.5h2.5l.5-3.5h-3V8.5c0-.3.2-.5.5-.5z" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 0 0-3.3 17.4c0-.8 0-1.8.2-2.6l1.4-6s-.3-.7-.3-1.7c0-1.6.9-2.8 2.1-2.8 1 0 1.5.7 1.5 1.6 0 1-.6 2.5-1 3.9-.3 1.1.6 2 1.7 2 2 0 3.5-2.1 3.5-5.2 0-2.7-2-4.6-4.7-4.6-3.2 0-5.1 2.4-5.1 4.9 0 1 .4 2 .8 2.6.1.1.1.2.1.3l-.3 1.3c0 .2-.2.2-.4.1-1.2-.5-2-2.3-2-3.7 0-3 2.2-5.8 6.3-5.8 3.3 0 5.9 2.4 5.9 5.5 0 3.3-2.1 6-5 6-1 0-1.9-.5-2.2-1.1l-.6 2.3c-.2.8-.8 1.9-1.2 2.5.9.3 1.9.4 2.9.4A9 9 0 0 0 12 3z" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a class="footer-insta" href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" data-todo="instagram">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+          <span>Follow us on Instagram <b>@dotnut.au</b></span>
+        </a>
+        <p>&copy; <span id="footerYear">2026</span> DOT NUT. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- order list (no online payment — it becomes an email enquiry) -->
+  <div class="cart-scrim" id="cartScrim" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your order" hidden>
+    <div class="cd-head">
+      <h2 class="cd-title">Your order</h2>
+      <button class="cd-close" type="button" id="cartClose" aria-label="Close order">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <ul class="cd-list" id="cartList"></ul>
+    <div class="cd-empty" id="cartEmpty">
+      <p>Your order is empty.</p>
+      <a href="retail.html#range" class="link-arrow">Browse the range <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+    </div>
+    <div class="cd-foot" id="cartFoot">
+      <div class="cd-total"><span>Items</span><strong id="cartTotal">0</strong></div>
+      <a href="checkout.html" class="btn btn--primary cd-send">Checkout <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+      <a href="cart.html" class="btn btn--outline cd-view">View cart</a>
+      <p class="cd-note">Prices are confirmed by our team before any payment.</p>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

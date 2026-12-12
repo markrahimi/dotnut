@@ -1,0 +1,19 @@
+#!/bin/bash
+# Publishes main to the live site after a push.
+set -e
+SITE=/root/dotnut/site
+while read -r old new ref; do
+  [ "$ref" = refs/heads/main ] && [[ ! "$new" =~ ^0+$ ]] || continue
+  mkdir -p "$SITE"
+  git --work-tree="$SITE" checkout -f main
+  install -m 755 "$SITE"/deploy/hooks/p*-receive hooks/
+  if [ -f "$SITE/deploy/.env" ]; then
+    unset GIT_DIR; cd "$SITE/deploy"
+    docker compose up -d --quiet-pull
+    cd - >/dev/null; export GIT_DIR=.
+    if [[ ! "$old" =~ ^0+$ ]] && git diff --name-only "$old" "$new" | grep -q '^deploy/config/.*\(ini\|cloudflare-ip.conf\)$'; then
+      (unset GIT_DIR; cd "$SITE/deploy" && docker compose restart dotnut-wp)
+    fi
+  fi
+  echo "Published $(git rev-parse --short "$new")"
+done

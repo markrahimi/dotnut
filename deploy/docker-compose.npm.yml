@@ -1,0 +1,11 @@
+# Behind Nginx Proxy Manager: joins its network under the name the proxy host already points to.
+services:
+  dotnut-wp:
+    networks:
+      default:
+      proxy_network:
+        aliases: [dotnut-site]
+
+networks:
+  proxy_network:
+    external: true

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us — Dot Nut | From Kerman to Australia</title>
+  <meta name="description" content="The Dot Nut story: a family from Kerman, Iran’s pistachio country, bringing the finest pistachios and pure pistachio products to Australia.">
+  <meta name="theme-color" content="#74931e">
+  <link rel="icon" href="images/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="inner-page about-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="page-header" id="pageHeader">
+    <div class="ph-bar">
+      <a href="index.html" class="ph-logo" aria-label="Dot Nut — home">
+          <svg class="ph-logo-svg" viewBox="230 190 1440 610" aria-hidden="true">
+            <circle cx="316.64" cy="445.02" r="78.64"/>
+            <rect x="483.47" y="207.54" width="161.45" height="320.35"/>
+            <rect x="729.6" y="170.19" width="20.73" height="275.4" transform="translate(10.68 640.28) rotate(-47.09)"/>
+            <rect x="818.3" y="207.54" width="161.45" height="320.35"/>
+            <path d="M1205.69,207.55v162.99h-34.87v-162.99h-156.74l-.36,165.56s4.15,155.26,174.36,154.79c178.27-.26,174.36-154.79,174.36-154.79l.36-165.56h-157.11Z"/>
+            <rect x="1395.15" y="206.5" width="265.42" height="20.73"/>
+            <rect x="1447.13" y="207.54" width="161.45" height="320.35"/>
+            <text x="483.47" y="739.09">DOT NUT</text>
+            <path class="ph-logo-swoosh" d="M478,782 C600,770 760,768 1010,774"/>
+          </svg>
+      </a>
+      <nav class="ph-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html" aria-current="page">About Us</a>
+          <a href="wholesale.html">Wholesale</a>
+          <a href="retail.html">Retail</a>
+          <a href="index.html#story">Our Story</a>
+          <a class="is-soon" aria-disabled="true" title="Coming soon">Recipes<span class="ph-soon">Soon</span></a>
+          <a href="contact.html">Contact</a>
+      </nav>
+      <div class="ph-actions">
+        <a class="ph-account" href="account.html" aria-label="My account"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.2-4 4.4-6 8-6s6.8 2 8 6"/></svg></a>
+        <button class="ph-cart" id="cartToggle" type="button" aria-controls="cartDrawer" aria-expanded="false" aria-label="Your order, 0 items">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 12.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9" cy="21" r="1.3"/><circle cx="18" cy="21" r="1.3"/></svg>
+          <span class="ph-cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle ph-burger" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteMenu" aria-label="Open menu">
+          <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="site-menu" id="siteMenu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+    <div class="menu-inner">
+      <div class="menu-top">
+        <a href="index.html" class="menu-logo" data-menu-close aria-label="Dot Nut — home">
+          <img src="images/logo-mark.svg" alt="" width="140" height="38">
+        </a>
+        <button class="menu-close" type="button" data-menu-close aria-label="Close menu">
+          <span>Close</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <div class="menu-body">
+        <nav class="menu-nav" aria-label="Primary">
+          <ol>
+            <li><a href="index.html" data-menu-close><span class="mn-num">01</span><span class="mn-label">Home</span></a></li>
+            <li><a href="about.html" data-menu-close><span class="mn-num">02</span><span class="mn-label">About Us</span></a></li>
+            <li><a href="wholesale.html" data-menu-close><span class="mn-num">03</span><span class="mn-label">Wholesale</span></a></li>
+            <li><a href="retail.html" data-menu-close><span class="mn-num">04</span><span class="mn-label">Retail</span></a></li>
+            <li><a href="index.html#story" data-menu-close><span class="mn-num">05</span><span class="mn-label">Our Story</span></a></li>
+            <li><a class="is-soon" aria-disabled="true" title="Coming soon"><span class="mn-num">06</span><span class="mn-label">Recipes</span><span class="mn-soon">Coming soon</span></a></li>
+            <li><a href="contact.html" data-menu-close><span class="mn-num">07</span><span class="mn-label">Contact</span></a></li>
+          </ol>
+        </nav>
+
+        <aside class="menu-aside">
+          <div class="menu-friends" aria-hidden="true">
+            <img class="mf mf--almond" src="images/friends/almond.webp" alt="" width="502" height="900" loading="lazy">
+            <img class="mf mf--pistachio" src="images/friends/cta-pistachio.webp" alt="" width="485" height="666" loading="lazy">
+            <img class="mf mf--fig" src="images/friends/fig.webp" alt="" width="542" height="626" loading="lazy">
+          </div>
+          <div class="menu-contact">
+            <p class="menu-label">Say hello</p>
+            <a href="mailto:info@dotnut.com.au">info@dotnut.com.au</a>
+            <a href="tel:+61478841767"><span class="mc-tag">AU</span> +61 478 841 767</a>
+            <a href="tel:+971000000000" data-todo="dubai-number"><span class="mc-tag">Dubai</span> +971 XX XXX XXXX</a>
+            <a href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" data-todo="instagram"><span class="mc-tag">IG</span> @dotnut.au</a>
+            <p>21 Wentworth Ave, Kingston ACT 2604</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <div class="container crumbs-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">About Us</span></nav>
+    </div>
+
+    <!-- HERO: from Kerman to Australia -->
+    <section class="container ab-hero">
+      <div class="ab-hero-copy reveal">
+        <p class="eyebrow">Our story</p>
+        <h1 class="ab-title">From Kerman<span>to Australia.</span></h1>
+        <p class="ab-lead">A family story of pistachios, quality and home. We grew up among the orchards of Kerman — and we brought the best of them to Australian kitchens.</p>
+        <div class="phero-actions">
+          <a href="#journey" class="btn btn--primary">Read our story <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+          <a href="retail.html" class="btn btn--outline">Shop products</a>
+        </div>
+      </div>
+      <div class="ab-map" aria-hidden="true">
+        <svg class="ab-route" viewBox="0 0 560 420">
+          <path id="abRoute" d="M150,120 C250,40 330,60 400,70 C470,80 500,120 480,190 C470,230 455,250 445,270"/>
+          <path class="ab-arrow" d="M432,258 L445,276 L458,258"/>
+        </svg>
+        <img class="ab-traveller" src="images/friends/cta-pistachio.webp" alt="" width="485" height="666">
+        <div class="ab-stamp ab-stamp--kerman"><span class="ab-stamp-ring"></span><small>Iran</small><b>Kerman</b><small>Pistachio country</small></div>
+        <div class="ab-stamp ab-stamp--canberra"><span class="ab-stamp-ring"></span><small>Australia</small><b>Canberra</b><small>Our home now</small></div>
+        <i class="ab-spark" style="--x:30%;--y:58%"></i><i class="ab-spark" style="--x:64%;--y:60%"></i><i class="ab-spark" style="--x:96%;--y:20%"></i><i class="ab-spark" style="--x:52%;--y:96%"></i>
+      </div>
+    </section>
+
+    <!-- FOUNDERS -->
+    <section class="container">
+      <div class="ab-founders reveal">
+        <div class="ab-photos">
+          <figure class="polaroid polaroid--main"><img src="images/about/founders.webp" alt="Radmehr and Kiana, the founders of Dot Nut" width="380" height="700"><figcaption>Radmehr &amp; Kiana</figcaption></figure>
+          <figure class="polaroid polaroid--side"><img src="images/story/01-kerman.webp" alt="Sketch of the pistachio orchards of Kerman" width="698" height="654" loading="lazy"><figcaption>Kerman</figcaption></figure>
+        </div>
+        <div class="ab-founders-copy">
+          <p class="eyebrow">Meet the founders</p>
+          <h2 class="grunge-title">A Kerman kid who<br><span>knows his pistachios.</span></h2>
+          <p>Radmehr, our founder, comes from Kerman — the heart of Iran’s pistachio country and the place most of its pistachio exports come from. He grew up knowing exactly what a great pistachio looks, smells and tastes like.</p>
+          <p>In Australia he noticed something missing: truly high-quality pistachios and pistachio products were hard to find. So he decided to bring the very best from Kerman to Australia.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="container ab-journey" id="journey">
+      <div class="reveal">
+        <p class="eyebrow">The journey</p>
+        <h2 class="grunge-title">How Dot Nut <span>began.</span></h2>
+      </div>
+      <ol class="jr-list" data-stagger>
+          <li class="jr-step">
+            <span class="jr-num">01</span>
+            <div class="jr-card"><h3>Rooted in Kerman</h3><p>Growing up among Kerman’s orchards taught us what real quality tastes like.</p></div>
+          </li>
+          <li class="jr-step">
+            <span class="jr-num">02</span>
+            <div class="jr-card"><h3>A gap in Australia</h3><p>Premium pistachios — and pure pistachio paste — were hard to find here.</p></div>
+          </li>
+          <li class="jr-step">
+            <span class="jr-num">03</span>
+            <div class="jr-card"><h3>Bringing the best</h3><p>We started importing top-grade Iranian pistachios and making pure products.</p></div>
+          </li>
+          <li class="jr-step">
+            <span class="jr-num">04</span>
+            <div class="jr-card"><h3>Side by side</h3><p>Radmehr and Kiana run Dot Nut together, from tastings to every new idea.</p></div>
+          </li>
+          <li class="jr-step">
+            <span class="jr-num">05</span>
+            <div class="jr-card"><h3>What’s next</h3><p>New products, new partners — and more Kerman goodness for Aussie kitchens.</p></div>
+          </li>
+      </ol>
+    </section>
+
+    <!-- TWO PEOPLE -->
+    <section class="container">
+      <div class="ab-two reveal">
+        <div class="ab-two-copy">
+          <p class="eyebrow">Built by two</p>
+          <h2 class="grunge-title">Two people,<br><span>one big idea.</span></h2>
+          <p>Behind every jar is a team of two. Kiana has been by Radmehr’s side from the very first shipment — tasting, packing, planning and dreaming up what Dot Nut can become next. They build this brand together, every single day.</p>
+        </div>
+        <figure class="ab-couple">
+          <div class="ab-couple-photo"><img src="images/about/couple.webp" alt="Radmehr and Kiana at the Dot Nut market stall" width="560" height="420" loading="lazy"></div>
+          <figcaption>
+            <span class="ab-couple-name"><b>Radmehr</b><small>Founder</small></span>
+            <span class="ab-heart" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.3S3 15 3 8.7A4.7 4.7 0 0 1 12 6a4.7 4.7 0 0 1 9 2.7C21 15 12 20.3 12 20.3z"/></svg></span>
+            <span class="ab-couple-name ab-couple-name--green"><b>Kiana</b><small>Partner in everything</small></span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- MARKETS -->
+    <div class="awning" aria-hidden="true"></div>
+    <section class="container ab-markets">
+      <div class="ab-center reveal">
+        <p class="eyebrow">Where it all started</p>
+        <h2 class="grunge-title">Find us at <span>the markets</span></h2>
+        <p class="ab-sub">Our first customers met us at a weekend stall in Canberra. We still love talking pistachios face to face.</p>
+      </div>
+      <div class="mk-row" data-stagger>
+          <figure class="mk-polaroid">
+            <div class="mk-photo"><img src="images/about/market-stall.webp" alt="Market stall — Dot Nut table, full of jars" width="900" height="900" loading="lazy"></div>
+            <figcaption>Market stall</figcaption>
+          </figure>
+          <figure class="mk-polaroid">
+            <div class="mk-photo"><img src="images/about/market-tasting.webp" alt="Tasting — Customers trying the spread" width="780" height="780" loading="lazy"></div>
+            <figcaption>Tasting</figcaption>
+          </figure>
+          <figure class="mk-polaroid">
+            <div class="mk-photo"><img src="images/about/market-founders.webp" alt="Behind the stall — Radmehr &amp; Kiana at work" width="675" height="900" loading="lazy"></div>
+            <figcaption>Behind the stall</figcaption>
+          </figure>
+          <figure class="mk-polaroid">
+            <div class="mk-photo"><img src="images/story/03-market.webp" alt="Old Bus Depot — Canberra markets" width="744" height="642" loading="lazy"></div>
+            <figcaption>Old Bus Depot</figcaption>
+          </figure>
+        <span class="mk-sign" aria-hidden="true">Pistachio<b>tasting today</b></span>
+      </div>
+    </section>
+
+    <!-- VALUES -->
+    <section class="container ab-values">
+      <p class="eyebrow reveal">What we stand for</p>
+      <ul class="ab-values-grid" data-stagger>
+          <li class="ab-value ab-value--green"><span class="ab-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>100% Natural</h3><p>Only pure nuts.</p></li>
+          <li class="ab-value ab-value--amber"><span class="ab-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>No Additives</h3><p>Nothing artificial.</p></li>
+          <li class="ab-value ab-value--purple"><span class="ab-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>Rich in Nutrients</h3><p>Goodness in every bite.</p></li>
+          <li class="ab-value ab-value--red"><span class="ab-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>Made with Love</h3><p>For you and the planet.</p></li>
+      </ul>
+    </section>
+
+    <!-- CTA -->
+    <section class="container">
+      <div class="ab-cta reveal">
+        <div>
+          <p class="eyebrow">Taste the story</p>
+          <h2 class="grunge-title">From our orchards<br><span>to your kitchen.</span></h2>
+          <div class="phero-actions">
+            <a href="retail.html" class="btn btn--primary">Shop retail <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+            <a href="wholesale.html" class="btn btn--outline">Wholesale <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+          </div>
+        </div>
+        <div class="ab-cta-art" aria-hidden="true">
+          <img class="pa" src="images/cutouts/jar-slivered.webp" alt="" width="1051" height="1038">
+          <img class="pa" src="images/cutouts/jar-pistachio-spread.webp" alt="" width="816" height="815">
+          <img class="pa" src="images/cutouts/jar-almond-coconut.webp" alt="" width="1010" height="1033">
+          <img class="pa" src="images/cutouts/bulk-roasted-pail.webp" alt="" width="991" height="1100">
+        </div>
+      </div>
+    </section>
+
+    <section class="ribbon-band">
+      <div class="ribbons" aria-hidden="true">
+        <div class="ribbon ribbon--back"><div class="ribbon-track">
+          <span>Just natural</span><i></i><span>Just nut</span><i></i><span>From Kerman with love</span><i></i><span>Just natural</span><i></i><span>Just nut</span><i></i><span>From Kerman with love</span><i></i>
+        </div></div>
+        <div class="ribbon ribbon--front"><div class="ribbon-track">
+          <span>100% Natural</span><i></i><span>No Additives</span><i></i><span>Rich in Nutrients</span><i></i><span>Made with Love</span><i></i><span>100% Natural</span><i></i><span>No Additives</span><i></i><span>Rich in Nutrients</span><i></i><span>Made with Love</span><i></i>
+        </div></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-card">
+        <a href="index.html" class="footer-brand" aria-label="Dot Nut — back to top">
+          <img src="images/logo-mark.svg" alt="" width="96" height="26">
+          <span class="footer-dotnut">DOT NUT</span>
+        </a>
+
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#values">Our Values</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="index.html#products">Products</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="#">Recipes</a></li>
+          <li><a href="legal.html#terms">Conditions</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="contact.html#faq">FAQ</a></li>
+          <li><a href="legal.html#shipping">Shipping &amp; Returns</a></li>
+        </ul>
+
+        <div class="footer-follow">
+          <p class="footer-col-title">Follow Us</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" aria-label="Instagram" data-todo="instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none"><path d="M14 8.5h2.5V5H14c-2 0-3.5 1.6-3.5 3.5V11H8v3.5h2.5V22H14v-7.5h2.5l.5-3.5h-3V8.5c0-.3.2-.5.5-.5z" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 0 0-3.3 17.4c0-.8 0-1.8.2-2.6l1.4-6s-.3-.7-.3-1.7c0-1.6.9-2.8 2.1-2.8 1 0 1.5.7 1.5 1.6 0 1-.6 2.5-1 3.9-.3 1.1.6 2 1.7 2 2 0 3.5-2.1 3.5-5.2 0-2.7-2-4.6-4.7-4.6-3.2 0-5.1 2.4-5.1 4.9 0 1 .4 2 .8 2.6.1.1.1.2.1.3l-.3 1.3c0 .2-.2.2-.4.1-1.2-.5-2-2.3-2-3.7 0-3 2.2-5.8 6.3-5.8 3.3 0 5.9 2.4 5.9 5.5 0 3.3-2.1 6-5 6-1 0-1.9-.5-2.2-1.1l-.6 2.3c-.2.8-.8 1.9-1.2 2.5.9.3 1.9.4 2.9.4A9 9 0 0 0 12 3z" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a class="footer-insta" href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" data-todo="instagram">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+          <span>Follow us on Instagram <b>@dotnut.au</b></span>
+        </a>
+        <p>&copy; <span id="footerYear">2026</span> DOT NUT. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- order list (no online payment — it becomes an email enquiry) -->
+  <div class="cart-scrim" id="cartScrim" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your order" hidden>
+    <div class="cd-head">
+      <h2 class="cd-title">Your order</h2>
+      <button class="cd-close" type="button" id="cartClose" aria-label="Close order">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <ul class="cd-list" id="cartList"></ul>
+    <div class="cd-empty" id="cartEmpty">
+      <p>Your order is empty.</p>
+      <a href="retail.html#range" class="link-arrow">Browse the range <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+    </div>
+    <div class="cd-foot" id="cartFoot">
+      <div class="cd-total"><span>Items</span><strong id="cartTotal">0</strong></div>
+      <a href="checkout.html" class="btn btn--primary cd-send">Checkout <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+      <a href="cart.html" class="btn btn--outline cd-view">View cart</a>
+      <p class="cd-note">Prices are confirmed by our team before any payment.</p>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/site.js"></script>
+</body>
+</html>

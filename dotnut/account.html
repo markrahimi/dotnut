@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My account — Dot Nut</title>
+  <meta name="description" content="Log in to your Dot Nut account to track orders and manage your details.">
+  <meta name="theme-color" content="#74931e">
+  <link rel="icon" href="images/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="inner-page shop-page woocommerce-account">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="page-header" id="pageHeader">
+    <div class="ph-bar">
+      <a href="index.html" class="ph-logo" aria-label="Dot Nut — home">
+          <svg class="ph-logo-svg" viewBox="230 190 1440 610" aria-hidden="true">
+            <circle cx="316.64" cy="445.02" r="78.64"/>
+            <rect x="483.47" y="207.54" width="161.45" height="320.35"/>
+            <rect x="729.6" y="170.19" width="20.73" height="275.4" transform="translate(10.68 640.28) rotate(-47.09)"/>
+            <rect x="818.3" y="207.54" width="161.45" height="320.35"/>
+            <path d="M1205.69,207.55v162.99h-34.87v-162.99h-156.74l-.36,165.56s4.15,155.26,174.36,154.79c178.27-.26,174.36-154.79,174.36-154.79l.36-165.56h-157.11Z"/>
+            <rect x="1395.15" y="206.5" width="265.42" height="20.73"/>
+            <rect x="1447.13" y="207.54" width="161.45" height="320.35"/>
+            <text x="483.47" y="739.09">DOT NUT</text>
+            <path class="ph-logo-swoosh" d="M478,782 C600,770 760,768 1010,774"/>
+          </svg>
+      </a>
+      <nav class="ph-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="wholesale.html">Wholesale</a>
+          <a href="retail.html">Retail</a>
+          <a href="index.html#story">Our Story</a>
+          <a class="is-soon" aria-disabled="true" title="Coming soon">Recipes<span class="ph-soon">Soon</span></a>
+          <a href="contact.html">Contact</a>
+      </nav>
+      <div class="ph-actions">
+        <a class="ph-account" href="account.html" aria-label="My account"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.2-4 4.4-6 8-6s6.8 2 8 6"/></svg></a>
+        <button class="ph-cart" id="cartToggle" type="button" aria-controls="cartDrawer" aria-expanded="false" aria-label="Your order, 0 items">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 12.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9" cy="21" r="1.3"/><circle cx="18" cy="21" r="1.3"/></svg>
+          <span class="ph-cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle ph-burger" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteMenu" aria-label="Open menu">
+          <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="site-menu" id="siteMenu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+    <div class="menu-inner">
+      <div class="menu-top">
+        <a href="index.html" class="menu-logo" data-menu-close aria-label="Dot Nut — home">
+          <img src="images/logo-mark.svg" alt="" width="140" height="38">
+        </a>
+        <button class="menu-close" type="button" data-menu-close aria-label="Close menu">
+          <span>Close</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <div class="menu-body">
+        <nav class="menu-nav" aria-label="Primary">
+          <ol>
+            <li><a href="index.html" data-menu-close><span class="mn-num">01</span><span class="mn-label">Home</span></a></li>
+            <li><a href="about.html" data-menu-close><span class="mn-num">02</span><span class="mn-label">About Us</span></a></li>
+            <li><a href="wholesale.html" data-menu-close><span class="mn-num">03</span><span class="mn-label">Wholesale</span></a></li>
+            <li><a href="retail.html" data-menu-close><span class="mn-num">04</span><span class="mn-label">Retail</span></a></li>
+            <li><a href="index.html#story" data-menu-close><span class="mn-num">05</span><span class="mn-label">Our Story</span></a></li>
+            <li><a class="is-soon" aria-disabled="true" title="Coming soon"><span class="mn-num">06</span><span class="mn-label">Recipes</span><span class="mn-soon">Coming soon</span></a></li>
+            <li><a href="contact.html" data-menu-close><span class="mn-num">07</span><span class="mn-label">Contact</span></a></li>
+          </ol>
+        </nav>
+
+        <aside class="menu-aside">
+          <div class="menu-friends" aria-hidden="true">
+            <img class="mf mf--almond" src="images/friends/almond.webp" alt="" width="502" height="900" loading="lazy">
+            <img class="mf mf--pistachio" src="images/friends/cta-pistachio.webp" alt="" width="485" height="666" loading="lazy">
+            <img class="mf mf--fig" src="images/friends/fig.webp" alt="" width="542" height="626" loading="lazy">
+          </div>
+          <div class="menu-contact">
+            <p class="menu-label">Say hello</p>
+            <a href="mailto:info@dotnut.com.au">info@dotnut.com.au</a>
+            <a href="tel:+61478841767"><span class="mc-tag">AU</span> +61 478 841 767</a>
+            <a href="tel:+971000000000" data-todo="dubai-number"><span class="mc-tag">Dubai</span> +971 XX XXX XXXX</a>
+            <a href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" data-todo="instagram"><span class="mc-tag">IG</span> @dotnut.au</a>
+            <p>21 Wentworth Ave, Kingston ACT 2604</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <div class="container crumbs-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb" id="crumbs"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page" id="crumbLast">My account</span></nav>
+    </div>
+
+    <section class="container acc woocommerce-account" id="acc">
+
+      <!-- ============ LOGGED OUT ============ -->
+      <div class="auth" id="authView" hidden>
+        <div class="auth-art" aria-hidden="true">
+          <div class="auth-art-in">
+            <p class="auth-art-eyebrow">Dot Nut club</p>
+            <p class="auth-art-title">Your pistachio<br><span>HQ.</span></p>
+            <ul class="auth-perks">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Track every order in one place</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Save favourites &amp; reorder fast</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Saved addresses at checkout</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>First to hear about new batches</li>
+            </ul>
+            <div class="auth-friends">
+              <img src="images/friends/almond.webp" alt="" width="502" height="900">
+              <img src="images/friends/cta-pistachio.webp" alt="" width="485" height="666">
+              <img src="images/friends/fig.webp" alt="" width="542" height="626">
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-panel">
+          <div class="auth-tabs" role="tablist" aria-label="Sign in or register">
+            <button type="button" role="tab" id="tabLogin" aria-selected="true" aria-controls="loginForm">Log in</button>
+            <button type="button" role="tab" id="tabRegister" aria-selected="false" aria-controls="registerForm" tabindex="-1">Register</button>
+            <span class="auth-tab-ink" aria-hidden="true"></span>
+          </div>
+
+          <form class="auth-form woocommerce-form-login" id="loginForm" novalidate>
+            <h1 class="auth-title">Welcome <span>back.</span></h1>
+            <p class="auth-sub">Log in to see your orders and saved details.</p>
+            <div class="field"><label for="lEmail">Email or username *</label><input id="lEmail" name="username" autocomplete="username" required></div>
+            <div class="field"><label for="lPass">Password *</label><div class="pw"><input id="lPass" name="password" type="password" autocomplete="current-password" required><button class="pw-eye" type="button" aria-label="Show password" data-eye><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div>
+            <div class="auth-row"><label class="co-check"><input type="checkbox" name="rememberme" checked><span>Remember me</span></label><a href="#lost-password" class="auth-link">Lost your password?</a></div>
+            <button class="btn btn--primary auth-cta" type="submit">Log in <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></button>
+            <p class="enq-note" id="loginNote"></p>
+          </form>
+
+          <form class="auth-form woocommerce-form-register" id="registerForm" novalidate hidden>
+            <h1 class="auth-title">Join the <span>club.</span></h1>
+            <p class="auth-sub">Create an account in seconds.</p>
+            <div class="auth-2">
+              <div class="field"><label for="rFirst">First name *</label><input id="rFirst" name="first_name" autocomplete="given-name" required></div>
+              <div class="field"><label for="rLast">Last name</label><input id="rLast" name="last_name" autocomplete="family-name"></div>
+            </div>
+            <div class="field"><label for="rEmail">Email *</label><input id="rEmail" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="rPass">Password *</label><div class="pw"><input id="rPass" name="password" type="password" autocomplete="new-password" required minlength="8"><button class="pw-eye" type="button" aria-label="Show password" data-eye><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+              <div class="pw-meter" id="pwMeter" data-score="0"><span></span><span></span><span></span><span></span></div>
+              <small class="pw-hint" id="pwHint">Use 8+ characters with a mix of letters, numbers &amp; symbols.</small></div>
+            <label class="co-check"><input type="checkbox" name="news"><span>Send me news about new batches and market days</span></label>
+            <p class="auth-legal">Your personal data will be used to support your experience on this site and for other purposes described in our <a href="legal.html#privacy">privacy policy</a>.</p>
+            <button class="btn btn--primary auth-cta" type="submit">Create account <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></button>
+            <p class="enq-note" id="registerNote"></p>
+          </form>
+
+          <form class="auth-form woocommerce-ResetPassword" id="lostForm" novalidate hidden>
+            <a href="#login" class="auth-back"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H2M7 3 2 8l5 5"/></svg>Back to log in</a>
+            <h1 class="auth-title">Forgot your <span>password?</span></h1>
+            <p class="auth-sub">Enter your email and we’ll send you a link to create a new one.</p>
+            <div class="field"><label for="fpEmail">Email *</label><input id="fpEmail" name="user_login" type="email" autocomplete="email" required></div>
+            <button class="btn btn--primary auth-cta" type="submit">Send reset link <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></button>
+            <p class="enq-note" id="lostNote"></p>
+          </form>
+        </div>
+      </div>
+
+      <!-- ============ LOGGED IN ============ -->
+      <div class="dash" id="dashView" hidden>
+        <aside class="dash-side">
+          <div class="dash-user">
+            <span class="dash-avatar" id="dashAvatar">DN</span>
+            <div><b id="dashName">Friend</b><small id="dashEmail"></small></div>
+          </div>
+          <nav class="dash-nav woocommerce-MyAccount-navigation" aria-label="Account"><ul><li><a href="#dashboard" data-view-link="dashboard"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/></svg><span>Dashboard</span></a></li><li><a href="#orders" data-view-link="orders"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l2 4v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7l2-4Z"/><path d="M4 7h16M9 11a3 3 0 0 0 6 0"/></svg><span>Orders</span></a></li><li><a href="#wishlist" data-view-link="wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3S3 15 3 8.7A4.7 4.7 0 0 1 12 6a4.7 4.7 0 0 1 9 2.7C21 15 12 20.3 12 20.3z"/></svg><span>Favourites</span></a></li><li><a href="#addresses" data-view-link="addresses"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Addresses</span></a></li><li><a href="#account-details" data-view-link="account-details"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.2-4 4.4-6 8-6s6.8 2 8 6"/></svg><span>Account details</span></a></li><li><button type="button" id="logout"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l5-5-5-5M15 12H3"/></svg><span>Log out</span></button></li></ul></nav>
+        </aside>
+
+        <div class="dash-main woocommerce-MyAccount-content">
+          <section class="dash-view" data-view="dashboard">
+            <div class="dash-hello">
+              <div>
+                <p class="eyebrow" id="dashGreet">Good day</p>
+                <h1 class="sp-title">Hello, <span id="dashFirst">friend</span>.</h1>
+                <p class="dash-lead">From here you can track orders, manage your addresses and update your details.</p>
+              </div>
+              <img src="images/friends/cta-pistachio.webp" alt="" width="485" height="666">
+            </div>
+            <div class="dash-stats">
+              <a href="#orders" class="dash-stat"><b id="stOrders">0</b><span>Orders</span></a>
+              <a href="#wishlist" class="dash-stat dash-stat--green"><b id="stWish">0</b><span>Favourites</span></a>
+              <a href="cart.html" class="dash-stat dash-stat--cream"><b id="stCart">0</b><span>In your cart</span></a>
+            </div>
+            <div class="dash-block">
+              <div class="dash-block-head"><p class="dash-h">Recent orders</p><a class="link-arrow" href="#orders">View all <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a></div>
+              <div id="dashRecent"></div>
+            </div>
+            <div class="dash-quick">
+              <a href="retail.html#range"><img src="images/cutouts/jar-pistachio-spread.webp" alt="" width="816" height="815"><span><b>Shop retail</b><small>Jars &amp; spreads</small></span></a>
+              <a href="wholesale.html#range"><img src="images/cutouts/bulk-roasted-pail.webp" alt="" width="991" height="1100"><span><b>Wholesale</b><small>Bulk packs</small></span></a>
+              <a href="contact.html"><img src="images/friends/cta-fig.webp" alt="" width="627" height="684"><span><b>Need help?</b><small>Talk to us</small></span></a>
+            </div>
+          </section>
+
+          <section class="dash-view" data-view="orders" hidden>
+            <h1 class="dash-title">Orders</h1>
+            <div id="ordersList"></div>
+          </section>
+
+          <section class="dash-view" data-view="order" hidden>
+            <a href="#orders" class="auth-back"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H2M7 3 2 8l5 5"/></svg>All orders</a>
+            <div id="orderDetail"></div>
+          </section>
+
+          <section class="dash-view" data-view="wishlist" hidden>
+            <h1 class="dash-title">Favourites</h1>
+            <div class="pcards pcards--3" id="wishGrid"></div>
+          </section>
+
+          <section class="dash-view" data-view="addresses" hidden>
+            <h1 class="dash-title">Addresses</h1>
+            <p class="dash-lead">These addresses are used by default at checkout.</p>
+            <div class="addr-grid" id="addrGrid"></div>
+          </section>
+
+          <section class="dash-view" data-view="edit-address" hidden>
+            <a href="#addresses" class="auth-back"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H2M7 3 2 8l5 5"/></svg>Addresses</a>
+            <h1 class="dash-title" id="addrTitle">Billing address</h1>
+            <form class="co-grid dash-form" id="addrForm" novalidate>
+              <div class="field"><label for="aFirst">First name *</label><input id="aFirst" name="first" required autocomplete="given-name"></div>
+              <div class="field"><label for="aLast">Last name *</label><input id="aLast" name="last" required autocomplete="family-name"></div>
+              <div class="field field--full"><label for="aCompany">Company</label><input id="aCompany" name="company" autocomplete="organization"></div>
+              <div class="field field--full"><label for="aAddr">Street address *</label><input id="aAddr" name="addr" required autocomplete="address-line1"></div>
+              <div class="field"><label for="aCity">Suburb *</label><input id="aCity" name="city" required autocomplete="address-level2"></div>
+              <div class="field field--third"><label for="aState">State</label><select id="aState" name="state"><option>ACT</option><option>NSW</option><option>NT</option><option>QLD</option><option>SA</option><option>TAS</option><option>VIC</option><option>WA</option></select></div>
+              <div class="field field--third"><label for="aPost">Postcode *</label><input id="aPost" name="post" required inputmode="numeric" maxlength="4"></div>
+              <div class="field" data-billing-only><label for="aPhone">Phone</label><input id="aPhone" name="phone" type="tel" autocomplete="tel"></div>
+              <div class="enq-submit field--full"><button class="btn btn--primary" type="submit">Save address <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></button></div>
+            </form>
+          </section>
+
+          <section class="dash-view" data-view="account-details" hidden>
+            <h1 class="dash-title">Account details</h1>
+            <form class="co-grid dash-form" id="detailsForm" novalidate>
+              <div class="field"><label for="dFirst">First name *</label><input id="dFirst" name="first" required autocomplete="given-name"></div>
+              <div class="field"><label for="dLast">Last name</label><input id="dLast" name="last" autocomplete="family-name"></div>
+              <div class="field field--full"><label for="dDisplay">Display name</label><input id="dDisplay" name="display"><small class="pw-hint">This is how your name appears in reviews.</small></div>
+              <div class="field field--full"><label for="dEmail">Email *</label><input id="dEmail" name="email" type="email" required autocomplete="email"></div>
+              <fieldset class="field field--full dash-pw">
+                <legend>Change password</legend>
+                <div class="field"><label for="dPass0">Current password</label><div class="pw"><input id="dPass0" type="password" autocomplete="current-password"><button class="pw-eye" type="button" aria-label="Show password" data-eye><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div>
+                <div class="field"><label for="dPass1">New password</label><div class="pw"><input id="dPass1" type="password" autocomplete="new-password"><button class="pw-eye" type="button" aria-label="Show password" data-eye><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div>
+              </fieldset>
+              <div class="enq-submit field--full"><button class="btn btn--primary" type="submit">Save changes <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></button></div>
+            </form>
+          </section>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-card">
+        <a href="index.html" class="footer-brand" aria-label="Dot Nut — back to top">
+          <img src="images/logo-mark.svg" alt="" width="96" height="26">
+          <span class="footer-dotnut">DOT NUT</span>
+        </a>
+
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#values">Our Values</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="index.html#products">Products</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="#">Recipes</a></li>
+          <li><a href="legal.html#terms">Conditions</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="contact.html#faq">FAQ</a></li>
+          <li><a href="legal.html#shipping">Shipping &amp; Returns</a></li>
+        </ul>
+
+        <div class="footer-follow">
+          <p class="footer-col-title">Follow Us</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" aria-label="Instagram" data-todo="instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none"><path d="M14 8.5h2.5V5H14c-2 0-3.5 1.6-3.5 3.5V11H8v3.5h2.5V22H14v-7.5h2.5l.5-3.5h-3V8.5c0-.3.2-.5.5-.5z" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 0 0-3.3 17.4c0-.8 0-1.8.2-2.6l1.4-6s-.3-.7-.3-1.7c0-1.6.9-2.8 2.1-2.8 1 0 1.5.7 1.5 1.6 0 1-.6 2.5-1 3.9-.3 1.1.6 2 1.7 2 2 0 3.5-2.1 3.5-5.2 0-2.7-2-4.6-4.7-4.6-3.2 0-5.1 2.4-5.1 4.9 0 1 .4 2 .8 2.6.1.1.1.2.1.3l-.3 1.3c0 .2-.2.2-.4.1-1.2-.5-2-2.3-2-3.7 0-3 2.2-5.8 6.3-5.8 3.3 0 5.9 2.4 5.9 5.5 0 3.3-2.1 6-5 6-1 0-1.9-.5-2.2-1.1l-.6 2.3c-.2.8-.8 1.9-1.2 2.5.9.3 1.9.4 2.9.4A9 9 0 0 0 12 3z" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a class="footer-insta" href="https://www.instagram.com/dotnut.au/" target="_blank" rel="noopener" data-todo="instagram">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+          <span>Follow us on Instagram <b>@dotnut.au</b></span>
+        </a>
+        <p>&copy; <span id="footerYear">2026</span> DOT NUT. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- order list (no online payment — it becomes an email enquiry) -->
+  <div class="cart-scrim" id="cartScrim" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your order" hidden>
+    <div class="cd-head">
+      <h2 class="cd-title">Your order</h2>
+      <button class="cd-close" type="button" id="cartClose" aria-label="Close order">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <ul class="cd-list" id="cartList"></ul>
+    <div class="cd-empty" id="cartEmpty">
+      <p>Your order is empty.</p>
+      <a href="retail.html#range" class="link-arrow">Browse the range <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+    </div>
+    <div class="cd-foot" id="cartFoot">
+      <div class="cd-total"><span>Items</span><strong id="cartTotal">0</strong></div>
+      <a href="checkout.html" class="btn btn--primary cd-send">Checkout <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+      <a href="cart.html" class="btn btn--outline cd-view">View cart</a>
+      <p class="cd-note">Prices are confirmed by our team before any payment.</p>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

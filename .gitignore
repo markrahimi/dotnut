@@ -1,0 +1,13 @@
+# Only source code is tracked. Design files, client files and the local test site stay on the computer.
+/*
+!/.gitignore
+!/README.md
+!/wp-theme/
+!/deploy/
+!/dotnut/
+
+.DS_Store
+*.zip
+.env
+.env.*
+/deploy/backups/
