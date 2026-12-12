@@ -42,7 +42,7 @@ do_action( 'woocommerce_before_cart' );
 				<div class="cart-price" role="cell"><span class="cart-lbl"><?php esc_html_e( 'Price', 'dotnut' ); ?></span><?php echo apply_filters( 'woocommerce_cart_item_subtotal', WC()->cart->get_product_subtotal( $_product, $cart_item['quantity'] ), $cart_item, $cart_item_key ); // phpcs:ignore ?></div>
 				<div role="cell">
 					<div class="qty" data-qty>
-						<button type="button" data-step="-1" aria-label="<?php esc_attr_e( 'Less', 'dotnut' ); ?>">–</button>
+						<button type="button" data-step="-1" aria-label="<?php esc_attr_e( 'Less', 'dotnut' ); ?>">−</button>
 						<input type="number" name="cart[<?php echo esc_attr( $cart_item_key ); ?>][qty]" value="<?php echo (int) $cart_item['quantity']; ?>" min="0" max="<?php echo esc_attr( $_product->get_max_purchase_quantity() > 0 ? $_product->get_max_purchase_quantity() : 999 ); ?>" aria-label="<?php esc_attr_e( 'Quantity', 'dotnut' ); ?>" data-autosubmit>
 						<button type="button" data-step="1" aria-label="<?php esc_attr_e( 'More', 'dotnut' ); ?>">+</button>
 					</div>

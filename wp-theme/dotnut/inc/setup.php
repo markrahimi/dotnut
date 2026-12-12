@@ -176,3 +176,6 @@ function dn_breadcrumbs() {
 	}
 	echo '</nav></div>';
 }
+
+/* Client rule: no long dashes on the site, including the browser tab title. */
+add_filter( 'document_title_separator', fn() => '|' );

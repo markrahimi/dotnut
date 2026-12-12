@@ -297,7 +297,7 @@
       return '<li class="cd-item" data-key="' + esc(it.key) + '">' + (it.img ? '<img src="' + esc(it.img) + '" alt="" width="64" height="64">' : "<span></span>") +
         '<div><p class="cd-name"><a href="' + esc(it.url) + '">' + esc(it.title) + "</a></p>" +
         (it.variant ? '<p class="cd-variant">' + esc(it.variant) + "</p>" : "") +
-        '<div class="qty"><button type="button" data-cart-step="-1" aria-label="Less">–</button>' +
+        '<div class="qty"><button type="button" data-cart-step="-1" aria-label="Less">−</button>' +
         '<input type="number" value="' + it.qty + '" min="1" max="999" data-cart-qty aria-label="Quantity">' +
         '<button type="button" data-cart-step="1" aria-label="More">+</button></div></div>' +
         '<button class="cd-remove" type="button" data-cart-remove>Remove</button></li>';
