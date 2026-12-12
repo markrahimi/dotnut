@@ -22,7 +22,7 @@ function dn_option_defaults() {
 		'instagram'       => 'dotnut.au',
 		'facebook'        => '',
 		'pinterest'       => '',
-		'reply_time'      => '1-2 business days',
+		'reply_time'      => '1–2 business days',
 		'hours_start'     => 9,
 		'hours_end'       => 18,
 		// Shop.

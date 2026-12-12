@@ -33,8 +33,8 @@ $count    = count( $products );
 			<label class="shop-sort"><?php esc_html_e( 'Sort by:', 'dotnut' ); ?>
 				<select data-sort>
 					<option value="featured"><?php esc_html_e( 'Featured', 'dotnut' ); ?></option>
-					<option value="az"><?php esc_html_e( 'Name: A-Z', 'dotnut' ); ?></option>
-					<option value="za"><?php esc_html_e( 'Name: Z-A', 'dotnut' ); ?></option>
+					<option value="az"><?php esc_html_e( 'Name: A–Z', 'dotnut' ); ?></option>
+					<option value="za"><?php esc_html_e( 'Name: Z–A', 'dotnut' ); ?></option>
 				</select>
 			</label>
 		</div>

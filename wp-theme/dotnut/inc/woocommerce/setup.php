@@ -356,7 +356,7 @@ function dn_product_card( $p, $variant = 'shop', $opts = array() ) {
 			<div class="shop-buy">
 				<?php if ( $p->is_purchasable() && $p->is_in_stock() ) : ?>
 				<div class="qty" data-qty>
-					<button type="button" data-step="-1" aria-label="<?php esc_attr_e( 'Less', 'dotnut' ); ?>">−</button>
+					<button type="button" data-step="-1" aria-label="<?php esc_attr_e( 'Less', 'dotnut' ); ?>">–</button>
 					<input type="number" value="1" min="1" max="99" aria-label="<?php echo esc_attr( sprintf( /* translators: %s product */ __( 'Quantity of %s', 'dotnut' ), $name ) ); ?>">
 					<button type="button" data-step="1" aria-label="<?php esc_attr_e( 'More', 'dotnut' ); ?>">+</button>
 				</div>

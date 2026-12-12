@@ -127,7 +127,7 @@ $stars = function ( $n ) {
 			<?php if ( $purchasable ) : ?>
 			<div class="pd-buy">
 				<div class="qty pd-qty" data-qty>
-					<button type="button" data-step="-1" aria-label="<?php esc_attr_e( 'Less', 'dotnut' ); ?>">−</button>
+					<button type="button" data-step="-1" aria-label="<?php esc_attr_e( 'Less', 'dotnut' ); ?>">–</button>
 					<input type="number" name="quantity" value="1" min="1" max="99" aria-label="<?php esc_attr_e( 'Quantity', 'dotnut' ); ?>" id="pdQty">
 					<button type="button" data-step="1" aria-label="<?php esc_attr_e( 'More', 'dotnut' ); ?>">+</button>
 				</div>
