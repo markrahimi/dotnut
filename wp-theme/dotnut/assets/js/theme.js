@@ -1,5 +1,5 @@
 /* =============================================================
-   DOT NUT — theme behaviour (vanilla JS, no jQuery needed).
+   DOT NUT, theme behaviour (vanilla JS, no jQuery needed).
    Menu · reveal · sliders · filters · AJAX cart drawer ·
    favourites · product page · forms · contact · account.
    Settings come from window.DN (printed by WordPress).
@@ -338,7 +338,7 @@
       if (!r.success) { toast((r.data && r.data.message) || T.error); return r; }
       renderCart(r.data);
       if (cartBtn) { cartBtn.classList.remove("is-bumped"); void cartBtn.offsetWidth; cartBtn.classList.add("is-bumped"); }
-      toast((T.added || "Added") + (title ? " — " + title + (roast ? " (" + roast + ")" : "") : ""));
+      toast((T.added || "Added") + (title ? ": " + title + (roast ? " (" + roast + ")" : "") : ""));
       document.dispatchEvent(new CustomEvent("dn:cart", { detail: r.data }));
       return r;
     });
@@ -542,7 +542,7 @@
     var v = rp.value, sc = 0, box = rp.closest(".field");
     if (v.length >= 8) sc++; if (/[A-Z]/.test(v) && /[a-z]/.test(v)) sc++; if (/\d/.test(v)) sc++; if (/[^A-Za-z0-9]/.test(v)) sc++;
     box.querySelector(".pw-meter").setAttribute("data-score", v ? sc : 0);
-    box.querySelector(".pw-hint").textContent = !v ? "Use 8+ characters with a mix of letters, numbers & symbols." : ["Too weak", "Weak", "Okay", "Good", "Strong — nice!"][sc];
+    box.querySelector(".pw-hint").textContent = !v ? "Use 8+ characters with a mix of letters, numbers & symbols." : ["Too weak", "Weak", "Okay", "Good", "Strong, nice!"][sc];
   });
 
   /* ---------- forms: contact + wholesale enquiry (AJAX) ---------- */

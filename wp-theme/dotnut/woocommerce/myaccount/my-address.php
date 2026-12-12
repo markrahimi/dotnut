@@ -1,6 +1,6 @@
 <?php
 /**
- * My Addresses — Dot Nut layout (dash-title + address cards).
+ * My Addresses - Dot Nut layout (dash-title + address cards).
  *
  * @see     https://woocommerce.com/document/template-structure/
  * @package WooCommerce\Templates

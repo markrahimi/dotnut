@@ -1,6 +1,6 @@
 <?php
 /**
- * Cart totals — summary card.
+ * Cart totals - summary card.
  *
  * @package DotNut
  * @version 2.3.6

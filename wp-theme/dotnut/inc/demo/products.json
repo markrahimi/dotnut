@@ -9,7 +9,7 @@
   "short": "Just pistachios. No fillers, nothing fake.",
   "home": "Just pistachios. No fillers, nothing fake.",
   "desc": [
-   "One ingredient, done properly. We grind Iranian pistachios from Kerman into a smooth, intensely nutty spread — no added sugar, no fillers, nothing fake.",
+   "One ingredient, done properly. We grind Iranian pistachios from Kerman into a smooth, intensely nutty spread, no added sugar, no fillers, nothing fake.",
    "Spoon it on toast, swirl it through yoghurt or porridge, fold it into cake batter, or eat it straight from the jar. We won’t tell."
   ],
   "title": "",
@@ -48,7 +48,7 @@
   "short": "Smooth, rich and lightly sweet.",
   "home": "Smooth, rich and lightly sweet.",
   "desc": [
-   "Our creamy pistachio spread with a gentle sweetness — 70% Iranian pistachio, so the nut always leads.",
+   "Our creamy pistachio spread with a gentle sweetness, 70% Iranian pistachio, so the nut always leads.",
    "Perfect on pancakes, crêpes and croissants, as a cake filling, or as a dip for fruit."
   ],
   "title": "",
@@ -126,7 +126,7 @@
   "short": "Crunchy, creamy and seriously good.",
   "home": "Crunchy, creamy and seriously good.",
   "desc": [
-   "Roasted almonds meet toasted coconut in a crunchy, creamy spread — 60% almond and 30% coconut.",
+   "Roasted almonds meet toasted coconut in a crunchy, creamy spread, 60% almond and 30% coconut.",
    "Great on toast and rice cakes, in smoothies, or as the secret ingredient in your next batch of cookies."
   ],
   "title": "",
@@ -157,7 +157,7 @@
  },
  {
   "slug": "paste-case",
-  "name": "100% Pistachio Paste — Case",
+  "name": "100% Pistachio Paste, Case",
   "type": "wholesale",
   "cat": "wholesale-paste",
   "label": "Pistachio paste",
@@ -166,7 +166,7 @@
   "home": "Roasted or raw. No fillers, no added sugar.",
   "desc": [
    "Our pistachio paste is made from one thing only: Iranian pistachios from Kerman. No fillers, no added sugar.",
-   "It is built for professional kitchens — gelato and ice cream bases, croissant and pastry fillings, chocolate ganache, pralines and creams. Choose roasted for a deeper, toasty flavour or raw for the brightest green colour."
+   "It is built for professional kitchens: gelato and ice cream bases, croissant and pastry fillings, chocolate ganache, pralines and creams. Choose roasted for a deeper, toasty flavour or raw for the brightest green colour."
   ],
   "title": "100% Pistachio Paste",
   "variant": "4 × 4.5 kg case",
@@ -196,16 +196,16 @@
  },
  {
   "slug": "paste-tin",
-  "name": "100% Pistachio Paste — Tin",
+  "name": "100% Pistachio Paste, Tin",
   "type": "wholesale",
   "cat": "wholesale-paste",
   "label": "Pistachio paste",
   "order": 5,
-  "short": "The same pure paste in a single 4.5 kg tin — ideal for trying it out.",
+  "short": "The same pure paste in a single 4.5 kg tin, ideal for trying it out.",
   "home": "The same pure paste in a single tin.",
   "desc": [
    "Our pistachio paste is made from one thing only: Iranian pistachios from Kerman. No fillers, no added sugar.",
-   "It is built for professional kitchens — gelato and ice cream bases, croissant and pastry fillings, chocolate ganache, pralines and creams. Choose roasted for a deeper, toasty flavour or raw for the brightest green colour."
+   "It is built for professional kitchens: gelato and ice cream bases, croissant and pastry fillings, chocolate ganache, pralines and creams. Choose roasted for a deeper, toasty flavour or raw for the brightest green colour."
   ],
   "title": "100% Pistachio Paste",
   "variant": "4.5 kg tin",
@@ -235,7 +235,7 @@
  },
  {
   "slug": "bucket-10",
-  "name": "100% Pistachio Paste — 10 kg Bucket",
+  "name": "100% Pistachio Paste, 10 kg Bucket",
   "type": "wholesale",
   "cat": "wholesale-paste",
   "label": "Pistachio paste",
@@ -244,7 +244,7 @@
   "home": "For gelato, fillings and chocolate.",
   "desc": [
    "Our pistachio paste is made from one thing only: Iranian pistachios from Kerman. No fillers, no added sugar.",
-   "It is built for professional kitchens — gelato and ice cream bases, croissant and pastry fillings, chocolate ganache, pralines and creams. Choose roasted for a deeper, toasty flavour or raw for the brightest green colour."
+   "It is built for professional kitchens: gelato and ice cream bases, croissant and pastry fillings, chocolate ganache, pralines and creams. Choose roasted for a deeper, toasty flavour or raw for the brightest green colour."
   ],
   "title": "100% Pistachio Paste",
   "variant": "10 kg bucket",
@@ -274,7 +274,7 @@
  },
  {
   "slug": "bucket-20",
-  "name": "100% Pistachio Paste — 20 kg Bucket",
+  "name": "100% Pistachio Paste, 20 kg Bucket",
   "type": "wholesale",
   "cat": "wholesale-paste",
   "label": "Pistachio paste",
@@ -283,7 +283,7 @@
   "home": "Our biggest pack for busy kitchens.",
   "desc": [
    "Our pistachio paste is made from one thing only: Iranian pistachios from Kerman. No fillers, no added sugar.",
-   "It is built for professional kitchens — gelato and ice cream bases, croissant and pastry fillings, chocolate ganache, pralines and creams. Choose roasted for a deeper, toasty flavour or raw for the brightest green colour."
+   "It is built for professional kitchens: gelato and ice cream bases, croissant and pastry fillings, chocolate ganache, pralines and creams. Choose roasted for a deeper, toasty flavour or raw for the brightest green colour."
   ],
   "title": "100% Pistachio Paste",
   "variant": "20 kg bucket",
@@ -390,16 +390,55 @@
   "home_tint": "#e3eecf"
  },
  {
+  "slug": "granules",
+  "name": "Pistachio Granules",
+  "type": "wholesale",
+  "cat": "wholesale-kernels",
+  "label": "Pistachios",
+  "order": 10,
+  "short": "Iranian pistachio kernels, chopped into even green granules.",
+  "home": "Chopped kernels for toppings and fillings.",
+  "desc": [
+   "Iranian pistachio kernels, chopped into even granules with a bright green colour.",
+   "Ready to use for pastry toppings, gelato, chocolate, baklava and fillings. No fillers, nothing fake, no added sugar."
+  ],
+  "title": "",
+  "variant": "10 kg carton",
+  "size": "10 kg",
+  "chips": "10 kg, Carton",
+  "badges": "100% natural\nNo added sugar",
+  "uses": "Pastry toppings\nGelato\nChocolate & bars\nBaklava fillings",
+  "specs": "Pack | Carton (vacuum bag)\nNet weight | 10 kg\nCut | Granules\nOrigin | Iran",
+  "ingredients": "Iranian pistachio granules (100%).",
+  "allergens": "Contains pistachio. May contain traces of almond, hazelnut, peanut and walnut.",
+  "tint": "#eef4dc, #dde9bd",
+  "accent": "green",
+  "roast": false,
+  "group": "",
+  "pill": "Granules · 10 kg",
+  "small": false,
+  "img": "images/cutouts/bulk-granules.webp",
+  "shot": "images/products/wholesale-granules.webp",
+  "detail": "images/gallery/granules-detail.webp",
+  "related": [
+   "kernels",
+   "slivered",
+   "paste-case"
+  ],
+  "sku": "DN-GRANULES",
+  "home_tint": "#e8f0d8"
+ },
+ {
   "slug": "parak-figs",
   "name": "Iranian Parak Figs",
   "type": "wholesale",
   "cat": "wholesale-fruit",
   "label": "Figs",
-  "order": 10,
+  "order": 11,
   "short": "Sun-dried Parak figs, naturally sweet. Nothing added.",
   "home": "Sun-dried, naturally sweet. Nothing added.",
   "desc": [
-   "Sun-dried Iranian Parak figs — soft, naturally sweet and full of flavour.",
+   "Sun-dried Iranian Parak figs: soft, naturally sweet and full of flavour.",
    "Nothing added. Ideal for cheese boards, baking, cafés and retail packing."
   ],
   "title": "",
@@ -434,12 +473,12 @@
   "type": "wholesale",
   "cat": "wholesale-fruit",
   "label": "Figs",
-  "order": 11,
+  "order": 12,
   "short": "Sun-dried bud figs, 100% natural. Nothing added.",
   "home": "Sun-dried bud figs, 100% natural.",
   "desc": [
    "Small, whole sun-dried Iranian bud figs with a chewy texture and honeyed sweetness.",
-   "100% natural, nothing added — great for snacking, baking and grazing platters."
+   "100% natural, nothing added. Great for snacking, baking and grazing platters."
   ],
   "title": "",
   "variant": "8 kg carton",

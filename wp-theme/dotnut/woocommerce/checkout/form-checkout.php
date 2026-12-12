@@ -1,6 +1,6 @@
 <?php
 /**
- * Checkout form — Dot Nut layout (core hooks kept so payment plugins like Stripe work).
+ * Checkout form - Dot Nut layout (core hooks kept so payment plugins like Stripe work).
  *
  * @package DotNut
  * @version 9.4.0

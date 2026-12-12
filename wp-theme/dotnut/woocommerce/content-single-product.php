@@ -1,6 +1,6 @@
 <?php
 /**
- * Single product — Dot Nut layout.
+ * Single product - Dot Nut layout.
  *
  * @package DotNut
  * @version 3.6.0
@@ -134,7 +134,7 @@ $stars = function ( $n ) {
 				<button class="btn btn--primary pd-add single_add_to_cart_button" type="submit" name="add-to-cart" value="<?php echo (int) $p->get_id(); ?>" id="pdAdd"><span><?php echo esc_html( dn_opt( 'pd_add_label' ) ); ?></span> <?php echo dn_icon( 'cart-add' ); // phpcs:ignore ?></button>
 			</div>
 			<?php else : ?>
-			<p class="pd-out"><?php echo $p->is_in_stock() ? esc_html__( 'Not available online yet — call or message us to order.', 'dotnut' ) : esc_html__( 'Out of stock right now — ask us when the next batch lands.', 'dotnut' ); ?></p>
+			<p class="pd-out"><?php echo $p->is_in_stock() ? esc_html__( 'Not available online yet, call or message us to order.', 'dotnut' ) : esc_html__( 'Out of stock right now, ask us when the next batch lands.', 'dotnut' ); ?></p>
 			<?php endif; ?>
 			<div class="pd-alt">
 				<?php if ( 'wholesale' === $d['type'] ) : ?>

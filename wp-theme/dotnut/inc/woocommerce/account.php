@@ -82,7 +82,7 @@ add_action(
 	}
 );
 
-/* Registration on the My Account page, generated usernames — set by the importer; enforce here too. */
+/* Registration on the My Account page, generated usernames - set by the importer; enforce here too. */
 add_filter( 'pre_option_woocommerce_enable_myaccount_registration', fn() => 'yes' );
 add_filter( 'pre_option_woocommerce_registration_generate_username', fn() => 'yes' );
 

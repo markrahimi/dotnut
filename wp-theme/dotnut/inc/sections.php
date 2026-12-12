@@ -1,6 +1,6 @@
 <?php
 /**
- * Section registry — the single source for every page section.
+ * Section registry - the single source for every page section.
  *
  * Each section has a template in template-parts/sections/{slug}.php and a
  * field schema. The schema drives three things:
@@ -40,7 +40,7 @@ function dn_sections() {
 
 		/* ================= HOME ================= */
 		'home-hero'          => array(
-			'title'  => 'Home — Logo hero',
+			'title'  => 'Home: Logo hero',
 			'icon'   => 'eicon-logo',
 			'fields' => array(
 				'tagline' => array( 'text', 'Tagline', 'Taste it once, nothing else will ever compare!' ),
@@ -49,7 +49,7 @@ function dn_sections() {
 			),
 		),
 		'home-range'         => array(
-			'title'  => 'Home — Wholesale / Retail',
+			'title'  => 'Home: Wholesale / Retail',
 			'icon'   => 'eicon-columns',
 			'fields' => array(
 				'w_chip'   => array( 'text', 'Wholesale chip', 'For business' ),
@@ -57,7 +57,7 @@ function dn_sections() {
 				'w_sub'    => array( 'text', 'Wholesale subtitle', 'Bulk packs for your business' ),
 				'w_btn'    => array( 'text', 'Wholesale button', 'Wholesale enquiries' ),
 				'w_url'    => array( 'url', 'Wholesale button link', '{wholesale}#enquiry' ),
-				'w_img'    => array( 'image', 'Wholesale image', 'images/range-wholesale.webp' ),
+				'w_img'    => array( 'image', 'Wholesale image', 'images/wholesale-banner.webp' ),
 				'w_imgurl' => array( 'url', 'Wholesale image link', '{wholesale}' ),
 				'r_chip'   => array( 'text', 'Retail chip', 'For home' ),
 				'r_title'  => array( 'text', 'Retail title', 'Retail' ),
@@ -69,7 +69,7 @@ function dn_sections() {
 			),
 		),
 		'home-promise'       => array(
-			'title'  => 'Home — Promise + ribbons',
+			'title'  => 'Home: Promise + ribbons',
 			'icon'   => 'eicon-check-circle',
 			'fields' => array(
 				'items'        => array( 'repeater', 'Values', $values_rows, $value_fields ),
@@ -79,7 +79,7 @@ function dn_sections() {
 			),
 		),
 		'home-story'         => array(
-			'title'  => 'Home — Our Story (horizontal)',
+			'title'  => 'Home: Our Story (horizontal)',
 			'icon'   => 'eicon-slider-push',
 			'fields' => array(
 				'eyebrow'  => array( 'text', 'Eyebrow', 'From Kerman to Australia' ),
@@ -90,12 +90,12 @@ function dn_sections() {
 					'repeater',
 					'Chapters',
 					array(
-						array( 'image' => 'images/story/01-kerman.webp', 'title' => 'Rooted in Kerman', 'text' => 'Our story begins in Kerman, Iran — one of the world’s finest pistachio regions. Growing up surrounded by orchards, we learned early what real quality tastes like.', 'alt' => 'Pencil sketch of pistachio orchards in Kerman with a bowl of pistachios' ),
-						array( 'image' => 'images/story/02-home.webp', 'title' => 'Inspired by home', 'text' => 'Our founder’s first inspiration came from his mother’s baking. The cookies she made with love became a tradition — and a memory that stayed for life.', 'alt' => 'Pencil sketch of a mother and son baking cookies together' ),
-						array( 'image' => 'images/story/03-market.webp', 'title' => 'A small start, a big response', 'text' => 'In Canberra, Azar Dokht Persian Bakery began as a weekend stall at the Old Bus Depot Markets. Our cookies sold out — again and again.', 'alt' => 'Pencil sketch of the Azar Dokht Persian Bakery market stall in Canberra' ),
-						array( 'image' => 'images/story/04-shipment.webp', 'title' => 'One question changed everything', 'text' => '“Where do you get your pistachios?” A simple question to a supplier showed us importing from Iran was possible. Months of research later, our first shipment arrived — and Dot Nut began.', 'alt' => 'Pencil sketch of a shipping container being unloaded next to import documents' ),
-						array( 'image' => 'images/story/05-paste.webp', 'title' => 'Raising the standard', 'text' => 'We found a gap in Australia — especially in pistachio paste — so we made our own: premium Iranian pistachios, pure, with no additives. Bakers and chocolatiers taste the difference instantly.', 'alt' => 'Pencil sketch of a bowl of pistachios beside a jar of pure pistachio paste' ),
-						array( 'image' => 'images/story/06-australia.webp', 'title' => 'From Kerman to Australia', 'text' => 'From a mother’s baking to a thriving Australian business, Dot Nut is how we share the pistachios we grew up with — connecting our heritage with the place we now call home.', 'alt' => 'Pencil sketch of a pistachio branch with a dotted path to a map of Australia' ),
+						array( 'image' => 'images/story/01-kerman.webp', 'title' => 'Rooted in Kerman', 'text' => 'Our story begins in Kerman, Iran, one of the world’s finest pistachio regions. Growing up surrounded by orchards, we learned early what real quality tastes like.', 'alt' => 'Pencil sketch of pistachio orchards in Kerman with a bowl of pistachios' ),
+						array( 'image' => 'images/story/02-home.webp', 'title' => 'Inspired by home', 'text' => 'Our founder’s first inspiration came from his mother’s baking. The cookies she made with love became a tradition, and a memory that stayed for life.', 'alt' => 'Pencil sketch of a mother and son baking cookies together' ),
+						array( 'image' => 'images/story/03-market.webp', 'title' => 'A small start, a big response', 'text' => 'In Canberra, Azar Dokht Persian Bakery began as a weekend stall at the Old Bus Depot Markets. Our cookies sold out, again and again.', 'alt' => 'Pencil sketch of the Azar Dokht Persian Bakery market stall in Canberra' ),
+						array( 'image' => 'images/story/04-shipment.webp', 'title' => 'One question changed everything', 'text' => '“Where do you get your pistachios?” A simple question to a supplier showed us importing from Iran was possible. Months of research later, our first shipment arrived, and Dot Nut began.', 'alt' => 'Pencil sketch of a shipping container being unloaded next to import documents' ),
+						array( 'image' => 'images/story/05-paste.webp', 'title' => 'Raising the standard', 'text' => 'We found a gap in Australia, especially in pistachio paste, so we made our own: premium Iranian pistachios, pure, with no additives. Bakers and chocolatiers taste the difference instantly.', 'alt' => 'Pencil sketch of a bowl of pistachios beside a jar of pure pistachio paste' ),
+						array( 'image' => 'images/story/06-australia.webp', 'title' => 'From Kerman to Australia', 'text' => 'From a mother’s baking to a thriving Australian business, Dot Nut is how we share the pistachios we grew up with, connecting our heritage with the place we now call home.', 'alt' => 'Pencil sketch of a pistachio branch with a dotted path to a map of Australia' ),
 					),
 					array(
 						'image' => array( 'image', 'Sketch' ),
@@ -107,7 +107,7 @@ function dn_sections() {
 			),
 		),
 		'home-friends'       => array(
-			'title'  => 'Home — Meet the friends',
+			'title'  => 'Home: Meet the friends',
 			'icon'   => 'eicon-person',
 			'fields' => array(
 				'title'    => array( 'text', 'Title', 'Meet Dot’s' ),
@@ -132,7 +132,7 @@ function dn_sections() {
 			),
 		),
 		'home-products'      => array(
-			'title'  => 'Home — Product range (live products)',
+			'title'  => 'Home: Product range (live products)',
 			'icon'   => 'eicon-products',
 			'fields' => array(
 				'eyebrow' => array( 'text', 'Eyebrow', 'Our range' ),
@@ -148,7 +148,7 @@ function dn_sections() {
 			),
 		),
 		'home-cta'           => array(
-			'title'  => 'Home — CTA banner',
+			'title'  => 'Home: CTA banner',
 			'icon'   => 'eicon-call-to-action',
 			'fields' => array(
 				'title'   => array( 'textarea', 'Title', "One Bite,\nPure Joy!" ),
@@ -176,7 +176,7 @@ function dn_sections() {
 			'fields' => array(
 				'image' => array( 'image', 'Artwork', 'images/retail-banner.webp' ),
 				'url'   => array( 'url', 'Link', '#range' ),
-				'label' => array( 'text', 'Accessible label', 'Good nuts. Great company. Nut spreads and slivered pistachios for your pantry — shop the range' ),
+				'label' => array( 'text', 'Accessible label', 'Good nuts. Great company. Nut spreads and slivered pistachios for your pantry, shop the range' ),
 			),
 		),
 		'banner-slider'      => array(
@@ -187,8 +187,8 @@ function dn_sections() {
 					'repeater',
 					'Slides',
 					array(
-						array( 'image' => 'images/slide-previous-batch.webp', 'url' => '#enquiry', 'bg' => '#f3efdc', 'label' => 'Available to order: pistachio paste and slivered pistachios from our previous production batch — enquire now' ),
-						array( 'image' => 'images/slide-wholesale.webp', 'url' => '#range', 'bg' => '#f6e7dd', 'label' => 'Wholesale: bulk packs for your business — see the range' ),
+						array( 'image' => 'images/slide-previous-batch.webp', 'url' => '#enquiry', 'bg' => '#f3efdc', 'label' => 'Available to order: pistachio paste and slivered pistachios from our previous production batch, enquire now' ),
+						array( 'image' => 'images/slide-wholesale.webp', 'url' => '#range', 'bg' => '#f6e7dd', 'label' => 'Wholesale: bulk packs for your business, see the range' ),
 					),
 					array(
 						'image' => array( 'image', 'Artwork' ),
@@ -221,7 +221,7 @@ function dn_sections() {
 			),
 		),
 		'product-grid'       => array(
-			'title'  => 'Shop grid — retail cards (live products)',
+			'title'  => 'Shop grid: retail cards (live products)',
 			'icon'   => 'eicon-products',
 			'fields' => array(
 				'anchor'   => array( 'text', 'Section ID', 'range' ),
@@ -235,7 +235,7 @@ function dn_sections() {
 			),
 		),
 		'bulk-grid'          => array(
-			'title'  => 'Shop grid — wholesale cards (live products)',
+			'title'  => 'Shop grid: wholesale cards (live products)',
 			'icon'   => 'eicon-gallery-grid',
 			'fields' => array(
 				'anchor'   => array( 'text', 'Section ID', 'range' ),
@@ -302,7 +302,7 @@ function dn_sections() {
 				'eyebrow' => array( 'text', 'Eyebrow', 'Wholesale enquiries' ),
 				'title'   => array( 'text', 'Title', 'Let’s talk' ),
 				'title_2' => array( 'text', 'Title (accent)', 'bulk.' ),
-				'text'    => array( 'textarea', 'Text', 'Bakers, chocolatiers, cafés and retailers — send us your details and we will get back to you with a quote.' ),
+				'text'    => array( 'textarea', 'Text', 'Bakers, chocolatiers, cafés and retailers, send us your details and we will get back to you with a quote.' ),
 				'based'   => array( 'text', 'Based in', 'Canberra, ACT' ),
 				'types'   => array( 'textarea', 'Business types (one per line)', "Bakery\nChocolatier\nCafé / restaurant\nGelato / ice cream\nRetailer / grocer\nDistributor\nOther" ),
 				'volumes' => array( 'textarea', 'Monthly volumes (one per line)', "Under 20 kg\n20–100 kg\n100–500 kg\n500 kg+" ),
@@ -355,13 +355,13 @@ function dn_sections() {
 
 		/* ================= ABOUT ================= */
 		'about-hero'         => array(
-			'title'  => 'About — Hero (Kerman → Canberra)',
+			'title'  => 'About: Hero (Kerman → Canberra)',
 			'icon'   => 'eicon-map-pin',
 			'fields' => array(
 				'eyebrow'  => array( 'text', 'Eyebrow', 'Our story' ),
 				'title'    => array( 'text', 'Title', 'From Kerman' ),
 				'title_2'  => array( 'text', 'Title (accent)', 'to Australia.' ),
-				'lead'     => array( 'textarea', 'Lead', 'A family story of pistachios, quality and home. We grew up among the orchards of Kerman — and we brought the best of them to Australian kitchens.' ),
+				'lead'     => array( 'textarea', 'Lead', 'A family story of pistachios, quality and home. We grew up among the orchards of Kerman, and we brought the best of them to Australian kitchens.' ),
 				'btn1'     => array( 'text', 'Button 1', 'Read our story' ),
 				'btn1_url' => array( 'url', 'Button 1 link', '#journey' ),
 				'btn2'     => array( 'text', 'Button 2', 'Shop products' ),
@@ -376,7 +376,7 @@ function dn_sections() {
 			),
 		),
 		'about-founders'     => array(
-			'title'  => 'About — Founders',
+			'title'  => 'About: Founders',
 			'icon'   => 'eicon-person',
 			'fields' => array(
 				'photo'     => array( 'image', 'Main photo', 'images/about/founders.webp' ),
@@ -387,11 +387,11 @@ function dn_sections() {
 				'eyebrow'   => array( 'text', 'Eyebrow', 'Meet the founders' ),
 				'title'     => array( 'text', 'Title', 'A Kerman kid who' ),
 				'title_2'   => array( 'text', 'Title (accent)', 'knows his pistachios.' ),
-				'text'      => array( 'textarea', 'Text (blank line = new paragraph)', "Radmehr, our founder, comes from Kerman — the heart of Iran’s pistachio country and the place most of its pistachio exports come from. He grew up knowing exactly what a great pistachio looks, smells and tastes like.\n\nIn Australia he noticed something missing: truly high-quality pistachios and pistachio products were hard to find. So he decided to bring the very best from Kerman to Australia." ),
+				'text'      => array( 'textarea', 'Text (blank line = new paragraph)', "Radmehr, our founder, comes from Kerman, the heart of Iran’s pistachio country and the place most of its pistachio exports come from. He grew up knowing exactly what a great pistachio looks, smells and tastes like.\n\nIn Australia he noticed something missing: truly high-quality pistachios and pistachio products were hard to find. So he decided to bring the very best from Kerman to Australia." ),
 			),
 		),
 		'about-journey'      => array(
-			'title'  => 'About — Journey',
+			'title'  => 'About: Journey',
 			'icon'   => 'eicon-time-line',
 			'fields' => array(
 				'anchor'  => array( 'text', 'Section ID', 'journey' ),
@@ -403,10 +403,10 @@ function dn_sections() {
 					'Steps',
 					array(
 						array( 'title' => 'Rooted in Kerman', 'text' => 'Growing up among Kerman’s orchards taught us what real quality tastes like.' ),
-						array( 'title' => 'A gap in Australia', 'text' => 'Premium pistachios — and pure pistachio paste — were hard to find here.' ),
+						array( 'title' => 'A gap in Australia', 'text' => 'Premium pistachios, and pure pistachio paste, were hard to find here.' ),
 						array( 'title' => 'Bringing the best', 'text' => 'We started importing top-grade Iranian pistachios and making pure products.' ),
 						array( 'title' => 'Side by side', 'text' => 'Radmehr and Kiana run Dot Nut together, from tastings to every new idea.' ),
-						array( 'title' => 'What’s next', 'text' => 'New products, new partners — and more Kerman goodness for Aussie kitchens.' ),
+						array( 'title' => 'What’s next', 'text' => 'New products, new partners, and more Kerman goodness for Aussie kitchens.' ),
 					),
 					array(
 						'title' => array( 'text', 'Title' ),
@@ -416,13 +416,13 @@ function dn_sections() {
 			),
 		),
 		'about-two'          => array(
-			'title'  => 'About — Two people',
+			'title'  => 'About: Two people',
 			'icon'   => 'eicon-heart',
 			'fields' => array(
 				'eyebrow' => array( 'text', 'Eyebrow', 'Built by two' ),
 				'title'   => array( 'text', 'Title', 'Two people,' ),
 				'title_2' => array( 'text', 'Title (accent)', 'one big idea.' ),
-				'text'    => array( 'textarea', 'Text', 'Behind every jar is a team of two. Kiana has been by Radmehr’s side from the very first shipment — tasting, packing, planning and dreaming up what Dot Nut can become next. They build this brand together, every single day.' ),
+				'text'    => array( 'textarea', 'Text', 'Behind every jar is a team of two. Kiana has been by Radmehr’s side from the very first shipment: tasting, packing, planning and dreaming up what Dot Nut can become next. They build this brand together, every single day.' ),
 				'photo'   => array( 'image', 'Photo', 'images/about/couple.webp' ),
 				'alt'     => array( 'text', 'Photo description', 'Radmehr and Kiana at the Dot Nut market stall' ),
 				'name1'   => array( 'text', 'Name 1', 'Radmehr' ),
@@ -432,7 +432,7 @@ function dn_sections() {
 			),
 		),
 		'about-markets'      => array(
-			'title'  => 'About — Markets (awning + polaroids)',
+			'title'  => 'About: Markets (awning + polaroids)',
 			'icon'   => 'eicon-gallery-masonry',
 			'fields' => array(
 				'awning'  => array( 'switch', 'Show awning', 'yes' ),
@@ -446,10 +446,10 @@ function dn_sections() {
 					'repeater',
 					'Photos',
 					array(
-						array( 'image' => 'images/about/market-stall.webp', 'caption' => 'Market stall', 'alt' => 'Market stall — Dot Nut table, full of jars' ),
-						array( 'image' => 'images/about/market-tasting.webp', 'caption' => 'Tasting', 'alt' => 'Tasting — Customers trying the spread' ),
-						array( 'image' => 'images/about/market-founders.webp', 'caption' => 'Behind the stall', 'alt' => 'Behind the stall — Radmehr & Kiana at work' ),
-						array( 'image' => 'images/story/03-market.webp', 'caption' => 'Old Bus Depot', 'alt' => 'Old Bus Depot — Canberra markets' ),
+						array( 'image' => 'images/about/market-stall.webp', 'caption' => 'Market stall', 'alt' => 'Market stall: Dot Nut table, full of jars' ),
+						array( 'image' => 'images/about/market-tasting.webp', 'caption' => 'Tasting', 'alt' => 'Tasting: Customers trying the spread' ),
+						array( 'image' => 'images/about/market-founders.webp', 'caption' => 'Behind the stall', 'alt' => 'Behind the stall: Radmehr & Kiana at work' ),
+						array( 'image' => 'images/story/03-market.webp', 'caption' => 'Old Bus Depot', 'alt' => 'Old Bus Depot: Canberra markets' ),
 					),
 					array(
 						'image'   => array( 'image', 'Photo' ),
@@ -460,7 +460,7 @@ function dn_sections() {
 			),
 		),
 		'about-values'       => array(
-			'title'  => 'About — Values',
+			'title'  => 'About: Values',
 			'icon'   => 'eicon-bullet-list',
 			'fields' => array(
 				'eyebrow' => array( 'text', 'Eyebrow', 'What we stand for' ),
@@ -468,7 +468,7 @@ function dn_sections() {
 			),
 		),
 		'about-cta'          => array(
-			'title'  => 'About — CTA with products',
+			'title'  => 'About: CTA with products',
 			'icon'   => 'eicon-call-to-action',
 			'fields' => array(
 				'eyebrow'  => array( 'text', 'Eyebrow', 'Taste the story' ),
@@ -494,7 +494,7 @@ function dn_sections() {
 
 		/* ================= CONTACT ================= */
 		'contact-hero'       => array(
-			'title'  => 'Contact — Hero (postcard)',
+			'title'  => 'Contact: Hero (postcard)',
 			'icon'   => 'eicon-envelope',
 			'fields' => array(
 				'eyebrow'  => array( 'text', 'Eyebrow', 'Contact us' ),
@@ -505,7 +505,7 @@ function dn_sections() {
 				'btn1_url' => array( 'url', 'Button 1 link', '#write' ),
 				'btn2'     => array( 'text', 'Button 2 (calls the AU number)', 'Call us' ),
 				'card_hi'  => array( 'textarea', 'Postcard greeting', "Salam\n& G’day!" ),
-				'card_sign'=> array( 'text', 'Postcard signature', '— the Dot Nut team' ),
+				'card_sign'=> array( 'text', 'Postcard signature', 'The Dot Nut team' ),
 				'stamp'    => array( 'text', 'Stamp text', 'Just nut' ),
 				'pm_1'     => array( 'text', 'Postmark top', 'Kingston' ),
 				'pm_2'     => array( 'text', 'Postmark bottom', 'ACT 2604' ),
@@ -513,7 +513,7 @@ function dn_sections() {
 			),
 		),
 		'contact-channels'   => array(
-			'title'  => 'Contact — Channel cards',
+			'title'  => 'Contact: Channel cards',
 			'icon'   => 'eicon-call-to-action',
 			'fields' => array(
 				'email_hint' => array( 'text', 'Email hint', 'Best for orders, quotes and anything with details.' ),
@@ -523,7 +523,7 @@ function dn_sections() {
 			),
 		),
 		'contact-form'       => array(
-			'title'  => 'Contact — Form + addresses',
+			'title'  => 'Contact: Form + addresses',
 			'icon'   => 'eicon-form-horizontal',
 			'fields' => array(
 				'anchor'   => array( 'text', 'Section ID', 'write' ),
@@ -543,7 +543,7 @@ function dn_sections() {
 			),
 		),
 		'contact-routes'     => array(
-			'title'  => 'Contact — Quick routes',
+			'title'  => 'Contact: Quick routes',
 			'icon'   => 'eicon-link',
 			'fields' => array(
 				'items' => array(
@@ -579,11 +579,11 @@ function dn_sections() {
 					'repeater',
 					'Questions',
 					array(
-						array( 'q' => 'Can I buy online?', 'a' => 'Yes — add products to your cart and place your order. While prices are on request, we email you a confirmed price, availability and delivery before any payment is taken.' ),
+						array( 'q' => 'Can I buy online?', 'a' => 'Yes, add products to your cart and place your order. While prices are on request, we email you a confirmed price, availability and delivery before any payment is taken.' ),
 						array( 'q' => 'Where do your pistachios come from?', 'a' => 'From Kerman, the heart of Iran’s pistachio country. Our founder grew up there and picks the product we bring to Australia.' ),
-						array( 'q' => 'Do you supply businesses?', 'a' => 'Yes — bakeries, chocolatiers, cafés, gelato makers and retailers. Use the <a href="{wholesale}#enquiry">wholesale form</a> and tell us what you need and roughly how much.' ),
+						array( 'q' => 'Do you supply businesses?', 'a' => 'Yes, bakeries, chocolatiers, cafés, gelato makers and retailers. Use the <a href="{wholesale}#enquiry">wholesale form</a> and tell us what you need and roughly how much.' ),
 						array( 'q' => 'Roasted or raw?', 'a' => 'Our pistachio paste and kernels come roasted or raw. Choose the one you want on the product page.' ),
-						array( 'q' => 'Where can I try before I buy?', 'a' => 'Come and say hello at our market stall in Canberra — we always have a tasting jar open. Follow us on Instagram for market dates.' ),
+						array( 'q' => 'Where can I try before I buy?', 'a' => 'Come and say hello at our market stall in Canberra, we always have a tasting jar open. Follow us on Instagram for market dates.' ),
 					),
 					array(
 						'q' => array( 'text', 'Question' ),
@@ -601,7 +601,7 @@ function dn_sections() {
 				'eyebrow' => array( 'text', 'Eyebrow', 'The fine print' ),
 				'title'   => array( 'text', 'Title', 'Policies' ),
 				'title_2' => array( 'text', 'Title (accent)', '& terms.' ),
-				'notice'  => array( 'text', 'Notice (empty = hidden)', 'Draft for review — please have these checked before the shop goes live.' ),
+				'notice'  => array( 'text', 'Notice (empty = hidden)', 'Draft for review, please have these checked before the shop goes live.' ),
 				'toc_link'=> array( 'text', 'Side menu link label', 'Questions? Contact us' ),
 				'toc_url' => array( 'url', 'Side menu link', '{contact}' ),
 				'items'   => array(
@@ -610,7 +610,7 @@ function dn_sections() {
 					array(
 						array( 'id' => 'terms', 'title' => 'Terms & conditions', 'body' => "This website is operated by Azardokht Pty Ltd, trading as Dot Nut, of Kingston ACT 2604, Australia. By placing an order you agree to these terms.\n\n### Orders & pricing\nPlacing an order on this website is a request to buy. While prices are shown as “on request”, our team confirms the price by email before any payment is taken. A contract is formed only when we confirm your order and you complete payment.\n\n### Payment\nCard payments are processed securely by Stripe. We never see or store your full card details.\n\n### Product information\nWe take care to describe our products accurately. Natural products can vary slightly in colour and texture from batch to batch. Always check the pack label for ingredients and allergen information.\n\n### Your rights\nNothing in these terms excludes, restricts or modifies any rights you have under the Australian Consumer Law." ),
 						array( 'id' => 'shipping', 'title' => 'Shipping & returns', 'body' => "### Delivery\nDelivery options and costs are confirmed by email together with your order price. Wholesale orders are delivered on dates agreed with you.\n\n### Damaged or incorrect items\nIf something arrives damaged or isn’t what you ordered, contact us at info@dotnut.com.au with your order number and a photo and we’ll make it right.\n\n### Change of mind\nBecause our products are food, we can’t accept returns for change of mind once an order has been delivered, unless required by law." ),
-						array( 'id' => 'privacy', 'title' => 'Privacy policy', 'body' => "We collect the details you give us — such as your name, email, phone and address — to process your orders, reply to your messages and, if you choose, send you news.\n\n### How we use your information\nWe use your details only to run our business with you. We don’t sell your personal information. We share it only with service providers who help us operate, such as our payment processor (Stripe) and delivery partners.\n\n### Cookies\nThis website uses essential cookies and local storage to remember your cart, favourites and login.\n\n### Access & correction\nYou can view and update your details in <a href=\"{account}\">My account</a>, or ask us to access or delete your information by emailing info@dotnut.com.au." ),
+						array( 'id' => 'privacy', 'title' => 'Privacy policy', 'body' => "We collect the details you give us, such as your name, email, phone and address, to process your orders, reply to your messages and, if you choose, send you news.\n\n### How we use your information\nWe use your details only to run our business with you. We don’t sell your personal information. We share it only with service providers who help us operate, such as our payment processor (Stripe) and delivery partners.\n\n### Cookies\nThis website uses essential cookies and local storage to remember your cart, favourites and login.\n\n### Access & correction\nYou can view and update your details in <a href=\"{account}\">My account</a>, or ask us to access or delete your information by emailing info@dotnut.com.au." ),
 					),
 					array(
 						'id'    => array( 'text', 'Anchor ID' ),
@@ -745,7 +745,7 @@ function dn_page_overrides() {
 			'image-banner' => array(
 				'image' => 'images/wholesale-end-banner.webp',
 				'url'   => '#enquiry',
-				'label' => 'Made for big batches: pistachio paste, kernels, slivers and dried figs — get bulk pricing',
+				'label' => 'Made for big batches: pistachio paste, kernels, slivers and dried figs, get bulk pricing',
 			),
 		),
 	);

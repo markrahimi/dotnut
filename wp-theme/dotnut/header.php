@@ -32,7 +32,7 @@ defined( 'ABSPATH' ) || exit;
 <?php else : ?>
 	<header class="page-header" id="pageHeader">
 		<div class="ph-bar">
-			<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="ph-logo" aria-label="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?> — <?php esc_attr_e( 'home', 'dotnut' ); ?>">
+			<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="ph-logo" aria-label="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?> <?php esc_attr_e( 'home', 'dotnut' ); ?>">
 				<?php
 				if ( has_custom_logo() ) {
 					echo wp_get_attachment_image( get_theme_mod( 'custom_logo' ), 'medium', false, array( 'class' => 'ph-logo-img' ) );

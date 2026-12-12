@@ -1,6 +1,6 @@
 <?php
 /**
- * Order review (refreshed by WooCommerce via AJAX — keep the root class).
+ * Order review (refreshed by WooCommerce via AJAX - keep the root class).
  *
  * @package DotNut
  * @version 11.2.2

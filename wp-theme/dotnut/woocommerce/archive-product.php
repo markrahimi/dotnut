@@ -1,6 +1,6 @@
 <?php
 /**
- * Shop & product category archive — reuses the theme's shop grid.
+ * Shop & product category archive - reuses the theme's shop grid.
  *
  * @package DotNut
  * @version 8.6.0

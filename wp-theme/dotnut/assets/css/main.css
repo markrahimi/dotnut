@@ -1,6 +1,6 @@
 /* Selectors start with :root so Elementor's ".elementor img / a" resets never win over the theme. */
 /* =============================================================
-   DOT NUT — v3 home
+   DOT NUT - v3 home
    Plain CSS, no build step. All colours / sizes are tokens below.
    ============================================================= */
 
@@ -10,10 +10,10 @@
   --purple-dark: #45326f;
   --purple-ink: #2c2149;
   --green: #72bf44;            /* brandbook green (accents, swoosh) */
-  --jade: #74931e;             /* header + menu — solid, chosen by client */
+  --jade: #74931e;             /* header + menu - solid, chosen by client */
   --jade-dark: #5a8a4f;
 
-  /* surfaces — --cream matches the product photography background */
+  /* surfaces - --cream matches the product photography background */
   --cream: #fbf1e3;
   --paper: #fffaf3;
   --line: #e9dcc7;
@@ -83,7 +83,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 :root .btn--primary:hover { background: var(--purple-dark); transform: translateY(-2px); box-shadow: 0 18px 32px -12px rgba(88, 65, 137, .7); }
 
 /* =============================================================
-   HEADER — solid jade, fades in with --dock (0 → 1, set by JS)
+   HEADER - solid jade, fades in with --dock (0 → 1, set by JS)
    ============================================================= */
 :root .site-header {
   --dock: 0;
@@ -128,7 +128,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 :root .menu-toggle:hover .menu-toggle-lines span:nth-child(2) { width: 24px; }
 
 /* =============================================================
-   BRAND LOGO — fixed; JS sets translate + scale every frame
+   BRAND LOGO - fixed; JS sets translate + scale every frame
    ============================================================= */
 :root .brand {
   position: fixed; left: 0; top: 0; z-index: 60;
@@ -140,13 +140,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 :root .brand-svg { display: block; width: 100%; height: auto; overflow: visible; fill: var(--purple); transition: fill .35s ease; }
 :root .brand.on-green .brand-svg { fill: var(--cream); }
 :root .brand.on-green .lg-swoosh { stroke: var(--cream); }
-/* the dot stays pistachio green; on the green header it turns cream with the rest of the logo */
-:root .lg-dot-fill { fill: #74931e; transition: fill .7s ease; }
-:root .brand.on-green .lg-dot-fill { fill: var(--cream); }
-/* glossy highlight makes it read as a liquid drop; appears once it has landed, hidden on the header */
-:root .lg-dot-shine { fill: #fff; opacity: 0; transition: opacity .6s ease .2s; }
-:root .brand.dot-landed .lg-dot-shine { opacity: .55; }
-:root .brand.on-green .lg-dot-shine { opacity: 0; }
+/* intro blob: only visible while the intro animation runs */
+:root .lg-blob { fill: #72bf44; opacity: 0; }
 :root .lg-part { transform-box: fill-box; transform-origin: 50% 100%; }
 :root .lg-text text { font-family: var(--font-brand); font-size: 110.55px; letter-spacing: 0; }
 :root .lg-swoosh {
@@ -154,15 +149,12 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   stroke-dasharray: 1; stroke-dashoffset: 0;
   transition: stroke .35s ease;
 }
-:root .lg-splash { fill: var(--purple); }
-:root #lgRipple { fill: none; stroke: var(--purple); stroke-width: 3; opacity: 0; }
-:root .lg-drop { transform-box: fill-box; transform-origin: center; }
 
 :root .intro-cover {
-  /* dark "inside of the hole"; JS moves the centre onto the dot before handing over */
+  /* the blob's green, filling the screen until the blob itself takes over */
   --hx: calc(50vw - min(76vw, 760px) * .44); --hy: 46vh;
   display: none; position: fixed; inset: 0; z-index: 70;
-  background: radial-gradient(farthest-corner circle at var(--hx) var(--hy), #0c1503 0%, #2b4109 33%, #74931e 100%);
+  background: #72bf44;
   transition: opacity .35s ease;
 }
 :root .intro-cover.is-leaving { opacity: 0; }
@@ -358,7 +350,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 @keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
 
 /* =============================================================
-   2b · PROMISE — value badges + crossing ribbons
+   2b · PROMISE - value badges + crossing ribbons
    ============================================================= */
 :root .promise { position: relative; padding-top: clamp(8px, 2vw, 24px); }
 :root .promise-grid {
@@ -450,7 +442,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 }
 
 /* =============================================================
-   4 · MEET DOT'S BEST FRIENDS — same layout as the v2 home
+   4 · MEET DOT'S BEST FRIENDS - same layout as the v2 home
    ============================================================= */
 :root .friends { padding-block: clamp(40px, 5vw, 72px); }
 :root .friends-grid { display: grid; grid-template-columns: 1.1fr repeat(3, 1fr); align-items: center; gap: 20px; }
@@ -513,7 +505,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 }
 
 /* =============================================================
-   4b · OUR RANGE — retail / wholesale switch
+   4b · OUR RANGE - retail / wholesale switch
    ============================================================= */
 :root .products { padding-block: clamp(48px, 6vw, 88px) clamp(56px, 7vw, 100px); }
 :root .products-head { display: flex; align-items: end; justify-content: space-between; gap: 24px 48px; flex-wrap: wrap; }
@@ -588,7 +580,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 :root .products-foot { margin-top: clamp(24px, 3vw, 36px); display: flex; justify-content: center; }
 
-/* cards rise in, staggered — on first view and on every tab switch */
+/* cards rise in, staggered - on first view and on every tab switch */
 :root.js .products-panel .product { opacity: 0; transform: translateY(26px); }
 :root.js .products-panel.is-in .product { opacity: 1; transform: none; transition: opacity .6s ease calc(var(--i, 0) * 90ms), transform .8s var(--ease-out) calc(var(--i, 0) * 90ms); }
 
@@ -608,7 +600,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 }
 
 /* =============================================================
-   5 · CTA — same as v2, texture replaced by the solid brand green
+   5 · CTA - same as v2, texture replaced by the solid brand green
    ============================================================= */
 :root .cta-section { padding-block: clamp(8px, 2vw, 24px) 0; }
 :root .cta {
@@ -644,7 +636,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 :root .cta-media img:hover { translate: 0 -8px; }
 
 /* =============================================================
-   FOOTER — same as v2
+   FOOTER - same as v2
    ============================================================= */
 :root .site-footer { padding-top: clamp(40px, 5vw, 64px); }
 :root .footer-card {
@@ -802,7 +794,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   :root { --header-h: 84px; }
   body { font-size: 16px; }
   :root .header-logo-slot, :root .menu-logo img { width: 136px; }
-  /* droplets spill left of the dot — nudge the logo so the whole splash stays on screen */
+  /* droplets spill left of the dot - nudge the logo so the whole splash stays on screen */
   :root .hero-logo-slot { width: 72vw; translate: 9% 0; }
   :root .menu-toggle-label { display: none; }
   :root .menu-toggle { padding: 0 8px; }

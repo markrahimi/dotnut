@@ -1,6 +1,6 @@
 <?php
 /**
- * Cart page — Dot Nut layout.
+ * Cart page - Dot Nut layout.
  *
  * @package DotNut
  * @version 11.3.0

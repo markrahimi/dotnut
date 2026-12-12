@@ -41,14 +41,14 @@ if ( ! empty( $order->get_billing_first_name() ) ) {
 </p>
 <?php if ( $email_improvements_enabled ) : ?>
 	<?php if ( $order->has_status( 'awaiting-price' ) ) : ?>
-	<p><?php esc_html_e( 'Thanks for your order! We’ve received it and our team is now confirming the price, stock and delivery. We’ll email you the final total with a secure payment link — nothing is charged until you approve it.', 'dotnut' ); ?></p>
+	<p><?php esc_html_e( 'Thanks for your order! We’ve received it and our team is now confirming the price, stock and delivery. We’ll email you the final total with a secure payment link, nothing is charged until you approve it.', 'dotnut' ); ?></p>
 	<?php else : ?>
 	<p><?php esc_html_e( 'We’ve received your order and it’s currently on hold until we can confirm your payment has been processed.', 'woocommerce' ); ?></p>
 	<?php endif; ?>
 	<p><?php esc_html_e( 'Here’s a reminder of what you’ve ordered:', 'woocommerce' ); ?></p>
 <?php else : ?>
 	<?php if ( $order->has_status( 'awaiting-price' ) ) : ?>
-	<p><?php esc_html_e( 'Thanks for your order! We’ve received it and our team is now confirming the price, stock and delivery. We’ll email you the final total with a secure payment link — nothing is charged until you approve it.', 'dotnut' ); ?></p>
+	<p><?php esc_html_e( 'Thanks for your order! We’ve received it and our team is now confirming the price, stock and delivery. We’ll email you the final total with a secure payment link, nothing is charged until you approve it.', 'dotnut' ); ?></p>
 	<?php else : ?>
 	<p><?php esc_html_e( 'Thanks for your order. It’s on-hold until we confirm that payment has been received.', 'woocommerce' ); ?></p>
 	<?php endif; ?>

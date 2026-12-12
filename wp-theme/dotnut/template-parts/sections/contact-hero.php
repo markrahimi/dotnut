@@ -9,7 +9,7 @@ $s = $args['s'];
 		<p class="ct-lead"><?php echo esc_html( $s['lead'] ); ?></p>
 		<div class="ct-status" id="ctStatus" aria-live="polite">
 			<span class="ct-pulse" aria-hidden="true"></span>
-			<span><?php esc_html_e( 'It’s', 'dotnut' ); ?> <b id="ctTime">—</b> <?php esc_html_e( 'in Canberra', 'dotnut' ); ?> · <span id="ctMood"><?php echo esc_html( sprintf( /* translators: %s reply time */ __( 'we reply within %s', 'dotnut' ), dn_opt( 'reply_time' ) ) ); ?></span></span>
+			<span><?php esc_html_e( 'It’s', 'dotnut' ); ?> <b id="ctTime">--:--</b> <?php esc_html_e( 'in Canberra', 'dotnut' ); ?> · <span id="ctMood"><?php echo esc_html( sprintf( /* translators: %s reply time */ __( 'we reply within %s', 'dotnut' ), dn_opt( 'reply_time' ) ) ); ?></span></span>
 		</div>
 		<div class="phero-actions">
 			<?php

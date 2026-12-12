@@ -91,7 +91,7 @@ add_action(
 add_filter(
 	'woocommerce_email_subject_customer_on_hold_order',
 	function ( $subject, $order ) {
-		return $order && $order->has_status( 'awaiting-price' ) ? sprintf( /* translators: %s order number */ __( 'We’ve got your order #%s — price confirmation coming soon', 'dotnut' ), $order->get_order_number() ) : $subject;
+		return $order && $order->has_status( 'awaiting-price' ) ? sprintf( /* translators: %s order number */ __( 'We’ve got your order #%s, price confirmation coming soon', 'dotnut' ), $order->get_order_number() ) : $subject;
 	},
 	10,
 	2
@@ -158,9 +158,9 @@ add_filter(
 				'required' => true,
 				'default'  => 'delivery',
 				'options'  => array(
-					'delivery' => __( 'Delivery — cost confirmed by email with your order', 'dotnut' ),
+					'delivery' => __( 'Delivery, cost confirmed by email with your order', 'dotnut' ),
 					/* translators: %s suburb */
-					'pickup'   => sprintf( __( 'Local pickup — %s, we’ll arrange a time', 'dotnut' ), 'Kingston ACT' ),
+					'pickup'   => sprintf( __( 'Local pickup, %s, we’ll arrange a time', 'dotnut' ), 'Kingston ACT' ),
 				),
 				'priority' => 5,
 				'class'    => array( 'form-row-wide', 'dn-delivery' ),
@@ -190,7 +190,7 @@ add_action(
 			echo '<p><strong>' . esc_html__( 'Delivery preference', 'dotnut' ) . ':</strong> ' . esc_html( $d ) . '</p>';
 		}
 		if ( $order->has_status( 'awaiting-price' ) ) {
-			echo '<p class="description" style="background:#fbf1e3;padding:8px 10px;border-left:3px solid #74931e">' . esc_html__( 'Next step: enter the item prices and shipping, click “Recalculate”, set the status to “Pending payment”, then choose “Send order details to customer” — they get a secure payment link.', 'dotnut' ) . '</p>';
+			echo '<p class="description" style="background:#fbf1e3;padding:8px 10px;border-left:3px solid #74931e">' . esc_html__( 'Next step: enter the item prices and shipping, click “Recalculate”, set the status to “Pending payment”, then choose “Send order details to customer”, they get a secure payment link.', 'dotnut' ) . '</p>';
 		}
 	}
 );

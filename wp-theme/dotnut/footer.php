@@ -13,7 +13,7 @@ $dn_ig = dn_instagram_url();
 <footer class="site-footer">
 	<div class="container">
 		<div class="footer-card">
-			<a href="<?php echo esc_url( dn_is_home_layout() ? '#top' : home_url( '/' ) ); ?>" class="footer-brand" aria-label="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?> — <?php esc_attr_e( 'home', 'dotnut' ); ?>">
+			<a href="<?php echo esc_url( dn_is_home_layout() ? '#top' : home_url( '/' ) ); ?>" class="footer-brand" aria-label="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?> <?php esc_attr_e( 'home', 'dotnut' ); ?>">
 				<img src="<?php echo esc_url( dn_asset( 'images/logo-mark.svg' ) ); ?>" alt="" width="96" height="26">
 				<span class="footer-dotnut">DOT NUT</span>
 			</a>

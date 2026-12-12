@@ -99,7 +99,7 @@ function dn_handle_form() {
 	$ip_key = 'dn_form_' . md5( isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : '' );
 	$hits   = (int) get_transient( $ip_key );
 	if ( $hits >= 5 ) {
-		wp_send_json_error( array( 'message' => __( 'Too many messages — please try again in a few minutes or email us directly.', 'dotnut' ) ), 429 );
+		wp_send_json_error( array( 'message' => __( 'Too many messages, please try again in a few minutes or email us directly.', 'dotnut' ) ), 429 );
 	}
 	set_transient( $ip_key, $hits + 1, 10 * MINUTE_IN_SECONDS );
 
@@ -130,7 +130,7 @@ function dn_handle_form() {
 	$fields[ __( 'Message', 'dotnut' ) ] = $msg;
 	$fields                              = array_filter( $fields, fn( $v ) => '' !== $v );
 
-	$title = ( 'wholesale' === $type ? __( 'Wholesale', 'dotnut' ) : __( 'Contact', 'dotnut' ) ) . ' — ' . ( $biz ? $biz : $name );
+	$title = ( 'wholesale' === $type ? __( 'Wholesale', 'dotnut' ) : __( 'Contact', 'dotnut' ) ) . ', ' . ( $biz ? $biz : $name );
 	$id    = wp_insert_post( // Saved first, so nothing is lost if the email fails.
 		array(
 			'post_type'   => 'dn_enquiry',
@@ -146,11 +146,11 @@ function dn_handle_form() {
 	);
 
 	if ( ! $id ) {
-		wp_send_json_error( array( 'message' => __( 'Something went wrong — please email us directly.', 'dotnut' ) ), 500 );
+		wp_send_json_error( array( 'message' => __( 'Something went wrong, please email us directly.', 'dotnut' ) ), 500 );
 	}
 	dn_email_enquiry( (int) $id );
 
-	wp_send_json_success( array( 'message' => __( 'Thanks! Your message is on its way — we’ll reply soon.', 'dotnut' ) ) );
+	wp_send_json_success( array( 'message' => __( 'Thanks! Your message is on its way, we’ll reply soon.', 'dotnut' ) ) );
 }
 add_action( 'wp_ajax_dn_form', 'dn_handle_form' );
 add_action( 'wp_ajax_nopriv_dn_form', 'dn_handle_form' );
@@ -191,10 +191,10 @@ add_action(
 function dn_enquiry_mail_status( $id, $long = false ) {
 	$m = get_post_meta( $id, '_dn_mail', true );
 	if ( ! is_array( $m ) ) {
-		return '—';
+		return '-';
 	}
 	$out = $m['ok'] ? '<span style="color:#2e7d32">✓ ' . esc_html__( 'Emailed', 'dotnut' ) . '</span>' : '<strong style="color:#b32d2e">✕ ' . esc_html__( 'Email failed', 'dotnut' ) . '</strong>';
-	return $long ? $out . ' — ' . esc_html( $m['to'] ) . ( $m['error'] ? ' (' . esc_html( $m['error'] ) . ')' : '' ) : $out;
+	return $long ? $out . ', ' . esc_html( $m['to'] ) . ( $m['error'] ? ' (' . esc_html( $m['error'] ) . ')' : '' ) : $out;
 }
 
 add_filter(

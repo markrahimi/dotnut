@@ -1,7 +1,7 @@
 <?php
 /**
  * One-click demo import: pages (as Elementor layouts), products, menus and settings.
- * Safe to run more than once — existing items are reused; pass $force to rebuild page layouts.
+ * Safe to run more than once - existing items are reused; pass $force to rebuild page layouts.
  *
  * @package DotNut
  */
@@ -189,7 +189,7 @@ function dn_import_products() {
 					array_filter(
 						array(
 							dn_import_image( $row['shot'], $row['name'] ),
-							dn_import_image( $row['detail'], $row['name'] . ' — ' . __( 'label close-up', 'dotnut' ) ),
+							dn_import_image( $row['detail'], $row['name'] . ', ' . __( 'label close-up', 'dotnut' ) ),
 						)
 					)
 				)
@@ -238,7 +238,7 @@ function dn_import_menus() {
 	$pages = (array) get_option( 'dn_pages', array() );
 	$menus = array(
 		'primary' => array(
-			__( 'Dot Nut — Main', 'dotnut' ),
+			__( 'Dot Nut: Main', 'dotnut' ),
 			array(
 				array( __( 'Home', 'dotnut' ), 'page', 'home' ),
 				array( __( 'About Us', 'dotnut' ), 'page', 'about' ),
@@ -250,7 +250,7 @@ function dn_import_menus() {
 			),
 		),
 		'footer'  => array(
-			__( 'Dot Nut — Footer', 'dotnut' ),
+			__( 'Dot Nut: Footer', 'dotnut' ),
 			array(
 				array( __( 'About Us', 'dotnut' ), 'page', 'about' ),
 				array( __( 'Our Values', 'dotnut' ), 'custom', home_url( '/#values' ) ),
@@ -421,7 +421,7 @@ function dn_run_import( $force = false ) {
 		/* translators: %d count */
 		$report[] = sprintf( __( 'Products imported: %d (existing products were kept).', 'dotnut' ), $n );
 	} else {
-		$report[] = __( 'WooCommerce is not active — products were skipped.', 'dotnut' );
+		$report[] = __( 'WooCommerce is not active, products were skipped.', 'dotnut' );
 	}
 
 	dn_import_menus();

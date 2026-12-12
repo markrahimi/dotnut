@@ -63,8 +63,8 @@ add_action(
 				__( 'Contact details', 'dotnut' ),
 				array(
 					'email'        => array( 'email', __( 'Email', 'dotnut' ) ),
-					'phone_au'     => array( 'text', __( 'Phone — Australia', 'dotnut' ) ),
-					'phone_dubai'  => array( 'text', __( 'Phone — Dubai (leave XX to hide)', 'dotnut' ) ),
+					'phone_au'     => array( 'text', __( 'Phone (Australia)', 'dotnut' ) ),
+					'phone_dubai'  => array( 'text', __( 'Phone (Dubai, leave XX to hide)', 'dotnut' ) ),
 					'company'      => array( 'text', __( 'Company name', 'dotnut' ) ),
 					'address'      => array( 'text', __( 'Address (one line)', 'dotnut' ) ),
 					'address_full' => array( 'textarea', __( 'Address (multi-line)', 'dotnut' ) ),
@@ -80,7 +80,7 @@ add_action(
 			'dn_shop'    => array(
 				__( 'Shop & prices', 'dotnut' ),
 				array(
-					'quote_mode'    => array( 'checkbox', __( 'Price on request mode — hide prices, orders are confirmed by email (turn off when prices and Stripe are live)', 'dotnut' ) ),
+					'quote_mode'    => array( 'checkbox', __( 'Price on request mode: hide prices, orders are confirmed by email (turn off when prices and Stripe are live)', 'dotnut' ) ),
 					'price_label'   => array( 'text', __( 'Price label', 'dotnut' ) ),
 					'price_short'   => array( 'text', __( 'Short price label (cart rows)', 'dotnut' ) ),
 					'call_label'    => array( 'text', __( 'Call-for-price button', 'dotnut' ) ),
@@ -95,8 +95,8 @@ add_action(
 				array(
 					'intro'        => array( 'checkbox', __( 'Animated logo intro on the home page', 'dotnut' ) ),
 					'tagline'      => array( 'text', __( 'Home tagline', 'dotnut' ) ),
-					'ribbon_back'  => array( 'textarea', __( 'Ribbon (back) — one phrase per line', 'dotnut' ) ),
-					'ribbon_front' => array( 'textarea', __( 'Ribbon (front) — one phrase per line', 'dotnut' ) ),
+					'ribbon_back'  => array( 'textarea', __( 'Ribbon (back), one phrase per line', 'dotnut' ) ),
+					'ribbon_front' => array( 'textarea', __( 'Ribbon (front), one phrase per line', 'dotnut' ) ),
 					'menu_label'   => array( 'text', __( 'Overlay menu contact title', 'dotnut' ) ),
 					'copyright'    => array( 'text', __( 'Copyright ({year} = current year)', 'dotnut' ) ),
 				),

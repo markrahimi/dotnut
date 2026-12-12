@@ -44,7 +44,7 @@ else :
 		<?php echo dn_img( 'images/friends/cta-pistachio.webp', '', array( 'class' => 'or-friend', 'loading' => 'eager' ) ); // phpcs:ignore ?>
 		<p class="eyebrow"><?php esc_html_e( 'Order received', 'dotnut' ); ?></p>
 		<h1 class="sp-title"><?php esc_html_e( 'Thank you', 'dotnut' ); ?><span><?php esc_html_e( 'for your order!', 'dotnut' ); ?></span></h1>
-		<p class="or-lead"><?php echo esc_html( $quote ? __( 'We’ve got it. Our team will email you a confirmed price and delivery details shortly.', 'dotnut' ) : __( 'Payment received — we’re packing your order. A confirmation email is on its way.', 'dotnut' ) ); ?></p>
+		<p class="or-lead"><?php echo esc_html( $quote ? __( 'We’ve got it. Our team will email you a confirmed price and delivery details shortly.', 'dotnut' ) : __( 'Payment received, we’re packing your order. A confirmation email is on its way.', 'dotnut' ) ); ?></p>
 		<ul class="or-meta woocommerce-order-overview">
 			<?php foreach ( $meta as $m ) : ?>
 			<li><span><?php echo esc_html( $m[0] ); ?></span><b><?php echo esc_html( $m[1] ); ?></b></li>
@@ -60,7 +60,7 @@ else :
 				<li><b><?php esc_html_e( 'We confirm your price', 'dotnut' ); ?></b><span><?php echo esc_html( sprintf( /* translators: %s time */ __( 'By email, usually within %s.', 'dotnut' ), dn_opt( 'reply_time' ) ) ); ?></span></li>
 				<li><b><?php esc_html_e( 'Secure payment', 'dotnut' ); ?></b><span><?php esc_html_e( 'Pay by card through a secure link.', 'dotnut' ); ?></span></li>
 				<?php else : ?>
-				<li class="is-done"><b><?php esc_html_e( 'Payment received', 'dotnut' ); ?></b><span><?php esc_html_e( 'Thanks — it’s all paid.', 'dotnut' ); ?></span></li>
+				<li class="is-done"><b><?php esc_html_e( 'Payment received', 'dotnut' ); ?></b><span><?php esc_html_e( 'Thanks, it’s all paid.', 'dotnut' ); ?></span></li>
 				<?php endif; ?>
 				<li><b><?php esc_html_e( 'Packed & on its way', 'dotnut' ); ?></b><span><?php esc_html_e( 'Delivery or pickup from Kingston ACT.', 'dotnut' ); ?></span></li>
 			</ol>

@@ -1,6 +1,6 @@
 <?php
 /**
- * Styles & scripts — only what each page needs, deferred, fonts preloaded.
+ * Styles & scripts - only what each page needs, deferred, fonts preloaded.
  *
  * @package DotNut
  */
@@ -45,9 +45,9 @@ add_action(
 				'unsaved'  => __( 'Removed from favourites', 'dotnut' ),
 				'copied'   => __( 'Copied', 'dotnut' ),
 				'required' => __( 'Please fill in the required fields.', 'dotnut' ),
-				'sent'     => __( 'Thanks! Your message is on its way — we’ll reply soon.', 'dotnut' ),
+				'sent'     => __( 'Thanks! Your message is on its way, we’ll reply soon.', 'dotnut' ),
 				'error'    => __( 'Something went wrong. Please email us directly.', 'dotnut' ),
-				'open'     => __( 'we’re around — say hi!', 'dotnut' ),
+				'open'     => __( 'we’re around, say hi!', 'dotnut' ),
 				'closed'   => __( 'we’ll reply next business day', 'dotnut' ),
 			),
 		);

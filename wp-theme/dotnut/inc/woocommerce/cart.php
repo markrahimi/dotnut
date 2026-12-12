@@ -70,7 +70,7 @@ function dn_ajax_cart_add() {
 	$qty = isset( $_POST['qty'] ) ? max( 1, min( 999, absint( $_POST['qty'] ) ) ) : 1;
 	$p   = $id ? wc_get_product( $id ) : null;
 	if ( ! $p || ! $p->is_purchasable() || ! $p->is_in_stock() ) {
-		wp_send_json_error( array( 'message' => __( 'This product can’t be ordered online right now — please call us.', 'dotnut' ) ) );
+		wp_send_json_error( array( 'message' => __( 'This product can’t be ordered online right now, please call us.', 'dotnut' ) ) );
 	}
 	$added = WC()->cart->add_to_cart( $id, $qty );
 	if ( ! $added ) {

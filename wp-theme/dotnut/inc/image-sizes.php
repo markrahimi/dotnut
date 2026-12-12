@@ -1,6 +1,6 @@
 <?php
 /**
- * Intrinsic sizes of bundled images (width, height) — avoids layout shift.
+ * Intrinsic sizes of bundled images (width, height) - avoids layout shift.
  *
  * @package DotNut
  */
@@ -20,6 +20,7 @@ return array(
 	'images/cutouts/bulk-paste-tins.webp' => array( 1100, 490 ),
 	'images/cutouts/bulk-roasted-pail.webp' => array( 991, 1100 ),
 	'images/cutouts/bulk-slivered.webp' => array( 1100, 578 ),
+	'images/cutouts/bulk-granules.webp' => array( 1100, 578 ),
 	'images/cutouts/jar-almond-coconut.webp' => array( 1010, 1033 ),
 	'images/cutouts/jar-pistachio-spread.webp' => array( 816, 815 ),
 	'images/cutouts/jar-slivered.webp' => array( 1051, 1038 ),
@@ -40,6 +41,7 @@ return array(
 	'images/gallery/paste-tin-detail.webp' => array( 1000, 798 ),
 	'images/gallery/pistachio-spread-detail.webp' => array( 1000, 800 ),
 	'images/gallery/slivered-detail.webp' => array( 1000, 800 ),
+	'images/gallery/granules-detail.webp' => array( 1000, 800 ),
 	'images/gallery/slivered-jar-detail.webp' => array( 1000, 799 ),
 	'images/gallery/sweet-pistachio-detail.webp' => array( 1000, 798 ),
 	'images/products/retail-almond-coconut.webp' => array( 1000, 800 ),
@@ -50,12 +52,13 @@ return array(
 	'images/products/wholesale-bucket-20.webp' => array( 1000, 800 ),
 	'images/products/wholesale-bud-figs.webp' => array( 1000, 800 ),
 	'images/products/wholesale-kernels.webp' => array( 1000, 800 ),
+	'images/products/wholesale-granules.webp' => array( 1000, 800 ),
 	'images/products/wholesale-parak-figs.webp' => array( 1000, 800 ),
 	'images/products/wholesale-paste-case.webp' => array( 1000, 800 ),
 	'images/products/wholesale-paste-tin.webp' => array( 1000, 800 ),
 	'images/products/wholesale-slivered.webp' => array( 1000, 800 ),
 	'images/range-retail.webp' => array( 1323, 950 ),
-	'images/range-wholesale.webp' => array( 1767, 880 ),
+	'images/wholesale-banner.webp' => array( 1600, 1128 ),
 	'images/retail-banner.webp' => array( 2400, 842 ),
 	'images/slide-previous-batch.webp' => array( 2400, 1200 ),
 	'images/slide-wholesale.webp' => array( 2400, 1351 ),

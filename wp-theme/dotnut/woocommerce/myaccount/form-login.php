@@ -1,6 +1,6 @@
 <?php
 /**
- * Login / register — Dot Nut layout.
+ * Login / register - Dot Nut layout.
  *
  * @package DotNut
  * @version 9.9.0

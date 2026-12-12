@@ -13,7 +13,7 @@ $dn_ig    = dn_opt( 'instagram' );
 <div class="site-menu" id="siteMenu" role="dialog" aria-modal="true" aria-label="<?php esc_attr_e( 'Site menu', 'dotnut' ); ?>" hidden>
 	<div class="menu-inner">
 		<div class="menu-top">
-			<a href="<?php echo esc_url( dn_is_home_layout() ? '#top' : home_url( '/' ) ); ?>" class="menu-logo" data-menu-close aria-label="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?> — <?php esc_attr_e( 'home', 'dotnut' ); ?>">
+			<a href="<?php echo esc_url( dn_is_home_layout() ? '#top' : home_url( '/' ) ); ?>" class="menu-logo" data-menu-close aria-label="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?> <?php esc_attr_e( 'home', 'dotnut' ); ?>">
 				<img src="<?php echo esc_url( dn_asset( 'images/logo-mark.svg' ) ); ?>" alt="" width="140" height="38">
 			</a>
 			<button class="menu-close" type="button" data-menu-close aria-label="<?php esc_attr_e( 'Close menu', 'dotnut' ); ?>">

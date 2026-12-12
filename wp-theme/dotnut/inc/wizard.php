@@ -15,7 +15,7 @@ function dn_required_plugins() {
 		'woocommerce' => array( 'WooCommerce', 'woocommerce/woocommerce.php' ),
 		'elementor'   => array( 'Elementor', 'elementor/elementor.php' ),
 		// Optional: the import runs without it.
-		'fluent-smtp' => array( 'FluentSMTP — reliable email delivery + email log', 'fluent-smtp/fluent-smtp.php', true ),
+		'fluent-smtp' => array( 'FluentSMTP: reliable email delivery + email log', 'fluent-smtp/fluent-smtp.php', true ),
 	);
 }
 
@@ -67,7 +67,7 @@ add_action(
 		if ( get_option( 'dn_imported' ) || ! current_user_can( 'manage_options' ) || ( $screen && 'appearance_page_dotnut-setup' === $screen->id ) ) {
 			return;
 		}
-		echo '<div class="notice notice-info"><p><strong>Dot Nut:</strong> ' . esc_html__( 'Finish setting up your site — install the plugins and import the pages and products in one click.', 'dotnut' ) . ' <a class="button button-primary" href="' . esc_url( admin_url( 'themes.php?page=dotnut-setup' ) ) . '">' . esc_html__( 'Run setup', 'dotnut' ) . '</a></p></div>';
+		echo '<div class="notice notice-info"><p><strong>Dot Nut:</strong> ' . esc_html__( 'Finish setting up your site, install the plugins and import the pages and products in one click.', 'dotnut' ) . ' <a class="button button-primary" href="' . esc_url( admin_url( 'themes.php?page=dotnut-setup' ) ) . '">' . esc_html__( 'Run setup', 'dotnut' ) . '</a></p></div>';
 	}
 );
 
@@ -211,13 +211,13 @@ function dn_setup_page() {
 
 		<?php if ( get_option( 'dn_imported' ) ) : ?>
 		<div class="card" style="max-width:none;padding:18px 22px">
-			<h2 style="margin-top:0">3. <?php esc_html_e( 'You’re live — next steps', 'dotnut' ); ?></h2>
+			<h2 style="margin-top:0">3. <?php esc_html_e( 'You’re live: next steps', 'dotnut' ); ?></h2>
 			<ul style="list-style:disc;padding-left:20px">
 				<li><a href="<?php echo esc_url( home_url( '/' ) ); ?>" target="_blank"><?php esc_html_e( 'View the site', 'dotnut' ); ?></a></li>
 				<li><a href="<?php echo esc_url( admin_url( 'customize.php?autofocus[panel]=dn_panel' ) ); ?>"><?php esc_html_e( 'Contact details, price labels & brand text', 'dotnut' ); ?></a> (<?php esc_html_e( 'Customize → Dot Nut', 'dotnut' ); ?>)</li>
-				<li><a href="<?php echo esc_url( admin_url( 'edit.php?post_type=page' ) ); ?>"><?php esc_html_e( 'Edit pages with Elementor', 'dotnut' ); ?></a> — <?php esc_html_e( 'drag “Dot Nut” widgets to add sections.', 'dotnut' ); ?></li>
-				<li><a href="<?php echo esc_url( admin_url( 'edit.php?post_type=product' ) ); ?>"><?php esc_html_e( 'Products', 'dotnut' ); ?></a> — <?php esc_html_e( 'extra fields are in the “Dot Nut” tab of each product.', 'dotnut' ); ?></li>
-				<li><a href="<?php echo esc_url( admin_url( 'edit.php?post_type=dn_enquiry' ) ); ?>"><?php esc_html_e( 'Enquiries', 'dotnut' ); ?></a> — <?php esc_html_e( 'contact and wholesale messages.', 'dotnut' ); ?></li>
+				<li><a href="<?php echo esc_url( admin_url( 'edit.php?post_type=page' ) ); ?>"><?php esc_html_e( 'Edit pages with Elementor', 'dotnut' ); ?></a>: <?php esc_html_e( 'drag “Dot Nut” widgets to add sections.', 'dotnut' ); ?></li>
+				<li><a href="<?php echo esc_url( admin_url( 'edit.php?post_type=product' ) ); ?>"><?php esc_html_e( 'Products', 'dotnut' ); ?></a>: <?php esc_html_e( 'extra fields are in the “Dot Nut” tab of each product.', 'dotnut' ); ?></li>
+				<li><a href="<?php echo esc_url( admin_url( 'edit.php?post_type=dn_enquiry' ) ); ?>"><?php esc_html_e( 'Enquiries', 'dotnut' ); ?></a>: <?php esc_html_e( 'contact and wholesale messages.', 'dotnut' ); ?></li>
 				<li><strong><?php esc_html_e( 'Emails:', 'dotnut' ); ?></strong> <?php esc_html_e( 'open Settings → FluentSMTP and connect your mailbox once, so form and order emails reach the inbox and not spam. Form messages are always kept under “Enquiries” as well.', 'dotnut' ); ?></li>
 				<li><strong><?php esc_html_e( 'Going live with prices & Stripe:', 'dotnut' ); ?></strong> <?php esc_html_e( 'enter product prices, install “WooCommerce Stripe Gateway” (free) and connect it, then untick “Price on request mode” in Customize → Dot Nut → Shop & prices.', 'dotnut' ); ?></li>
 			</ul>

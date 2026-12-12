@@ -1,6 +1,6 @@
 <?php
 /**
- * Edit account form — Dot Nut layout.
+ * Edit account form - Dot Nut layout.
  *
  * @see     https://woocommerce.com/document/template-structure/
  * @package WooCommerce\Templates

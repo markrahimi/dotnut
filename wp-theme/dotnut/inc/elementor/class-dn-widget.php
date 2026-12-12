@@ -72,7 +72,7 @@ abstract class DN_Widget extends Widget_Base {
 		$terms = taxonomy_exists( 'product_cat' ) ? get_terms( array( 'taxonomy' => 'product_cat', 'hide_empty' => false ) ) : array();
 		if ( ! is_wp_error( $terms ) ) {
 			foreach ( $terms as $t ) {
-				$opts[ $t->slug ] = ( $t->parent ? '— ' : '' ) . $t->name;
+				$opts[ $t->slug ] = ( $t->parent ? '- ' : '' ) . $t->name;
 			}
 		}
 		return $opts;

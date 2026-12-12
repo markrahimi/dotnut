@@ -1,5 +1,5 @@
 /* =============================================================
-   DOT NUT — inner pages (Retail, Wholesale)
+   DOT NUT - inner pages (Retail, Wholesale)
    Loaded after main.css and reuses its tokens, buttons, menu,
    ribbons and footer. Built from pages/DotNut_Retail.svg and
    pages/DotNut_Wholesale.svg.
@@ -354,7 +354,7 @@
 :root.js .pcta.is-in .pa:nth-child(2) { transition-delay: .45s; }
 
 /* =============================================================
-   WHOLESALE — trust bar
+   WHOLESALE - trust bar
    ============================================================= */
 :root .trust-bar {
   list-style: none; margin: clamp(40px, 5vw, 62px) 0 0; padding: 26px clamp(20px, 3vw, 40px);
@@ -369,7 +369,7 @@
 :root .trust-sub { font-size: 15px; color: var(--ink-soft); }
 
 /* =============================================================
-   WHOLESALE — bulk product grid
+   WHOLESALE - bulk product grid
    ============================================================= */
 :root .bulk-grid { list-style: none; margin: clamp(32px, 4vw, 64px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 :root .bulk-card {
@@ -410,7 +410,7 @@
 :root .bulk-custom .bc-text { margin-bottom: 40px; }
 
 /* =============================================================
-   WHOLESALE — steps
+   WHOLESALE - steps
    ============================================================= */
 :root .steps { padding-top: clamp(64px, 7vw, 100px); }
 :root .steps-grid { list-style: none; margin: clamp(28px, 3vw, 44px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
@@ -424,7 +424,7 @@
 :root .step-arrow svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; animation: nudge 1.8s ease-in-out infinite; }
 
 /* =============================================================
-   WHOLESALE — enquiry
+   WHOLESALE - enquiry
    ============================================================= */
 :root #enquiry { scroll-margin-top: calc(var(--header-h) + 16px); }
 :root .enquiry {
@@ -616,7 +616,7 @@
 @media (max-width: 640px) { :root .hs-controls { bottom: 10px; padding: 4px; gap: 6px; } :root .hs-arrow { width: 28px; height: 28px; } }
 
 /* =============================================================
-   ABOUT US — built from file/Dec 11/DotNut_About_Us_Desktop.svg,
+   ABOUT US - built from file/Dec 11/DotNut_About_Us_Desktop.svg,
    with the page background switched from purple to the home cream
    ============================================================= */
 :root .about-page main section:where(section + section, .dn-con + .dn-con section) { margin-top: clamp(56px, 7vw, 96px); }

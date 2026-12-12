@@ -1,6 +1,6 @@
 /* =============================================================
-   DOT NUT — home page (WordPress). Menu, reveal, cart live in theme.js.
-   1. Intro: the dot drops, splashes, and NUT builds itself
+   DOT NUT, home page (WordPress). Menu, reveal, cart live in theme.js.
+   1. Intro: a pistachio blob shrinks onto the dot, becomes it, and NUT builds itself
    2. Logo docking: on scroll the logo flies into the header
    3. Promise stagger + range tabs
    4. Story: pinned horizontal journey (desktop)
@@ -22,7 +22,6 @@
   var heroSlot = $("heroSlot");
   var headerSlot = $("headerSlot");
   var header = $("siteHeader");
-  var splash = $("lgSplash");
   var geo = null;
 
   if (!brand || !headerSlot || !header) return;
@@ -53,22 +52,12 @@
     var onGreen = d > 0.5;                                  // logo + menu button switch to cream on the green bar
     brand.classList.toggle("on-green", onGreen);
     header.classList.toggle("on-green", onGreen);
-    splash.style.opacity = String(clamp(1 - p * 3, 0, 1));
     brand.classList.toggle("is-docked", p >= 1);
   }
 
   /* -----------------------------------------------------------
      1. INTRO
      ----------------------------------------------------------- */
-  var SVGNS = "http://www.w3.org/2000/svg";
-  var DOT = { x: 316.64, y: 445.02, r: 78.64 };
-  var IMPACT = { x: DOT.x, y: DOT.y + DOT.r };
-  // droplets around the dot: [dx, dy, r] relative to the dot centre — kept left of the N
-  var DROPS = [
-    [-128, -112, 13], [-205, -38, 9], [-232, 52, 15], [-150, 118, 10], [-58, 150, 7],
-    [40, -150, 8], [-40, -178, 11], [118, -112, 9], [-268, -110, 6], [104, 138, 6],
-    [-300, 8, 5], [-185, -172, 7]
-  ];
   var running = [];
 
   function anim(el, frames, opts) {
@@ -78,77 +67,48 @@
     return a;
   }
 
-  function buildDrops() {
-    return DROPS.map(function (d) {
-      var c = document.createElementNS(SVGNS, "circle");
-      c.setAttribute("cx", (DOT.x + d[0]).toFixed(2));
-      c.setAttribute("cy", (DOT.y + d[1]).toFixed(2));
-      c.setAttribute("r", d[2]);
-      c.setAttribute("class", "lg-drop");
-      splash.appendChild(c);
-      return { el: c, dx: d[0], dy: d[1] };
-    });
-  }
-
   function playIntro() {
-    var drops = buildDrops();
-    var T_FALL = 120, FALL = 1700, IMPACT_AT = T_FALL + FALL * 0.8;
+    var T_FALL = 120, FALL = 1700, LAND = 0.82, IMPACT_AT = T_FALL + FALL * LAND;
     var spring = "cubic-bezier(.34,1.56,.64,1)";
 
-    // "falling through the hole": the dot starts big enough to fill the whole
-    // screen, then closes in like an iris until it is the logo's dot, and lands
+    // The blob starts big enough to cover the screen, turns as it shrinks onto
+    // the dot, then the purple dot pops out of it.
     var dot = $("lgDot");
+    var blob = $("lgBlob");
     var r = dot.getBoundingClientRect();
     var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
     var far = Math.max(
       Math.hypot(cx, cy), Math.hypot(window.innerWidth - cx, cy),
       Math.hypot(cx, window.innerHeight - cy), Math.hypot(window.innerWidth - cx, window.innerHeight - cy)
     );
-    var S = Math.max(1, (far / (r.width / 2)) * 1.06);
+    // 0.87 = the blob's narrowest radius compared with the dot's radius
+    var S = Math.max(1, (far / (r.width / 2 * 0.87)) * 1.08);
+    blob.style.transformBox = "fill-box";
+    blob.style.transformOrigin = "50% 50%";
+    anim(blob, [
+      { transform: "scale(" + S.toFixed(2) + ") rotate(-28deg)", opacity: 1, easing: "cubic-bezier(.72,0,.18,1)" },
+      { transform: "scale(1) rotate(0deg)", opacity: 1, offset: LAND, easing: "ease-in" },
+      { transform: "scale(.82) rotate(6deg)", opacity: 0, offset: 0.9 },
+      { transform: "scale(.82) rotate(6deg)", opacity: 0 }
+    ], { duration: FALL, delay: T_FALL });
+    dot.style.transformBox = "fill-box";
     dot.style.transformOrigin = "50% 50%";
     anim(dot, [
-      { transform: "scale(" + S.toFixed(2) + ")", easing: "cubic-bezier(.72,0,.18,1)" },
-      { transform: "scale(1, 1)", offset: 0.8, easing: "ease-out" },
-      { transform: "scale(1.22, .8)", offset: 0.88, easing: "ease-in-out" },
-      { transform: "scale(.95, 1.05)", offset: 0.95, easing: "ease-in-out" },
-      { transform: "scale(1, 1)" }
+      { transform: "scale(.6)", opacity: 0 },
+      { transform: "scale(.6)", opacity: 0, offset: LAND - 0.02, easing: "ease-out" },
+      { transform: "scale(1.14)", opacity: 1, offset: 0.89, easing: "ease-in-out" },
+      { transform: "scale(.95)", opacity: 1, offset: 0.95, easing: "ease-in-out" },
+      { transform: "scale(1)", opacity: 1 }
     ], { duration: FALL, delay: T_FALL });
-    // green while it falls, brand purple the moment it lands beside NUT
     setTimeout(landDot, IMPACT_AT);
-    // the inside of the hole is dark and lightens as we fall out of it
-    anim($("lgDotShade"), [
-      { opacity: 1 }, { opacity: 1, offset: 0.12 }, { opacity: 0, offset: 0.72 }, { opacity: 0 }
-    ], { duration: FALL, delay: T_FALL, easing: "ease-in-out" });
-    // the full-screen cover (same dark-centred purple) cross-fades into the huge dot
+    // the full-screen green cover cross-fades into the huge blob
     var cover = $("introCover");
     if (cover) {
-      cover.style.setProperty("--hx", cx.toFixed(1) + "px");
-      cover.style.setProperty("--hy", cy.toFixed(1) + "px");
       requestAnimationFrame(function () {
         cover.classList.add("is-leaving");
         setTimeout(removeCover, 380);
       });
     }
-
-    // ripple ring
-    var ripple = $("lgRipple");
-    ripple.setAttribute("rx", 230); ripple.setAttribute("ry", 34);
-    ripple.style.transformBox = "fill-box"; ripple.style.transformOrigin = "center";
-    anim(ripple, [
-      { transform: "scale(.05)", opacity: 0.7 },
-      { transform: "scale(1)", opacity: 0 }
-    ], { duration: 750, delay: IMPACT_AT, easing: "cubic-bezier(.2,.7,.3,1)" });
-
-    // droplets fly out from the impact point and land around the dot
-    drops.forEach(function (d, i) {
-      var fx = IMPACT.x - (DOT.x + d.dx);
-      var fy = IMPACT.y - (DOT.y + d.dy);
-      anim(d.el, [
-        { transform: "translate(" + fx + "px," + fy + "px) scale(.2)", opacity: 0 },
-        { transform: "translate(" + (fx * 0.4) + "px," + (fy * 0.4 - 70) + "px) scale(1.2)", opacity: 1, offset: 0.5 },
-        { transform: "translate(0,0) scale(1)", opacity: 1 }
-      ], { duration: 620 + (i % 4) * 70, delay: IMPACT_AT + (i % 3) * 25, easing: "cubic-bezier(.2,.75,.35,1)" });
-    });
 
     // NUT builds itself
     var L = IMPACT_AT + 140;
@@ -188,7 +148,7 @@
     brand.classList.add("is-placed");
     var canAnimate = !reduceMotion && heroSlot && body.classList.contains("is-intro") && window.scrollY < 10 && typeof brand.animate === "function";
     if (canAnimate) playIntro();
-    else { buildDrops(); endIntro(); }
+    else endIntro();
   }
 
   // wait for the Misproject font so "DOT NUT" never swaps mid-animation
@@ -200,7 +160,7 @@
 
 
   /* -----------------------------------------------------------
-     4b. PROMISE — staggered entrance + seamless ribbons
+     4b. PROMISE, staggered entrance + seamless ribbons
      ----------------------------------------------------------- */
   var promiseItems = document.querySelectorAll(".promise-item, .friend");
   promiseItems.forEach(function (el) {                       // stagger within each list
@@ -219,7 +179,7 @@
   }
 
   /* -----------------------------------------------------------
-     4c. RANGE SWITCH — retail / wholesale tabs
+     4c. RANGE SWITCH, retail / wholesale tabs
      ----------------------------------------------------------- */
   var switcher = document.querySelector(".products-switch");
   if (switcher) {
@@ -273,7 +233,7 @@
   }
 
   /* -----------------------------------------------------------
-     5. STORY — pinned horizontal scroll on wide screens
+     5. STORY, pinned horizontal scroll on wide screens
      ----------------------------------------------------------- */
   var story = $("story");
   var track = $("storyTrack");
@@ -298,7 +258,7 @@
     scrollStory();
   }
 
-  // mobile / reduced motion: the track is a native swipe slider — drive the
+  // mobile / reduced motion: the track is a native swipe slider - drive the
   // Kerman → Australia line from its horizontal scroll position
   if (track) track.addEventListener("scroll", function () {
     if (storyDist) return;
