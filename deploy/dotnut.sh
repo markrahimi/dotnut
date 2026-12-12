@@ -129,7 +129,9 @@ cmd_domain() {
 cmd_backup() {
   local f; f="backups/$(date +%Y%m%d-%H%M%S)"; mkdir -p "$f"; chmod 700 backups
   docker compose exec -T dotnut-db sh -c 'exec mariadb-dump --single-transaction -u"$MARIADB_USER" -p"$MARIADB_PASSWORD" "$MARIADB_DATABASE"' </dev/null | gzip > "$f/database.sql.gz"
-  docker compose exec -T dotnut-wp tar czf - -C /var/www/html wp-content </dev/null > "$f/wp-content.tar.gz"
+  # tar exits with 1 when a cache file changes while it is read; only 2 is a real error.
+  docker compose exec -T dotnut-wp tar czf - -C /var/www/html wp-content </dev/null > "$f/wp-content.tar.gz" || [ $? -eq 1 ] || die "Backup of the files failed."
+  gzip -t "$f/database.sql.gz" "$f/wp-content.tar.gz" || die "The backup is damaged."
   say "Backup saved in $f"
 }
 
