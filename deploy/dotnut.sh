@@ -3,7 +3,8 @@
 #   ./dotnut.sh install                 test on http://SERVER-IP:8090
 #   ./dotnut.sh install shop.example.com   with a domain and HTTPS
 #   ./dotnut.sh domain dotnut.com.au    move the running site to a (new) domain
-#   ./dotnut.sh backup                  save database + files to backups/
+#   ./dotnut.sh backup                  save database + files to backups/ (keeps the last 14)
+#   ./dotnut.sh cron                    server jobs: WordPress tasks every 5 min, backup every night
 set -euo pipefail
 cd "$(dirname "$0")"
 PORT="${PORT:-8090}"
@@ -103,6 +104,7 @@ cmd_install() {
   say "Importing pages, products and images"
   wp eval 'foreach ( dn_run_import( false ) as $m ) { echo $m, "\n"; }' --user=dotnut
   wp rewrite flush
+  cmd_cron
   say "Ready"
   printf 'Site:     %s\nAdmin:    %s/wp-admin/\nUser:     dotnut\nPassword: %s\n\nSave this password now, it is not stored anywhere.\n' "$URL" "$URL" "$pass"
   nginx_help
@@ -133,7 +135,17 @@ cmd_backup() {
   # tar exits with 1 when a cache file changes while it is read; only 2 is a real error.
   docker compose exec -T dotnut-wp tar czf - -C /var/www/html wp-content </dev/null > "$f/wp-content.tar.gz" || [ $? -eq 1 ] || die "Backup of the files failed."
   gzip -t "$f/database.sql.gz" "$f/wp-content.tar.gz" || die "The backup is damaged."
+  ls -1d backups/2* | head -n -14 | xargs -r rm -rf
   say "Backup saved in $f"
+}
+cmd_cron() {
+  local dir; dir="$(pwd)"
+  cat > /etc/cron.d/dotnut <<CRON
+*/5 * * * * root cd $dir && docker compose exec -T -u www-data dotnut-wp php wp-cron.php >/dev/null 2>&1
+40 3 * * * root cd $dir && ./dotnut.sh backup >> backups/backup.log 2>&1
+CRON
+  chmod 644 /etc/cron.d/dotnut
+  say "Server jobs installed in /etc/cron.d/dotnut"
 }
 
 need_docker
@@ -141,5 +153,6 @@ case "${1:-}" in
   install) cmd_install "${2:-}" ;;
   domain)  cmd_domain "${2:-}" ;;
   backup)  cmd_backup ;;
-  *) sed -n '2,6p' "$0" ;;
+  cron)    cmd_cron ;;
+  *) sed -n '2,7p' "$0" ;;
 esac

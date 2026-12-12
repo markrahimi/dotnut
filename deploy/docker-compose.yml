@@ -9,6 +9,7 @@ x-wordpress: &wordpress
     WORDPRESS_DB_PASSWORD: ${DB_PASSWORD:?run ./dotnut.sh install}
     WORDPRESS_CONFIG_EXTRA: |
       define( 'DISALLOW_FILE_EDIT', true );
+      define( 'DISABLE_WP_CRON', true ); // Run by the server's cron (./dotnut.sh cron), not by visitors.
       define( 'WP_MEMORY_LIMIT', '256M' );
       define( 'WP_MAX_MEMORY_LIMIT', '512M' );
   volumes:
