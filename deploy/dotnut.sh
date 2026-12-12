@@ -118,7 +118,8 @@ cmd_domain() {
   if [ "$old" != "$URL" ]; then
     wp search-replace "$old" "$URL" --all-tables-with-prefix --skip-columns=guid --report-changed-only
     # Elementor stores its layouts as JSON with escaped slashes.
-    wp search-replace "${old//\//\\/}" "${URL//\//\\/}" --all-tables-with-prefix --skip-columns=guid --report-changed-only
+    local re="${old//./\\.}"
+    wp search-replace "${re//\//\\\\/}" "${URL//\//\\/}" --regex --all-tables-with-prefix --skip-columns=guid --report-changed-only
   fi
   wp option update blog_public 1
   wp elementor flush-css || true
